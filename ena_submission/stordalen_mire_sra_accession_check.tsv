@@ -401,57 +401,52 @@ MainAutochamber.201707_S_3_20to24	temporal_paper_reads_table	MainAutochamber.201
 201607_SubstrateInc_9to19.C_B_S_T75.d1	ena_name_match	C.B.S.T75	SRR7549139	SAMN09202486	SRS3568592	Peat soil microbial communities from Stordalen Mire, Sweden - C.B.S.T75	PRJNA467646	
 201607_SubstrateInc_9to19.C_B_S_T75.d2	ena_name_match	C.B.S.T75	SRR11059775	SAMN09202486	SRS3568592	Peat soil microbial communities from Stordalen Mire, Sweden - C.B.S.T75	PRJNA467646	
 201607_SubstrateInc_9to19.C_B_S_T75.d2	ena_name_match	C.B.S.T75	SRR7549139	SAMN09202486	SRS3568592	Peat soil microbial communities from Stordalen Mire, Sweden - C.B.S.T75	PRJNA467646	
-201607_SubstrateInc_9to19.C_F_S_T-25	ena_name_match	C.F.S.T-25	SRR11059604	SAMN09202460	SRS3568578	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T-25	PRJNA467636	
-201607_SubstrateInc_9to19.C_F_S_T-25	ena_name_match	C.F.S.T-25	SRR7549125	SAMN09202460	SRS3568578	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T-25	PRJNA467636	
+201607_SubstrateInc_9to19.C_F_S_T-25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059604	SAMN09202460		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T-25	PRJNA467636	
+201607_SubstrateInc_9to19.C_F_S_T-25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549125	SAMN09202460		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T-25	PRJNA467636	
 201607_SubstrateInc_9to19.C_F_S_T-25.d1	ena_name_match	C.F.S.T-25	SRR11059604	SAMN09202460	SRS3568578	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T-25	PRJNA467636	
 201607_SubstrateInc_9to19.C_F_S_T-25.d1	ena_name_match	C.F.S.T-25	SRR7549125	SAMN09202460	SRS3568578	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T-25	PRJNA467636	
 201607_SubstrateInc_9to19.C_F_S_T-25.d2	ena_name_match	C.F.S.T-25	SRR11059604	SAMN09202460	SRS3568578	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T-25	PRJNA467636	
 201607_SubstrateInc_9to19.C_F_S_T-25.d2	ena_name_match	C.F.S.T-25	SRR7549125	SAMN09202460	SRS3568578	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T-25	PRJNA467636	
-201607_SubstrateInc_9to19.C_F_S_T0	ena_name_match	C.F.S.T0	SRR11059606	SAMN09201191	SRS3568580	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T0	PRJNA467637	
-201607_SubstrateInc_9to19.C_F_S_T0	ena_name_match	C.F.S.T0	SRR7549126	SAMN09201191	SRS3568580	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T0	PRJNA467637	
+201607_SubstrateInc_9to19.C_F_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059606	SAMN09201191		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T0	PRJNA467637	
+201607_SubstrateInc_9to19.C_F_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549126	SAMN09201191		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T0	PRJNA467637	
 201607_SubstrateInc_9to19.C_F_S_T0.d1	ena_name_match	C.F.S.T0	SRR11059606	SAMN09201191	SRS3568580	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T0	PRJNA467637	
 201607_SubstrateInc_9to19.C_F_S_T0.d1	ena_name_match	C.F.S.T0	SRR7549126	SAMN09201191	SRS3568580	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T0	PRJNA467637	
-201607_SubstrateInc_9to19.C_F_S_T100	ena_name_match	C.F.S.T100	SRR11059607	SAMN09202484	SRS3568586	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T100	PRJNA467641	
-201607_SubstrateInc_9to19.C_F_S_T100	ena_name_match	C.F.S.T100	SRR7549134	SAMN09202484	SRS3568586	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T100	PRJNA467641	
+201607_SubstrateInc_9to19.C_F_S_T100	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059607	SAMN09202484		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T100	PRJNA467641	
+201607_SubstrateInc_9to19.C_F_S_T100	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549134	SAMN09202484		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T100	PRJNA467641	
 201607_SubstrateInc_9to19.C_F_S_T100.d1	ena_name_match	C.F.S.T100	SRR11059607	SAMN09202484	SRS3568586	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T100	PRJNA467641	
 201607_SubstrateInc_9to19.C_F_S_T100.d1	ena_name_match	C.F.S.T100	SRR7549134	SAMN09202484	SRS3568586	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T100	PRJNA467641	
 201607_SubstrateInc_9to19.C_F_S_T100.d2	ena_name_match	C.F.S.T100	SRR11059607	SAMN09202484	SRS3568586	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T100	PRJNA467641	
 201607_SubstrateInc_9to19.C_F_S_T100.d2	ena_name_match	C.F.S.T100	SRR7549134	SAMN09202484	SRS3568586	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T100	PRJNA467641	
-201607_SubstrateInc_9to19.C_F_S_T25	ena_name_match	C.F.S.T25	SRR11059605	SAMN09202483	SRS3568582	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T25	PRJNA467638	
-201607_SubstrateInc_9to19.C_F_S_T25	ena_name_match	C.F.S.T25	SRR7549128	SAMN09202483	SRS3568582	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T25	PRJNA467638	
+201607_SubstrateInc_9to19.C_F_S_T25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059605	SAMN09202483		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T25	PRJNA467638	
+201607_SubstrateInc_9to19.C_F_S_T25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549128	SAMN09202483		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T25	PRJNA467638	
 201607_SubstrateInc_9to19.C_F_S_T25.d1	ena_name_match	C.F.S.T25	SRR11059605	SAMN09202483	SRS3568582	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T25	PRJNA467638	
 201607_SubstrateInc_9to19.C_F_S_T25.d1	ena_name_match	C.F.S.T25	SRR7549128	SAMN09202483	SRS3568582	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T25	PRJNA467638	
 201607_SubstrateInc_9to19.C_F_S_T25.d2	ena_name_match	C.F.S.T25	SRR11059605	SAMN09202483	SRS3568582	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T25	PRJNA467638	
 201607_SubstrateInc_9to19.C_F_S_T25.d2	ena_name_match	C.F.S.T25	SRR7549128	SAMN09202483	SRS3568582	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T25	PRJNA467638	
-201607_SubstrateInc_9to19.C_F_S_T50	ena_name_match	C.F.S.T50	SRR11059747	SAMN09201190	SRS3568584	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T50	PRJNA467639	
-201607_SubstrateInc_9to19.C_F_S_T50	ena_name_match	C.F.S.T50	SRR7549131	SAMN09201190	SRS3568584	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T50	PRJNA467639	
+201607_SubstrateInc_9to19.C_F_S_T50	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059747	SAMN09201190		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T50	PRJNA467639	
+201607_SubstrateInc_9to19.C_F_S_T50	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549131	SAMN09201190		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T50	PRJNA467639	
 201607_SubstrateInc_9to19.C_F_S_T50.d1	ena_name_match	C.F.S.T50	SRR11059747	SAMN09201190	SRS3568584	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T50	PRJNA467639	
 201607_SubstrateInc_9to19.C_F_S_T50.d1	ena_name_match	C.F.S.T50	SRR7549131	SAMN09201190	SRS3568584	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T50	PRJNA467639	
 201607_SubstrateInc_9to19.C_F_S_T50.d2	ena_name_match	C.F.S.T50	SRR11059747	SAMN09201190	SRS3568584	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T50	PRJNA467639	
 201607_SubstrateInc_9to19.C_F_S_T50.d2	ena_name_match	C.F.S.T50	SRR7549131	SAMN09201190	SRS3568584	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T50	PRJNA467639	
-201607_SubstrateInc_9to19.C_F_S_T75	ena_name_match	C.F.S.T75	SRR11059745	SAMN09201189	SRS3568587	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T75	PRJNA467640	
-201607_SubstrateInc_9to19.C_F_S_T75	ena_name_match	C.F.S.T75	SRR7549132	SAMN09201189	SRS3568587	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T75	PRJNA467640	
+201607_SubstrateInc_9to19.C_F_S_T75	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059745	SAMN09201189		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T75	PRJNA467640	
+201607_SubstrateInc_9to19.C_F_S_T75	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549132	SAMN09201189		Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T75	PRJNA467640	
 201607_SubstrateInc_9to19.C_F_S_T75.d1	ena_name_match	C.F.S.T75	SRR11059745	SAMN09201189	SRS3568587	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T75	PRJNA467640	
 201607_SubstrateInc_9to19.C_F_S_T75.d1	ena_name_match	C.F.S.T75	SRR7549132	SAMN09201189	SRS3568587	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T75	PRJNA467640	
 201607_SubstrateInc_9to19.C_F_S_T75.d2	ena_name_match	C.F.S.T75	SRR11059745	SAMN09201189	SRS3568587	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T75	PRJNA467640	
 201607_SubstrateInc_9to19.C_F_S_T75.d2	ena_name_match	C.F.S.T75	SRR7549132	SAMN09201189	SRS3568587	Peat soil microbial communities from Stordalen Mire, Sweden - C.F.S.T75	PRJNA467640	
-201607_SubstrateInc_9to19.G_F_S_T0	ena_name_match	G.F.S.T0	SRR11558420	SAMN14515116	SRS6492112	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T0	PRJNA622188	
-201607_SubstrateInc_9to19.G_F_S_T0	ena_name_match	G.F.S.T0	SRR11558421	SAMN14515116	SRS6492112	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T0	PRJNA622188	
+201607_SubstrateInc_9to19.G_F_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11558420	SAMN14515116		Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T0	PRJNA622188	
+201607_SubstrateInc_9to19.G_F_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11558421	SAMN14515116		Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T0	PRJNA622188	
 201607_SubstrateInc_9to19.G_F_S_T0.d1	ena_name_match	G.F.S.T0	SRR11558420	SAMN14515116	SRS6492112	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T0	PRJNA622188	
 201607_SubstrateInc_9to19.G_F_S_T0.d1	ena_name_match	G.F.S.T0	SRR11558421	SAMN14515116	SRS6492112	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T0	PRJNA622188	
 201607_SubstrateInc_9to19.G_F_S_T0.d2	ena_name_match	G.F.S.T0	SRR11558420	SAMN14515116	SRS6492112	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T0	PRJNA622188	
 201607_SubstrateInc_9to19.G_F_S_T0.d2	ena_name_match	G.F.S.T0	SRR11558421	SAMN14515116	SRS6492112	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T0	PRJNA622188	
 201607_SubstrateInc_9to19.G_F_S_T100.d1	ena_name_match	G.F.S.T100	SRR30280141	SAMN09094364	SRS3667368	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T100	PRJNA469117	
 201607_SubstrateInc_9to19.G_F_S_T100.d1	ena_name_match	G.F.S.T100	SRR7690565	SAMN09094364	SRS3667368	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T100	PRJNA469117	
-201607_SubstrateInc_9to19.G_F_S_T100.d2	ena_name_match	G.F.S.T100	SRR30280141	SAMN09094364	SRS3667368	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T100	PRJNA469117	
-201607_SubstrateInc_9to19.G_F_S_T100.d2	ena_name_match	G.F.S.T100	SRR7690565	SAMN09094364	SRS3667368	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T100	PRJNA469117	
 201607_SubstrateInc_9to19.G_F_S_T25.d2	ena_name_match	G.F.S.T25	SRR30280135	SAMN18257889	SRS22380570	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T25	PRJNA713110	
 201607_SubstrateInc_9to19.G_F_S_T25.d2	ena_name_match	G.F.S.T25	SRR30280136	SAMN18257889	SRS22380570	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T25	PRJNA713110	
-201607_SubstrateInc_9to19.G_F_S_T50.d2	ena_name_match	G.F.S.T50	SRR30280137	SAMN09094028	SRS3667306	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T50	PRJNA469114	
-201607_SubstrateInc_9to19.G_F_S_T50.d2	ena_name_match	G.F.S.T50	SRR7690494	SAMN09094028	SRS3667306	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T50	PRJNA469114	
-201607_SubstrateInc_9to19.G_F_S_T75_r1	ena_name_match	G.F.S.T75.r1	SRR30280146	SAMN09094214	SRS3667304	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T75.r1	PRJNA469115	
-201607_SubstrateInc_9to19.G_F_S_T75_r1	ena_name_match	G.F.S.T75.r1	SRR7690495	SAMN09094214	SRS3667304	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T75.r1	PRJNA469115	
-201607_SubstrateInc_9to19.G_F_S_T75_r2	ena_name_match	G.F.S.T75.r2	SRR7690493	SAMN09093780	SRS3667305	Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T75.r2	PRJNA469116	
+201607_SubstrateInc_9to19.G_F_S_T75_r1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280146	SAMN09094214		Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T75.r1	PRJNA469115	
+201607_SubstrateInc_9to19.G_F_S_T75_r1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7690495	SAMN09094214		Peat soil microbial communities from Stordalen Mire, Sweden - G.F.S.T75.r1	PRJNA469115	
 201607_SubstrateInc_9to19.H_B_S_T0.d1	ena_name_match	H.B.S.T0	SRR11558405	SAMN14515406	SRS6492105	Peat soil microbial communities from Stordalen Mire, Sweden - H.B.S.T0	PRJNA622184	
 201607_SubstrateInc_9to19.H_B_S_T0.d1	ena_name_match	H.B.S.T0	SRR11558406	SAMN14515406	SRS6492105	Peat soil microbial communities from Stordalen Mire, Sweden - H.B.S.T0	PRJNA622184	
 201607_SubstrateInc_9to19.H_B_S_T0.d2	ena_name_match	H.B.S.T0	SRR11558405	SAMN14515406	SRS6492105	Peat soil microbial communities from Stordalen Mire, Sweden - H.B.S.T0	PRJNA622184	
@@ -472,35 +467,31 @@ MainAutochamber.201707_S_3_20to24	temporal_paper_reads_table	MainAutochamber.201
 201607_SubstrateInc_9to19.H_B_S_T75.d1	ena_name_match	H.B.S.T75	SRR11558412	SAMN14515731	SRS6492109	Peat soil microbial communities from Stordalen Mire, Sweden - H.B.S.T75	PRJNA622186	
 201607_SubstrateInc_9to19.H_B_S_T75.d2	ena_name_match	H.B.S.T75	SRR11558411	SAMN14515731	SRS6492109	Peat soil microbial communities from Stordalen Mire, Sweden - H.B.S.T75	PRJNA622186	
 201607_SubstrateInc_9to19.H_B_S_T75.d2	ena_name_match	H.B.S.T75	SRR11558412	SAMN14515731	SRS6492109	Peat soil microbial communities from Stordalen Mire, Sweden - H.B.S.T75	PRJNA622186	
-201607_SubstrateInc_9to19.IR_B_S_T-25.d1	ena_name_match	IR.B.S.T-25	SRR30280150	SAMN09202459	SRS3568561	Peat soil microbial communities from Stordalen Mire, Sweden - IR.B.S.T-25	PRJNA467634	
-201607_SubstrateInc_9to19.IR_B_S_T-25.d1	ena_name_match	IR.B.S.T-25	SRR7549077	SAMN09202459	SRS3568561	Peat soil microbial communities from Stordalen Mire, Sweden - IR.B.S.T-25	PRJNA467634	
-201607_SubstrateInc_9to19.IR_B_S_T-25.d2	ena_name_match	IR.B.S.T-25	SRR30280150	SAMN09202459	SRS3568561	Peat soil microbial communities from Stordalen Mire, Sweden - IR.B.S.T-25	PRJNA467634	
-201607_SubstrateInc_9to19.IR_B_S_T-25.d2	ena_name_match	IR.B.S.T-25	SRR7549077	SAMN09202459	SRS3568561	Peat soil microbial communities from Stordalen Mire, Sweden - IR.B.S.T-25	PRJNA467634	
-201607_SubstrateInc_9to19.IR_B_S_T0	ena_name_match	IR.B.S.T0	SRR7549127	SAMN09201192	SRS3568581	Peat soil microbial communities from Stordalen Mire, Sweden - IR.B.S.T0	PRJNA467635	
-201607_SubstrateInc_9to19.IR_F_S_T-25	ena_name_match	IR.F.S.T-25	SRR11059590	SAMN09201211	SRS3568559	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T-25	PRJNA467631	
-201607_SubstrateInc_9to19.IR_F_S_T-25	ena_name_match	IR.F.S.T-25	SRR7549076	SAMN09201211	SRS3568559	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T-25	PRJNA467631	
+201607_SubstrateInc_9to19.IR_B_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549127	SAMN09201192		Peat soil microbial communities from Stordalen Mire, Sweden - IR.B.S.T0	PRJNA467635	
+201607_SubstrateInc_9to19.IR_F_S_T-25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059590	SAMN09201211		Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T-25	PRJNA467631	
+201607_SubstrateInc_9to19.IR_F_S_T-25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549076	SAMN09201211		Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T-25	PRJNA467631	
 201607_SubstrateInc_9to19.IR_F_S_T-25.d1	ena_name_match	IR.F.S.T-25	SRR11059590	SAMN09201211	SRS3568559	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T-25	PRJNA467631	
 201607_SubstrateInc_9to19.IR_F_S_T-25.d1	ena_name_match	IR.F.S.T-25	SRR7549076	SAMN09201211	SRS3568559	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T-25	PRJNA467631	
 201607_SubstrateInc_9to19.IR_F_S_T-25.d2	ena_name_match	IR.F.S.T-25	SRR11059590	SAMN09201211	SRS3568559	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T-25	PRJNA467631	
 201607_SubstrateInc_9to19.IR_F_S_T-25.d2	ena_name_match	IR.F.S.T-25	SRR7549076	SAMN09201211	SRS3568559	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T-25	PRJNA467631	
-201607_SubstrateInc_9to19.IR_F_S_T0	ena_name_match	IR.F.S.T0	SRR11059591	SAMN09202458	SRS3568560	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T0	PRJNA467632	
-201607_SubstrateInc_9to19.IR_F_S_T0	ena_name_match	IR.F.S.T0	SRR7549078	SAMN09202458	SRS3568560	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T0	PRJNA467632	
+201607_SubstrateInc_9to19.IR_F_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059591	SAMN09202458		Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T0	PRJNA467632	
+201607_SubstrateInc_9to19.IR_F_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549078	SAMN09202458		Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T0	PRJNA467632	
 201607_SubstrateInc_9to19.IR_F_S_T0.d1	ena_name_match	IR.F.S.T0	SRR11059591	SAMN09202458	SRS3568560	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T0	PRJNA467632	
 201607_SubstrateInc_9to19.IR_F_S_T0.d1	ena_name_match	IR.F.S.T0	SRR7549078	SAMN09202458	SRS3568560	Peat soil microbial communities from Stordalen Mire, Sweden - IR.F.S.T0	PRJNA467632	
-201607_SubstrateInc_9to19.N_F_S_T-18	ena_name_match	N.F.S.T-18	SRR30280125	SAMN43207252	SRS22380560	Peatland microbial communities from Stordalen Mire, Sweden - N.F.S.T-18	PRJNA1148565	
-201607_SubstrateInc_9to19.N_F_S_T0	ena_name_match	N.F.S.T0	SRR30280114	SAMN43207084	SRS22380552	Peatland microbial communities from Stordalen Mire, Sweden - N.F.S.T0	PRJNA1148545	
-201607_SubstrateInc_9to19.N_F_S_T100	ena_name_match	N.F.S.T100	SRR30280115	SAMN43207202	SRS22380553	Peatland microbial communities from Stordalen Mire, Sweden - N.F.S.T100	PRJNA1148547	
-201607_SubstrateInc_9to19.P_F_S_T-25	ena_name_match	P.F.S.T-25	SRR11059931	SAMN09199259	SRS3667373	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T-25	PRJNA468451	
-201607_SubstrateInc_9to19.P_F_S_T-25	ena_name_match	P.F.S.T-25	SRR7690569	SAMN09199259	SRS3667373	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T-25	PRJNA468451	
+201607_SubstrateInc_9to19.N_F_S_T-18	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280125	SAMN43207252		Peatland microbial communities from Stordalen Mire, Sweden - N.F.S.T-18	PRJNA1148565	
+201607_SubstrateInc_9to19.N_F_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280114	SAMN43207084		Peatland microbial communities from Stordalen Mire, Sweden - N.F.S.T0	PRJNA1148545	
+201607_SubstrateInc_9to19.N_F_S_T100	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280115	SAMN43207202		Peatland microbial communities from Stordalen Mire, Sweden - N.F.S.T100	PRJNA1148547	
+201607_SubstrateInc_9to19.P_F_S_T-25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059931	SAMN09199259		Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T-25	PRJNA468451	
+201607_SubstrateInc_9to19.P_F_S_T-25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7690569	SAMN09199259		Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T-25	PRJNA468451	
 201607_SubstrateInc_9to19.P_F_S_T-25.d1	ena_name_match	P.F.S.T-25	SRR11059931	SAMN09199259	SRS3667373	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T-25	PRJNA468451	
 201607_SubstrateInc_9to19.P_F_S_T-25.d1	ena_name_match	P.F.S.T-25	SRR7690569	SAMN09199259	SRS3667373	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T-25	PRJNA468451	
 201607_SubstrateInc_9to19.P_F_S_T-25.d2	ena_name_match	P.F.S.T-25	SRR11059931	SAMN09199259	SRS3667373	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T-25	PRJNA468451	
 201607_SubstrateInc_9to19.P_F_S_T-25.d2	ena_name_match	P.F.S.T-25	SRR7690569	SAMN09199259	SRS3667373	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T-25	PRJNA468451	
-201607_SubstrateInc_9to19.P_F_S_T0	ena_name_match	P.F.S.T0	SRR11059932	SAMN09199198	SRS3667370	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T0	PRJNA468452	
-201607_SubstrateInc_9to19.P_F_S_T0	ena_name_match	P.F.S.T0	SRR7690566	SAMN09199198	SRS3667370	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T0	PRJNA468452	
+201607_SubstrateInc_9to19.P_F_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11059932	SAMN09199198		Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T0	PRJNA468452	
+201607_SubstrateInc_9to19.P_F_S_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7690566	SAMN09199198		Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T0	PRJNA468452	
 201607_SubstrateInc_9to19.P_F_S_T0.d2	ena_name_match	P.F.S.T0	SRR11059932	SAMN09199198	SRS3667370	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T0	PRJNA468452	
 201607_SubstrateInc_9to19.P_F_S_T0.d2	ena_name_match	P.F.S.T0	SRR7690566	SAMN09199198	SRS3667370	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T0	PRJNA468452	
-201607_SubstrateInc_9to19.P_F_S_T100_v12	ena_name_match	P.F.S.T100.v12	SRR30280153	SAMN43207373	SRS22380582	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T100.v12	PRJNA1148597	
+201607_SubstrateInc_9to19.P_F_S_T100_v12	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280153	SAMN43207373		Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T100.v12	PRJNA1148597	
 201607_SubstrateInc_9to19.P_F_S_T25.d1	ena_name_match	P.F.S.T25	SRR23410277	SAMN09200064	SRS3667371	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T25	PRJNA468453	
 201607_SubstrateInc_9to19.P_F_S_T25.d1	ena_name_match	P.F.S.T25	SRR7690567	SAMN09200064	SRS3667371	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T25	PRJNA468453	
 201607_SubstrateInc_9to19.P_F_S_T25.d2	ena_name_match	P.F.S.T25	SRR23410277	SAMN09200064	SRS3667371	Peat soil microbial communities from Stordalen Mire, Sweden - P.F.S.T25	PRJNA468453	
@@ -517,127 +508,146 @@ MainAutochamber.201707_S_3_20to24	temporal_paper_reads_table	MainAutochamber.201
 201607_Wrighton_Bioreactor.STM_0716_E_M_E061	ena_name_match	STM_0716_E_M_E061	SRR29884469	SAMN42585978	SRS22046135	fen microcosm- unamended day 35	PRJNA1137330	
 201607_Wrighton_Bioreactor.STM_0716_E_M_E065	ena_name_match	STM_0716_E_M_E065	SRR29884468	SAMN42585979	SRS22046133	fen microcosm- CT day 35	PRJNA1137330	
 201607_Wrighton_Bioreactor.STM_0716_E_M_E069	ena_name_match	STM_0716_E_M_E069	SRR29884467	SAMN42585980	SRS22046134	fen microcosm- catechin day 35	PRJNA1137330	
-201610_SIP_0to5.Bog_Labelled_R1_T1_F2	ena_name_match	I_Bog_E1_2	SRR8553822	SAMN10864235	SRS4346786	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E1_2	PRJNA518330	
-201610_SIP_0to5.Bog_Labelled_R1_T1_F3	ena_name_match	I_Bog_E1_3	SRR8553821	SAMN10863994	SRS4346785	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E1_3	PRJNA518331	
-201610_SIP_0to5.Bog_Labelled_R1_T2_F1	ena_name_match	II_Bog_E1_1	SRR8553952	SAMN10864021	SRS4346916	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E1_1	PRJNA518349	
-201610_SIP_0to5.Bog_Labelled_R1_T2_F3	ena_name_match	II_Bog_E1_3	SRR9021104	SAMN11532863	SRS4730335	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E1_3	PRJNA539561	
-201610_SIP_0to5.Bog_Labelled_R1_T2_F3	ena_name_match	II_Bog_E1_3	SRR9021105	SAMN11532863	SRS4730335	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E1_3	PRJNA539561	
-201610_SIP_0to5.Bog_Labelled_R1_T3_F2	ena_name_match	III_Bog_E1_2	SRR8554892	SAMN10863977	SRS4347520	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_E1_2	PRJNA518393	
-201610_SIP_0to5.Bog_Labelled_R1_T3_F3	ena_name_match	III_Bog_E1_3	SRR8554897	SAMN10863976	SRS4347523	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_E1_3	PRJNA518394	
-201610_SIP_0to5.Bog_Labelled_R2_T1_F3	ena_name_match	I_Bog_E2_3	SRR8475545	SAMN10351099	SRS4280861	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E2_3	PRJNA502764	
-201610_SIP_0to5.Bog_Labelled_R2_T2_F1	ena_name_match	II_Bog_E2_1	SRR9021103	SAMN11532365	SRS4730334	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E2_1	PRJNA539562	
-201610_SIP_0to5.Bog_Labelled_R2_T2_F2	ena_name_match	II_Bog_E2_2	SRR8553981	SAMN10864020	SRS4346944	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E2_2	PRJNA518350	
-201610_SIP_0to5.Bog_Labelled_R2_T2_F3	ena_name_match	II_Bog_E2_3	SRR8553977	SAMN10864006	SRS4346940	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E2_3	PRJNA518351	
-201610_SIP_0to5.Bog_Labelled_R2_T3_F1	ena_name_match	III_Bog_E2_1	SRR8554894	SAMN10863958	SRS4347521	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_E2_1	PRJNA518395	
-201610_SIP_0to5.Bog_Labelled_R2_T3_F3	ena_name_match	III_Bog_E2_3	SRR8554899	SAMN10863975	SRS4347525	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_E2_3	PRJNA518496	
-201610_SIP_0to5.Bog_Labelled_R3_T1_F1	ena_name_match	I_Bog_E3_1	SRR8553829	SAMN10864438	SRS4346793	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E3_1	PRJNA518333	
-201610_SIP_0to5.Bog_Labelled_R3_T1_F2	ena_name_match	I_Bog_E3_2	SRR8475547	SAMN10350947	SRS4280863	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E3_2	PRJNA502765	
-201610_SIP_0to5.Bog_Labelled_R3_T1_F3	ena_name_match	I_Bog_E3_3	SRR9021073	SAMN11532089	SRS4730328	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E3_3	PRJNA539551	
-201610_SIP_0to5.Bog_Labelled_R3_T2_F1	ena_name_match	II_Bog_E3_1	SRR8553982	SAMN10864236	SRS4346945	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E3_1	PRJNA518352	
-201610_SIP_0to5.Bog_Labelled_R3_T2_F2	ena_name_match	II_Bog_E3_2	SRR9021112	SAMN11532265	SRS4730342	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E3_2	PRJNA539563	
-201610_SIP_0to5.Bog_Labelled_R3_T2_F3	ena_name_match	II_Bog_E3_3	SRR9021114	SAMN11532954	SRS4730344	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E3_3	PRJNA539564	
-201610_SIP_0to5.Bog_None_R1_T0	ena_name_match	Bog_T0_1	SRR8556220	SAMN10863960	SRS4348797	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Bog_T0_1	PRJNA518542	
-201610_SIP_0to5.Bog_None_R2_T0	ena_name_match	Bog_T0_2	SRR9648400	SAMN11532526	SRS5067329	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Bog_T0_2	PRJNA539581	
-201610_SIP_0to5.Bog_Unlabelled_R1_T1_F2	ena_name_match	I_Bog_N1_2	SRR8553828	SAMN10863993	SRS4346792	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N1_2	PRJNA518334	
-201610_SIP_0to5.Bog_Unlabelled_R1_T1_F3	ena_name_match	I_Bog_N1_3	SRR8475549	SAMN10351331	SRS4280865	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N1_3	PRJNA502767	
-201610_SIP_0to5.Bog_Unlabelled_R1_T2_F1	ena_name_match	II_Bog_N1_1	SRR9021116	SAMN11532364	SRS4730346	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N1_1	PRJNA539565	
-201610_SIP_0to5.Bog_Unlabelled_R1_T2_F2	ena_name_match	II_Bog_N1_2	SRR8554006	SAMN10863985	SRS4346969	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N1_2	PRJNA518353	
-201610_SIP_0to5.Bog_Unlabelled_R1_T3_F1	ena_name_match	III_Bog_N1_1	SRR8554905	SAMN10864383	SRS4347531	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N1_1	PRJNA518497	
-201610_SIP_0to5.Bog_Unlabelled_R1_T3_F2	ena_name_match	III_Bog_N1_2	SRR8554904	SAMN10864003	SRS4347530	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N1_2	PRJNA518498	
-201610_SIP_0to5.Bog_Unlabelled_R1_T3_F3	ena_name_match	III_Bog_N1_3	SRR8555042	SAMN10863974	SRS4347666	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N1_3	PRJNA518499	
-201610_SIP_0to5.Bog_Unlabelled_R2_T1_F2	ena_name_match	I_Bog_N2_2	SRR8475548	SAMN10351347	SRS4280864	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N2_2	PRJNA502769	
-201610_SIP_0to5.Bog_Unlabelled_R2_T1_F3	ena_name_match	I_Bog_N2_3	SRR9021064	SAMN11532530	SRS4730325	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N2_3	PRJNA539552	
-201610_SIP_0to5.Bog_Unlabelled_R2_T2_F1	ena_name_match	II_Bog_N2_1	SRR8554049	SAMN10863984	SRS4347012	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N2_1	PRJNA518354	
-201610_SIP_0to5.Bog_Unlabelled_R2_T2_F2	ena_name_match	II_Bog_N2_2	SRR8554043	SAMN10864369	SRS4347006	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N2_2	PRJNA518355	
-201610_SIP_0to5.Bog_Unlabelled_R2_T2_F3	ena_name_match	II_Bog_N2_3	SRR9021113	SAMN11533412	SRS4730343	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N2_3	PRJNA539567	
-201610_SIP_0to5.Bog_Unlabelled_R2_T3_F1	ena_name_match	III_Bog_N2_1	SRR8555051	SAMN10864278	SRS4347673	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N2_1	PRJNA518500	
-201610_SIP_0to5.Bog_Unlabelled_R2_T3_F2	ena_name_match	III_Bog_N2_2	SRR8555128	SAMN10863973	SRS4347748	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N2_2	PRJNA518501	
-201610_SIP_0to5.Bog_Unlabelled_R2_T3_F3	ena_name_match	III_Bog_N2_3	SRR8555127	SAMN10864312	SRS4347747	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N2_3	PRJNA518502	
-201610_SIP_0to5.Bog_Unlabelled_R3_T1_F2	ena_name_match	I_Bog_N3_2	SRR8553831	SAMN10864439	SRS4346795	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N3_2	PRJNA518336	
-201610_SIP_0to5.Bog_Unlabelled_R3_T1_F3	ena_name_match	I_Bog_N3_3	SRR8553830	SAMN10863992	SRS4346794	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N3_3	PRJNA518337	
-201610_SIP_0to5.Bog_Unlabelled_R3_T2_F1	ena_name_match	II_Bog_N3_1	SRR8554046	SAMN10864005	SRS4347009	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N3_1	PRJNA518356	
-201610_SIP_0to5.Bog_Unlabelled_R3_T2_F2	ena_name_match	II_Bog_N3_2	SRR9021115	SAMN11532280	SRS4730345	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N3_2	PRJNA539568	
-201610_SIP_0to5.Bog_Unlabelled_R3_T2_F3	ena_name_match	II_Bog_N3_3	SRR9021166	SAMN11528530	SRS4730350	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N3_3	PRJNA539569	
-201610_SIP_0to5.Bog_Unlabelled_R3_T3_F1	ena_name_match	III_Bog_N3_1	SRR8555123	SAMN10864002	SRS4347744	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N3_1	PRJNA518503	
-201610_SIP_0to5.Bog_Unlabelled_R3_T3_F2	ena_name_match	III_Bog_N3_2	SRR8555068	SAMN10864228	SRS4347690	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N3_2	PRJNA518504	
-201610_SIP_0to5.Bog_Unlabelled_R3_T3_F3	ena_name_match	III_Bog_N3_3	SRR8555122	SAMN10864001	SRS4347743	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N3_3	PRJNA518505	
-201610_SIP_0to5.Fen_Labelled_R1_T1_F2	ena_name_match	I_Fen_E1_2	SRR8475651	SAMN10350946	SRS4280931	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E1_2	PRJNA502771	
-201610_SIP_0to5.Fen_Labelled_R1_T1_F3	ena_name_match	I_Fen_E1_3	SRR8475652	SAMN10351150	SRS4280932	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E1_3	PRJNA502772	
-201610_SIP_0to5.Fen_Labelled_R1_T1_F4	ena_name_match	I_Fen_E1_4	SRR8554879	SAMN10864011	SRS4347507	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E1_4	PRJNA518381	
-201610_SIP_0to5.Fen_Labelled_R1_T2_F1	ena_name_match	II_Fen_E1_1	SRR8554042	SAMN10864019	SRS4347005	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E1_1	PRJNA518357	
-201610_SIP_0to5.Fen_Labelled_R1_T2_F2	ena_name_match	II_Fen_E1_2	SRR9021244	SAMN11532876	SRS4730428	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E1_2	PRJNA539570	
-201610_SIP_0to5.Fen_Labelled_R1_T2_F3	ena_name_match	II_Fen_E1_3	SRR9021245	SAMN11532531	SRS4730429	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E1_3	PRJNA539571	
-201610_SIP_0to5.Fen_Labelled_R1_T2_F4	ena_name_match	II_Fen_E1_4	SRR8554887	SAMN10864008	SRS4347515	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E1_4	PRJNA518387	
-201610_SIP_0to5.Fen_Labelled_R1_T3_F4	ena_name_match	III_Fen_E1_4	SRR8555679	SAMN10864249	SRS4348278	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E1_4	PRJNA518509	
-201610_SIP_0to5.Fen_Labelled_R2_T1_F1	ena_name_match	I_Fen_E2_1	SRR8553834	SAMN10864440	SRS4346798	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E2_1	PRJNA518338	
-201610_SIP_0to5.Fen_Labelled_R2_T1_F2	ena_name_match	I_Fen_E2_2	SRR8475653	SAMN10350945	SRS4280933	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E2_2	PRJNA502773	
-201610_SIP_0to5.Fen_Labelled_R2_T1_F3	ena_name_match	I_Fen_E2_3	SRR9020977	SAMN11533331	SRS4730239	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E2_3	PRJNA539553	
-201610_SIP_0to5.Fen_Labelled_R2_T1_F4	ena_name_match	I_Fen_E2_4	SRR8554878	SAMN10864276	SRS4347506	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E2_4	PRJNA518382	
-201610_SIP_0to5.Fen_Labelled_R2_T2_F1	ena_name_match	II_Fen_E2_1	SRR8554074	SAMN10864273	SRS4347036	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E2_1	PRJNA518358	
-201610_SIP_0to5.Fen_Labelled_R2_T2_F2	ena_name_match	II_Fen_E2_2	SRR9021243	SAMN11532663	SRS4730427	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E2_2	PRJNA539572	
-201610_SIP_0to5.Fen_Labelled_R2_T2_F3	ena_name_match	II_Fen_E2_3	SRR9021249	SAMN11532864	SRS4730433	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E2_3	PRJNA539573	
-201610_SIP_0to5.Fen_Labelled_R2_T2_F4	ena_name_match	II_Fen_E2_4	SRR8554885	SAMN10864373	SRS4347513	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E2_4	PRJNA518388	
-201610_SIP_0to5.Fen_Labelled_R2_T3_F1	ena_name_match	III_Fen_E2_1	SRR8555677	SAMN10863971	SRS4348277	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E2_1	PRJNA518510	
-201610_SIP_0to5.Fen_Labelled_R2_T3_F2	ena_name_match	III_Fen_E2_2	SRR8555681	SAMN10863970	SRS4348280	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E2_2	PRJNA518511	
-201610_SIP_0to5.Fen_Labelled_R2_T3_F3	ena_name_match	III_Fen_E2_3	SRR8555691	SAMN10864250	SRS4348290	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E2_3	PRJNA518512	
-201610_SIP_0to5.Fen_Labelled_R2_T3_F4	ena_name_match	III_Fen_E2_4	SRR8555683	SAMN10864324	SRS4348282	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E2_4	PRJNA518513	
-201610_SIP_0to5.Fen_Labelled_R3_T1_F1	ena_name_match	I_Fen_E3_1	SRR8475662	SAMN10351348	SRS4280942	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E3_1	PRJNA502774	
-201610_SIP_0to5.Fen_Labelled_R3_T1_F2	ena_name_match	I_Fen_E3_2	SRR8553843	SAMN10864025	SRS4346807	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E3_2	PRJNA518339	
-201610_SIP_0to5.Fen_Labelled_R3_T1_F3	ena_name_match	I_Fen_E3_3	SRR8476209	SAMN10351075	SRS4281482	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E3_3	PRJNA502775	
-201610_SIP_0to5.Fen_Labelled_R3_T1_F4	ena_name_match	I_Fen_E3_4	SRR8554881	SAMN10864010	SRS4347509	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E3_4	PRJNA518383	
-201610_SIP_0to5.Fen_Labelled_R3_T2_F1	ena_name_match	II_Fen_E3_1	SRR8554076	SAMN10864018	SRS4347038	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E3_1	PRJNA518359	
-201610_SIP_0to5.Fen_Labelled_R3_T2_F2	ena_name_match	II_Fen_E3_2	SRR9021247	SAMN11532363	SRS4730431	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E3_2	PRJNA539574	
-201610_SIP_0to5.Fen_Labelled_R3_T2_F3	ena_name_match	II_Fen_E3_3	SRR9021246	SAMN11533336	SRS4730430	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E3_3	PRJNA539575	
-201610_SIP_0to5.Fen_Labelled_R3_T2_F4	ena_name_match	II_Fen_E3_4	SRR8554888	SAMN10863978	SRS4347516	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E3_4	PRJNA518389	
-201610_SIP_0to5.Fen_None_R1_T0	ena_name_match	Fen_T0_1	SRR8556258	SAMN10863989	SRS4348834	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Fen_T0_1	PRJNA518544	
-201610_SIP_0to5.Fen_None_R2_T0	ena_name_match	Fen_T0_2	SRR9023608	SAMN11532366	SRS4731524	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Fen_T0_2	PRJNA539582	
-201610_SIP_0to5.Fen_None_R3_T0	ena_name_match	Fen_T0_3	SRR8556252	SAMN10864431	SRS4348829	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Fen_T0_3	PRJNA518545	
-201610_SIP_0to5.Fen_Unlabelled_R1_T1_F1	ena_name_match	I_Fen_N1_1	SRR9020976	SAMN11532509	SRS4730238	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N1_1	PRJNA539554	
-201610_SIP_0to5.Fen_Unlabelled_R1_T1_F2	ena_name_match	I_Fen_N1_2	SRR8476221	SAMN10350944	SRS4281493	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N1_2	PRJNA502776	
-201610_SIP_0to5.Fen_Unlabelled_R1_T1_F3	ena_name_match	I_Fen_N1_3	SRR8553848	SAMN10864024	SRS4346812	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N1_3	PRJNA518340	
-201610_SIP_0to5.Fen_Unlabelled_R1_T1_F4	ena_name_match	I_Fen_N1_4	SRR8554880	SAMN10864315	SRS4347508	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N1_4	PRJNA518384	
-201610_SIP_0to5.Fen_Unlabelled_R1_T2_F1	ena_name_match	II_Fen_N1_1	SRR8554078	SAMN10864274	SRS4347040	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N1_1	PRJNA518360	
-201610_SIP_0to5.Fen_Unlabelled_R1_T2_F2	ena_name_match	II_Fen_N1_2	SRR9021270	SAMN11532528	SRS4730434	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N1_2	PRJNA539576	
-201610_SIP_0to5.Fen_Unlabelled_R1_T2_F3	ena_name_match	II_Fen_N1_3	SRR8554077	SAMN10864370	SRS4347039	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N1_3	PRJNA518361	
-201610_SIP_0to5.Fen_Unlabelled_R1_T2_F4	ena_name_match	II_Fen_N1_4	SRR8554891	SAMN10864237	SRS4347519	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N1_4	PRJNA518390	
-201610_SIP_0to5.Fen_Unlabelled_R1_T3_F1	ena_name_match	III_Fen_N1_1	SRR8555684	SAMN10863999	SRS4348283	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N1_1	PRJNA518514	
-201610_SIP_0to5.Fen_Unlabelled_R1_T3_F2	ena_name_match	III_Fen_N1_2	SRR8555682	SAMN10863969	SRS4348281	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N1_2	PRJNA518515	
-201610_SIP_0to5.Fen_Unlabelled_R1_T3_F3	ena_name_match	III_Fen_N1_3	SRR8555678	SAMN10863998	SRS4348276	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N1_3	PRJNA518516	
-201610_SIP_0to5.Fen_Unlabelled_R1_T3_F4	ena_name_match	III_Fen_N1_4	SRR8555680	SAMN10864251	SRS4348279	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N1_4	PRJNA518517	
-201610_SIP_0to5.Fen_Unlabelled_R2_T1_F1	ena_name_match	I_Fen_N2_1	SRR8476227	SAMN10350943	SRS4281499	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N2_1	PRJNA502777	
-201610_SIP_0to5.Fen_Unlabelled_R2_T1_F2	ena_name_match	I_Fen_N2_2	SRR8476228	SAMN10351100	SRS4281500	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N2_2	PRJNA502778	
-201610_SIP_0to5.Fen_Unlabelled_R2_T1_F3	ena_name_match	I_Fen_N2_3	SRR8553847	SAMN10863959	SRS4346811	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N2_3	PRJNA518341	
-201610_SIP_0to5.Fen_Unlabelled_R2_T1_F4	ena_name_match	I_Fen_N2_4	SRR8554883	SAMN10864009	SRS4347511	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N2_4	PRJNA518385	
-201610_SIP_0to5.Fen_Unlabelled_R2_T3_F1	ena_name_match	III_Fen_N2_1	SRR8555692	SAMN10864384	SRS4348291	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N2_1	PRJNA518518	
-201610_SIP_0to5.Fen_Unlabelled_R2_T3_F2	ena_name_match	III_Fen_N2_2	SRR8555696	SAMN10863968	SRS4348295	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N2_2	PRJNA518519	
-201610_SIP_0to5.Fen_Unlabelled_R2_T3_F3	ena_name_match	III_Fen_N2_3	SRR8555697	SAMN10863997	SRS4348296	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N2_3	PRJNA518520	
-201610_SIP_0to5.Fen_Unlabelled_R2_T3_F4	ena_name_match	III_Fen_N2_4	SRR8555694	SAMN10864307	SRS4348293	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N2_4	PRJNA518521	
-201610_SIP_0to5.Fen_Unlabelled_R3_T1_F1	ena_name_match	I_Fen_N3_1	SRR9021057	SAMN11532193	SRS4730318	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N3_1	PRJNA539555	
-201610_SIP_0to5.Fen_Unlabelled_R3_T1_F2	ena_name_match	I_Fen_N3_2	SRR8553849	SAMN10864425	SRS4346813	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N3_2	PRJNA518342	
-201610_SIP_0to5.Fen_Unlabelled_R3_T1_F3	ena_name_match	I_Fen_N3_3	SRR9020972	SAMN11528532	SRS4730235	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N3_3	PRJNA539556	
-201610_SIP_0to5.Fen_Unlabelled_R3_T1_F4	ena_name_match	I_Fen_N3_4	SRR8554886	SAMN10864004	SRS4347514	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N3_4	PRJNA518386	
-201610_SIP_0to5.Fen_Unlabelled_R3_T2_F1	ena_name_match	II_Fen_N3_1	SRR9021248	SAMN11532925	SRS4730432	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N3_1	PRJNA539577	
-201610_SIP_0to5.Fen_Unlabelled_R3_T2_F2	ena_name_match	II_Fen_N3_2	SRR8554079	SAMN10864017	SRS4347041	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N3_2	PRJNA518362	
-201610_SIP_0to5.Fen_Unlabelled_R3_T2_F3	ena_name_match	II_Fen_N3_3	SRR8554080	SAMN10863983	SRS4347042	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N3_3	PRJNA518363	
-201610_SIP_0to5.Fen_Unlabelled_R3_T2_F4	ena_name_match	II_Fen_N3_4	SRR8554889	SAMN10864382	SRS4347517	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N3_4	PRJNA518391	
-201610_SIP_0to5.Fen_Unlabelled_R3_T3_F1	ena_name_match	III_Fen_N3_1	SRR8555698	SAMN10864385	SRS4348297	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_1	PRJNA518522	
-201610_SIP_0to5.Fen_Unlabelled_R3_T3_F2	ena_name_match	III_Fen_N3_2	SRR9023237	SAMN11532194	SRS4731154	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_2	PRJNA539579	
-201610_SIP_0to5.Fen_Unlabelled_R3_T3_F2	ena_name_match	III_Fen_N3_2	SRR9023238	SAMN11532194	SRS4731154	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_2	PRJNA539579	
-201610_SIP_0to5.Fen_Unlabelled_R3_T3_F3	ena_name_match	III_Fen_N3_3	SRR8555695	SAMN10863996	SRS4348294	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_3	PRJNA518523	
-201610_SIP_0to5.Fen_Unlabelled_R3_T3_F4	ena_name_match	III_Fen_N3_4	SRR8555699	SAMN10863967	SRS4348298	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_4	PRJNA518524	
-201610_SIP_0to5.Palsa_Labelled_R1_T2_F1	ena_name_match	II_Palsa_E1_1	SRR8554084	SAMN10864318	SRS4347044	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_E1_1	PRJNA518364	
-201610_SIP_0to5.Palsa_Labelled_R1_T3_F2	ena_name_match	III_Palsa_E1_2	SRR8555693	SAMN10863995	SRS4348292	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_E1_2	PRJNA518526	
-201610_SIP_0to5.Palsa_Labelled_R2_T3_F3	ena_name_match	III_Palsa_E2_3	SRR8556065	SAMN10864238	SRS4348655	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_E2_3	PRJNA518530	
-201610_SIP_0to5.Palsa_Labelled_R3_T1_F3	ena_name_match	I_Palsa_E3_3	SRR8553858	SAMN10864429	SRS4346822	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Palsa_E3_3	PRJNA518345	
-201610_SIP_0to5.Palsa_None_R1_T0	ena_name_match	Palsa_T0_1	SRR8556255	SAMN10863988	SRS4348832	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Palsa_T0_1	PRJNA518546	
-201610_SIP_0to5.Palsa_Unlabelled_R1_T2_F3	ena_name_match	II_Palsa_N1_3	SRR8554095	SAMN10864306	SRS4347055	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_N1_3	PRJNA518374	
-201610_SIP_0to5.Palsa_Unlabelled_R1_T3_F3	ena_name_match	III_Palsa_N1_3	SRR8556103	SAMN10864325	SRS4348693	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_N1_3	PRJNA518536	
-201610_SIP_0to5.Palsa_Unlabelled_R2_T2_F3	ena_name_match	II_Palsa_N2_3	SRR8554098	SAMN10863980	SRS4347058	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_N2_3	PRJNA518377	
-201610_SIP_0to5.Palsa_Unlabelled_R2_T3_F2	ena_name_match	III_Palsa_N2_2	SRR8556125	SAMN10863962	SRS4348702	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_N2_2	PRJNA518538	
-201610_SIP_0to5.Palsa_Unlabelled_R3_T1_F2	ena_name_match	I_Palsa_N3_2	SRR8553886	SAMN10864368	SRS4346850	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Palsa_N3_2	PRJNA518347	
-201610_SIP_0to5.Palsa_Unlabelled_R3_T1_F3	ena_name_match	I_Palsa_N3_3	SRR8553891	SAMN10864022	SRS4346855	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Palsa_N3_3	PRJNA518348	
-201610_SIP_0to5.Palsa_Unlabelled_R3_T2_F2	ena_name_match	II_Palsa_N3_2	SRR8554099	SAMN10864430	SRS4347059	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_N3_2	PRJNA518379	
-201610_SIP_0to5.Palsa_Unlabelled_R3_T3_F2	ena_name_match	III_Palsa_N3_2	SRR8556137	SAMN10863961	SRS4348714	Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_N3_2	PRJNA518540	
+201610_SIP_0to5.Bog_Labelled_R1_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553822	SAMN10864235		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E1_2	PRJNA518330	
+201610_SIP_0to5.Bog_Labelled_R1_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553821	SAMN10863994		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E1_3	PRJNA518331	
+201610_SIP_0to5.Bog_Labelled_R1_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553952	SAMN10864021		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E1_1	PRJNA518349	
+201610_SIP_0to5.Bog_Labelled_R1_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021104	SAMN11532863		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E1_3	PRJNA539561	
+201610_SIP_0to5.Bog_Labelled_R1_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021105	SAMN11532863		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E1_3	PRJNA539561	
+201610_SIP_0to5.Bog_Labelled_R1_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554892	SAMN10863977		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_E1_2	PRJNA518393	
+201610_SIP_0to5.Bog_Labelled_R1_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554897	SAMN10863976		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_E1_3	PRJNA518394	
+201610_SIP_0to5.Bog_Labelled_R2_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8475545	SAMN10351099		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E2_3	PRJNA502764	
+201610_SIP_0to5.Bog_Labelled_R2_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021103	SAMN11532365		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E2_1	PRJNA539562	
+201610_SIP_0to5.Bog_Labelled_R2_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553981	SAMN10864020		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E2_2	PRJNA518350	
+201610_SIP_0to5.Bog_Labelled_R2_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553977	SAMN10864006		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E2_3	PRJNA518351	
+201610_SIP_0to5.Bog_Labelled_R2_T3_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554894	SAMN10863958		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_E2_1	PRJNA518395	
+201610_SIP_0to5.Bog_Labelled_R2_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554899	SAMN10863975		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_E2_3	PRJNA518496	
+201610_SIP_0to5.Bog_Labelled_R3_T1_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553829	SAMN10864438		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E3_1	PRJNA518333	
+201610_SIP_0to5.Bog_Labelled_R3_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8475547	SAMN10350947		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E3_2	PRJNA502765	
+201610_SIP_0to5.Bog_Labelled_R3_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021073	SAMN11532089		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_E3_3	PRJNA539551	
+201610_SIP_0to5.Bog_Labelled_R3_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553982	SAMN10864236		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E3_1	PRJNA518352	
+201610_SIP_0to5.Bog_Labelled_R3_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021112	SAMN11532265		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E3_2	PRJNA539563	
+201610_SIP_0to5.Bog_Labelled_R3_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021114	SAMN11532954		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_E3_3	PRJNA539564	
+201610_SIP_0to5.Bog_None_R1_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8556220	SAMN10863960		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Bog_T0_1	PRJNA518542	
+201610_SIP_0to5.Bog_None_R1_T1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12603941	SAMN15739580		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_C1	PRJNA653820	
+201610_SIP_0to5.Bog_None_R1_T3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12666278	SAMN15741233		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_C1	PRJNA654074	
+201610_SIP_0to5.Bog_None_R2_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9648400	SAMN11532526		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Bog_T0_2	PRJNA539581	
+201610_SIP_0to5.Bog_None_R2_T1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12603939	SAMN15741806		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_C2	PRJNA653821	
+201610_SIP_0to5.Bog_None_R2_T2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12666236	SAMN15741612		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_C2	PRJNA653776	
+201610_SIP_0to5.Bog_None_R3_T1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12603940	SAMN15740713		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_C3	PRJNA654071	
+201610_SIP_0to5.Bog_None_R3_T2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12666237	SAMN15741582		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_C3	PRJNA654072	
+201610_SIP_0to5.Bog_None_R3_T3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11846815	SAMN14505368		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_C3	PRJNA618056	
+201610_SIP_0to5.Bog_UnlabelledCrossed_R1_T3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11847918	SAMN14506204		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_F1	PRJNA618062	
+201610_SIP_0to5.Bog_UnlabelledCrossed_R2_T3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11847930	SAMN14505820		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_F2	PRJNA618063	
+201610_SIP_0to5.Bog_Unlabelled_R1_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553828	SAMN10863993		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N1_2	PRJNA518334	
+201610_SIP_0to5.Bog_Unlabelled_R1_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8475549	SAMN10351331		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N1_3	PRJNA502767	
+201610_SIP_0to5.Bog_Unlabelled_R1_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021116	SAMN11532364		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N1_1	PRJNA539565	
+201610_SIP_0to5.Bog_Unlabelled_R1_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554006	SAMN10863985		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N1_2	PRJNA518353	
+201610_SIP_0to5.Bog_Unlabelled_R1_T3_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554905	SAMN10864383		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N1_1	PRJNA518497	
+201610_SIP_0to5.Bog_Unlabelled_R1_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554904	SAMN10864003		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N1_2	PRJNA518498	
+201610_SIP_0to5.Bog_Unlabelled_R1_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555042	SAMN10863974		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N1_3	PRJNA518499	
+201610_SIP_0to5.Bog_Unlabelled_R2_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8475548	SAMN10351347		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N2_2	PRJNA502769	
+201610_SIP_0to5.Bog_Unlabelled_R2_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021064	SAMN11532530		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N2_3	PRJNA539552	
+201610_SIP_0to5.Bog_Unlabelled_R2_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554049	SAMN10863984		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N2_1	PRJNA518354	
+201610_SIP_0to5.Bog_Unlabelled_R2_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554043	SAMN10864369		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N2_2	PRJNA518355	
+201610_SIP_0to5.Bog_Unlabelled_R2_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021113	SAMN11533412		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N2_3	PRJNA539567	
+201610_SIP_0to5.Bog_Unlabelled_R2_T3_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555051	SAMN10864278		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N2_1	PRJNA518500	
+201610_SIP_0to5.Bog_Unlabelled_R2_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555128	SAMN10863973		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N2_2	PRJNA518501	
+201610_SIP_0to5.Bog_Unlabelled_R2_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555127	SAMN10864312		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N2_3	PRJNA518502	
+201610_SIP_0to5.Bog_Unlabelled_R3_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553831	SAMN10864439		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N3_2	PRJNA518336	
+201610_SIP_0to5.Bog_Unlabelled_R3_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553830	SAMN10863992		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Bog_N3_3	PRJNA518337	
+201610_SIP_0to5.Bog_Unlabelled_R3_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554046	SAMN10864005		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N3_1	PRJNA518356	
+201610_SIP_0to5.Bog_Unlabelled_R3_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021115	SAMN11532280		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N3_2	PRJNA539568	
+201610_SIP_0to5.Bog_Unlabelled_R3_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021166	SAMN11528530		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Bog_N3_3	PRJNA539569	
+201610_SIP_0to5.Bog_Unlabelled_R3_T3_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555123	SAMN10864002		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N3_1	PRJNA518503	
+201610_SIP_0to5.Bog_Unlabelled_R3_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555068	SAMN10864228		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N3_2	PRJNA518504	
+201610_SIP_0to5.Bog_Unlabelled_R3_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555122	SAMN10864001		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Bog_N3_3	PRJNA518505	
+201610_SIP_0to5.Fen_Labelled_R1_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8475651	SAMN10350946		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E1_2	PRJNA502771	
+201610_SIP_0to5.Fen_Labelled_R1_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8475652	SAMN10351150		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E1_3	PRJNA502772	
+201610_SIP_0to5.Fen_Labelled_R1_T1_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554879	SAMN10864011		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E1_4	PRJNA518381	
+201610_SIP_0to5.Fen_Labelled_R1_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554042	SAMN10864019		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E1_1	PRJNA518357	
+201610_SIP_0to5.Fen_Labelled_R1_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021244	SAMN11532876		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E1_2	PRJNA539570	
+201610_SIP_0to5.Fen_Labelled_R1_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021245	SAMN11532531		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E1_3	PRJNA539571	
+201610_SIP_0to5.Fen_Labelled_R1_T2_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554887	SAMN10864008		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E1_4	PRJNA518387	
+201610_SIP_0to5.Fen_Labelled_R1_T3_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555679	SAMN10864249		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E1_4	PRJNA518509	
+201610_SIP_0to5.Fen_Labelled_R2_T1_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553834	SAMN10864440		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E2_1	PRJNA518338	
+201610_SIP_0to5.Fen_Labelled_R2_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8475653	SAMN10350945		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E2_2	PRJNA502773	
+201610_SIP_0to5.Fen_Labelled_R2_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9020977	SAMN11533331		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E2_3	PRJNA539553	
+201610_SIP_0to5.Fen_Labelled_R2_T1_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554878	SAMN10864276		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E2_4	PRJNA518382	
+201610_SIP_0to5.Fen_Labelled_R2_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554074	SAMN10864273		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E2_1	PRJNA518358	
+201610_SIP_0to5.Fen_Labelled_R2_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021243	SAMN11532663		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E2_2	PRJNA539572	
+201610_SIP_0to5.Fen_Labelled_R2_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021249	SAMN11532864		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E2_3	PRJNA539573	
+201610_SIP_0to5.Fen_Labelled_R2_T2_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554885	SAMN10864373		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E2_4	PRJNA518388	
+201610_SIP_0to5.Fen_Labelled_R2_T3_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555677	SAMN10863971		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E2_1	PRJNA518510	
+201610_SIP_0to5.Fen_Labelled_R2_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555681	SAMN10863970		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E2_2	PRJNA518511	
+201610_SIP_0to5.Fen_Labelled_R2_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555691	SAMN10864250		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E2_3	PRJNA518512	
+201610_SIP_0to5.Fen_Labelled_R2_T3_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555683	SAMN10864324		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_E2_4	PRJNA518513	
+201610_SIP_0to5.Fen_Labelled_R3_T1_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8475662	SAMN10351348		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E3_1	PRJNA502774	
+201610_SIP_0to5.Fen_Labelled_R3_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553843	SAMN10864025		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E3_2	PRJNA518339	
+201610_SIP_0to5.Fen_Labelled_R3_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8476209	SAMN10351075		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E3_3	PRJNA502775	
+201610_SIP_0to5.Fen_Labelled_R3_T1_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554881	SAMN10864010		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_E3_4	PRJNA518383	
+201610_SIP_0to5.Fen_Labelled_R3_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554076	SAMN10864018		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E3_1	PRJNA518359	
+201610_SIP_0to5.Fen_Labelled_R3_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021247	SAMN11532363		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E3_2	PRJNA539574	
+201610_SIP_0to5.Fen_Labelled_R3_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021246	SAMN11533336		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E3_3	PRJNA539575	
+201610_SIP_0to5.Fen_Labelled_R3_T2_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554888	SAMN10863978		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_E3_4	PRJNA518389	
+201610_SIP_0to5.Fen_None_R1_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8556258	SAMN10863989		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Fen_T0_1	PRJNA518544	
+201610_SIP_0to5.Fen_None_R2_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9023608	SAMN11532366		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Fen_T0_2	PRJNA539582	
+201610_SIP_0to5.Fen_None_R2_T3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11846865	SAMN14505449		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_C2	PRJNA618058	
+201610_SIP_0to5.Fen_None_R3_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8556252	SAMN10864431		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Fen_T0_3	PRJNA518545	
+201610_SIP_0to5.Fen_UnlabelledCrossed_R1_T3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11847932	SAMN14505060		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - IV_Fen_F1	PRJNA618064	
+201610_SIP_0to5.Fen_UnlabelledCrossed_R2_T3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11847931	SAMN14505379		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - IV_Fen_F2	PRJNA618065	
+201610_SIP_0to5.Fen_Unlabelled_R1_T1_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9020976	SAMN11532509		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N1_1	PRJNA539554	
+201610_SIP_0to5.Fen_Unlabelled_R1_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8476221	SAMN10350944		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N1_2	PRJNA502776	
+201610_SIP_0to5.Fen_Unlabelled_R1_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553848	SAMN10864024		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N1_3	PRJNA518340	
+201610_SIP_0to5.Fen_Unlabelled_R1_T1_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554880	SAMN10864315		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N1_4	PRJNA518384	
+201610_SIP_0to5.Fen_Unlabelled_R1_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554078	SAMN10864274		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N1_1	PRJNA518360	
+201610_SIP_0to5.Fen_Unlabelled_R1_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021270	SAMN11532528		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N1_2	PRJNA539576	
+201610_SIP_0to5.Fen_Unlabelled_R1_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554077	SAMN10864370		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N1_3	PRJNA518361	
+201610_SIP_0to5.Fen_Unlabelled_R1_T2_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554891	SAMN10864237		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N1_4	PRJNA518390	
+201610_SIP_0to5.Fen_Unlabelled_R1_T3_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555684	SAMN10863999		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N1_1	PRJNA518514	
+201610_SIP_0to5.Fen_Unlabelled_R1_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555682	SAMN10863969		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N1_2	PRJNA518515	
+201610_SIP_0to5.Fen_Unlabelled_R1_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555678	SAMN10863998		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N1_3	PRJNA518516	
+201610_SIP_0to5.Fen_Unlabelled_R1_T3_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555680	SAMN10864251		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N1_4	PRJNA518517	
+201610_SIP_0to5.Fen_Unlabelled_R2_T1_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8476227	SAMN10350943		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N2_1	PRJNA502777	
+201610_SIP_0to5.Fen_Unlabelled_R2_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8476228	SAMN10351100		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N2_2	PRJNA502778	
+201610_SIP_0to5.Fen_Unlabelled_R2_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553847	SAMN10863959		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N2_3	PRJNA518341	
+201610_SIP_0to5.Fen_Unlabelled_R2_T1_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554883	SAMN10864009		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N2_4	PRJNA518385	
+201610_SIP_0to5.Fen_Unlabelled_R2_T3_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555692	SAMN10864384		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N2_1	PRJNA518518	
+201610_SIP_0to5.Fen_Unlabelled_R2_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555696	SAMN10863968		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N2_2	PRJNA518519	
+201610_SIP_0to5.Fen_Unlabelled_R2_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555697	SAMN10863997		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N2_3	PRJNA518520	
+201610_SIP_0to5.Fen_Unlabelled_R2_T3_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555694	SAMN10864307		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N2_4	PRJNA518521	
+201610_SIP_0to5.Fen_Unlabelled_R3_T1_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021057	SAMN11532193		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N3_1	PRJNA539555	
+201610_SIP_0to5.Fen_Unlabelled_R3_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553849	SAMN10864425		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N3_2	PRJNA518342	
+201610_SIP_0to5.Fen_Unlabelled_R3_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9020972	SAMN11528532		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N3_3	PRJNA539556	
+201610_SIP_0to5.Fen_Unlabelled_R3_T1_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554886	SAMN10864004		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Fen_N3_4	PRJNA518386	
+201610_SIP_0to5.Fen_Unlabelled_R3_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9021248	SAMN11532925		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N3_1	PRJNA539577	
+201610_SIP_0to5.Fen_Unlabelled_R3_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554079	SAMN10864017		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N3_2	PRJNA518362	
+201610_SIP_0to5.Fen_Unlabelled_R3_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554080	SAMN10863983		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N3_3	PRJNA518363	
+201610_SIP_0to5.Fen_Unlabelled_R3_T2_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554889	SAMN10864382		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Fen_N3_4	PRJNA518391	
+201610_SIP_0to5.Fen_Unlabelled_R3_T3_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555698	SAMN10864385		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_1	PRJNA518522	
+201610_SIP_0to5.Fen_Unlabelled_R3_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9023237	SAMN11532194		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_2	PRJNA539579	
+201610_SIP_0to5.Fen_Unlabelled_R3_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR9023238	SAMN11532194		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_2	PRJNA539579	
+201610_SIP_0to5.Fen_Unlabelled_R3_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555695	SAMN10863996		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_3	PRJNA518523	
+201610_SIP_0to5.Fen_Unlabelled_R3_T3_F4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555699	SAMN10863967		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Fen_N3_4	PRJNA518524	
+201610_SIP_0to5.Palsa_Labelled_R1_T2_F1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554084	SAMN10864318		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_E1_1	PRJNA518364	
+201610_SIP_0to5.Palsa_Labelled_R1_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8555693	SAMN10863995		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_E1_2	PRJNA518526	
+201610_SIP_0to5.Palsa_Labelled_R2_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8556065	SAMN10864238		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_E2_3	PRJNA518530	
+201610_SIP_0to5.Palsa_Labelled_R3_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553858	SAMN10864429		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Palsa_E3_3	PRJNA518345	
+201610_SIP_0to5.Palsa_None_R1_T0	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8556255	SAMN10863988		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - Palsa_T0_1	PRJNA518546	
+201610_SIP_0to5.Palsa_None_R1_T1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12666047	SAMN15739894		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Palsa_C1	PRJNA653801	
+201610_SIP_0to5.Palsa_None_R1_T2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12666235	SAMN15741593		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_C1	PRJNA654073	
+201610_SIP_0to5.Palsa_None_R2_T1	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12666046	SAMN15741929		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Palsa_C2	PRJNA653802	
+201610_SIP_0to5.Palsa_None_R2_T2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11846746	SAMN14504111		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_C2	PRJNA618053	
+201610_SIP_0to5.Palsa_None_R2_T3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11847510	SAMN14504110		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_C2	PRJNA618060	
+201610_SIP_0to5.Palsa_None_R3_T2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11846747	SAMN14503923		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_C3	PRJNA618054	
+201610_SIP_0to5.Palsa_None_R3_T3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11847361	SAMN14505476		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_C3	PRJNA618061	
+201610_SIP_0to5.Palsa_Unlabelled_R1_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554095	SAMN10864306		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_N1_3	PRJNA518374	
+201610_SIP_0to5.Palsa_Unlabelled_R1_T3_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8556103	SAMN10864325		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_N1_3	PRJNA518536	
+201610_SIP_0to5.Palsa_Unlabelled_R2_T2_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554098	SAMN10863980		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_N2_3	PRJNA518377	
+201610_SIP_0to5.Palsa_Unlabelled_R2_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8556125	SAMN10863962		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_N2_2	PRJNA518538	
+201610_SIP_0to5.Palsa_Unlabelled_R3_T1_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553886	SAMN10864368		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Palsa_N3_2	PRJNA518347	
+201610_SIP_0to5.Palsa_Unlabelled_R3_T1_F3	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8553891	SAMN10864022		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - I_Palsa_N3_3	PRJNA518348	
+201610_SIP_0to5.Palsa_Unlabelled_R3_T2_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8554099	SAMN10864430		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - II_Palsa_N3_2	PRJNA518379	
+201610_SIP_0to5.Palsa_Unlabelled_R3_T3_F2	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR8556137	SAMN10863961		Peat permafrost microbial communities from Stordalen Mire near Abisko, Sweden - III_Palsa_N3_2	PRJNA518540	
 201907_TempControlInc_9to19.BT-preinc-01_redo	ena_name_match	BT-preinc-01_redo	SRR35908957	SAMN52642884	SRS26952908	Peatland microbial communities from Stordalen Mire, Sweden - BT-preinc-01redo	PRJNA1342419	
 201907_TempControlInc_9to19.BT-preinc-02_redo	ena_name_match	BT-preinc-02_redo	SRR35909209	SAMN52641677	SRS26953056	Peatland microbial communities from Stordalen Mire, Sweden - BT-preinc-02redo	PRJNA1342907	
 201907_TempControlInc_9to19.BT-preinc-03_redo	ena_name_match	BT-preinc-03_redo	SRR35909172	SAMN52642026	SRS26953043	Peatland microbial communities from Stordalen Mire, Sweden - BT-preinc-03redo	PRJNA1342422	
@@ -663,16 +673,26 @@ MainAutochamber.201707_S_3_20to24	temporal_paper_reads_table	MainAutochamber.201
 201907_TempControlInc_9to19.BT26-09_D0	ena_name_match	BT26-09_D0	SRR35909168	SAMN52641611	SRS26953039	Peatland microbial communities from Stordalen Mire, Sweden - BT26-09_D0	PRJNA1342759	
 201907_TempControlInc_9to19.BT33-06_D100	ena_name_match	BT33-06_D100	SRR35909201	SAMN52641960	SRS26953048	Peatland microbial communities from Stordalen Mire, Sweden - BT33-06_D100	PRJNA1341877	
 201907_TempControlInc_9to19.BT33-08_D0	ena_name_match	BT33-08_D0	SRR35908588	SAMN52642483	SRS26952669	Peatland microbial communities from Stordalen Mire, Sweden - BT33-08_D0	PRJNA1343190	
-Hodgkins.201307_Fen2_1_10to14	temporal_paper_biosample	SAMN32900979	SRR23247795	SAMN32900979	SRS16603745	Hodgkins.201307_Fen2_1_10to14 (alternate names: 20130700_C1D, 713 C-1-D)	PRJNA386568	
-Hodgkins.201307_Fen2_1_1to5	ena_name_match	Hodgkins.201307_Fen2_1_1to5	SRR23247794	SAMN32900980	SRS16603746	Hodgkins.201307_Fen2_1_1to5 (alternate names: 20130700_C1S, 713 C-1-S)	PRJNA386568	
-Hodgkins.201307_Fen2_1_20to24	temporal_paper_biosample	SAMN32900981	SRR23247746	SAMN32900981	SRS16603768	Hodgkins.201307_Fen2_1_20to24 (alternate names: 20130700_C1X, 713 C-1-X0)	PRJNA386568	
-Hodgkins.201307_Fen2_1_30to34	temporal_paper_biosample	SAMN32900982	SRR23247707	SAMN32900982	SRS16603807	Hodgkins.201307_Fen2_1_30to34 (alternate names: 20130700_C1Y, 713 C-1-X1)	PRJNA386568	
-Hodgkins.201307_Fen2_1_5to9	temporal_paper_biosample	SAMN32900983	SRR23247696	SAMN32900983	SRS16603818	Hodgkins.201307_Fen2_1_5to9 (alternate names: 20130700_C1M, 713 C-1-M)	PRJNA386568	
-Hodgkins.201307_Fen2_2_10to14	temporal_paper_biosample	SAMN32900984	SRR23247685	SAMN32900984	SRS16603829	Hodgkins.201307_Fen2_2_10to14 (alternate names: 20130700_C2D, 713 C-2-D)	PRJNA386568	
-Hodgkins.201307_Fen2_2_1to5	temporal_paper_biosample	SAMN32900985	SRR23247730	SAMN32900985	SRS16603785	Hodgkins.201307_Fen2_2_1to5 (alternate names: 20130700_C2S, 713 C-2-S)	PRJNA386568	
-Hodgkins.201307_Fen2_2_20to24	temporal_paper_biosample	SAMN32900986	SRR23247719	SAMN32900986	SRS16603795	Hodgkins.201307_Fen2_2_20to24 (alternate names: 20130700_C2X, 713 C-2-X0)	PRJNA386568	
-Hodgkins.201307_Fen2_2_30to34	temporal_paper_biosample	SAMN32900987	SRR23247680	SAMN32900987	SRS16603834	Hodgkins.201307_Fen2_2_30to34 (alternate names: 20130700_C2Y, 713 C-2-X1)	PRJNA386568	
-Hodgkins.201307_Fen2_2_5to9	temporal_paper_biosample	SAMN32900988	SRR23247669	SAMN32900988	SRS16603845	Hodgkins.201307_Fen2_2_5to9 (alternate names: 20130700_C2M, 713 C-2-M)	PRJNA386568	
+Hodgkins.201307_Fen2_1_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11594479	SAMN14503941		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-1-D	PRJNA618652	
+Hodgkins.201307_Fen2_1_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247795	SAMN32900979		Hodgkins.201307_Fen2_1_10to14 (alternate names: 20130700_C1D, 713 C-1-D)	PRJNA386568	
+Hodgkins.201307_Fen2_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11594338	SAMN14505817		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-1-S	PRJNA618650	
+Hodgkins.201307_Fen2_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247794	SAMN32900980		Hodgkins.201307_Fen2_1_1to5 (alternate names: 20130700_C1S, 713 C-1-S)	PRJNA386568	
+Hodgkins.201307_Fen2_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11595121	SAMN14504117		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-1-X0	PRJNA618653	
+Hodgkins.201307_Fen2_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247746	SAMN32900981		Hodgkins.201307_Fen2_1_20to24 (alternate names: 20130700_C1X, 713 C-1-X0)	PRJNA386568	
+Hodgkins.201307_Fen2_1_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11595448	SAMN14505120		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-1-X1	PRJNA618093	
+Hodgkins.201307_Fen2_1_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247707	SAMN32900982		Hodgkins.201307_Fen2_1_30to34 (alternate names: 20130700_C1Y, 713 C-1-X1)	PRJNA386568	
+Hodgkins.201307_Fen2_1_5to9	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11594395	SAMN14505371		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-1-M	PRJNA618651	
+Hodgkins.201307_Fen2_1_5to9	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247696	SAMN32900983		Hodgkins.201307_Fen2_1_5to9 (alternate names: 20130700_C1M, 713 C-1-M)	PRJNA386568	
+Hodgkins.201307_Fen2_2_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11595466	SAMN14506015		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-2-D	PRJNA618095	
+Hodgkins.201307_Fen2_2_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247685	SAMN32900984		Hodgkins.201307_Fen2_2_10to14 (alternate names: 20130700_C2D, 713 C-2-D)	PRJNA386568	
+Hodgkins.201307_Fen2_2_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362150	SAMN14505889		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-2-S	PRJNA618123	
+Hodgkins.201307_Fen2_2_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247730	SAMN32900985		Hodgkins.201307_Fen2_2_1to5 (alternate names: 20130700_C2S, 713 C-2-S)	PRJNA386568	
+Hodgkins.201307_Fen2_2_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11596268	SAMN14506014		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-2-X0	PRJNA618096	
+Hodgkins.201307_Fen2_2_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247719	SAMN32900986		Hodgkins.201307_Fen2_2_20to24 (alternate names: 20130700_C2X, 713 C-2-X0)	PRJNA386568	
+Hodgkins.201307_Fen2_2_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12613919	SAMN15739895		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-2-X1	PRJNA654178	
+Hodgkins.201307_Fen2_2_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247680	SAMN32900987		Hodgkins.201307_Fen2_2_30to34 (alternate names: 20130700_C2Y, 713 C-2-X1)	PRJNA386568	
+Hodgkins.201307_Fen2_2_5to9	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11595477	SAMN14503928		Peatland microbial communities from Stordalen Mire, Sweden - 713 C-2-M	PRJNA618094	
+Hodgkins.201307_Fen2_2_5to9	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247669	SAMN32900988		Hodgkins.201307_Fen2_2_5to9 (alternate names: 20130700_C2M, 713 C-2-M)	PRJNA386568	
 LakeSediment.2013_ID1_MC_37cm	ena_name_match	2013 ID1_MC_37cm	SRR35914215	SAMN52641074	SRS26958612	Lake sediment microbial communities from Stordalen Mire, Sweden - 2013 ID1-MC_37cm	PRJNA1343223	
 LakeSediment.2013_ID1_MC_7cm	ena_name_match	2013 ID1_MC_7cm	SRR35914175	SAMN52642084	SRS26958572	Lake sediment microbial communities from Stordalen Mire, Sweden - 2013 ID1-MC_7cm	PRJNA1343360	
 LakeSediment.2013_IS1_MC_30cm	ena_name_match	2013 IS1_MC_30cm	SRR35914221	SAMN52642468	SRS26958618	Lake sediment microbial communities from Stordalen Mire, Sweden - 2013 IS1-MC_30cm	PRJNA1343358	
@@ -681,6 +701,8 @@ LakeSediment.2013_MD1_MC_10cm	ena_name_match	2013 MD1_MC_10cm	SRR35914165	SAMN52
 LakeSediment.2013_MD1_MC_30cm	ena_name_match	2013 MD1_MC_30cm	SRR35914813	SAMN52642427	SRS26959210	Lake sediment microbial communities from Stordalen Mire, Sweden - 2013 MD1-MC_30cm	PRJNA1342854	
 LakeSediment.2013_MS1_MC_10cm	ena_name_match	2013 MS1_MC_10cm	SRR35914806	SAMN52641240	SRS26959205	Lake sediment microbial communities from Stordalen Mire, Sweden - 2013 MS1-MC_10cm	PRJNA1343278	
 LakeSediment.2013_MS1_MC_25cm	ena_name_match	2013 MS1_MC_25cm	SRR35914807	SAMN52641437	SRS26959203	Lake sediment microbial communities from Stordalen Mire, Sweden - 2013 MS1-MC_25cm	PRJNA1343357	
+LakeSediment.2014_IHSL_1_24	ena_name_match	2014 IH-SL_24cm	SRR35914367	SAMN52641734	SRS26958764	Lake sediment microbial communities from Stordalen Mire, Sweden - 2014 IH-SL_24cm	PRJNA1342565	
+LakeSediment.2014_IHSL_1_9	ena_name_match	2014 IH-SL_9cm	SRR35915747	SAMN52640866	SRS26960145	Lake sediment microbial communities from Stordalen Mire, Sweden - 2014 IH-SL_9cm	PRJNA1343283	
 LakeSediment.2014_IH_D_35cm	ena_name_match	2014 IH_D_35cm	SRR35914823	SAMN52640960	SRS26959220	Lake sediment microbial communities from Stordalen Mire, Sweden - 2014 IH-D_35cm	PRJNA1341826	
 LakeSediment.2014_IH_D_5cm	ena_name_match	2014 IH_D_5cm	SRR35914832	SAMN52641511	SRS26959230	Lake sediment microbial communities from Stordalen Mire, Sweden - 2014 IH-D_5cm	PRJNA1341995	
 LakeSediment.2014_IH_SH_18cm	ena_name_match	2014 IH_SH_18cm	SRR35914822	SAMN52641069	SRS26959219	Lake sediment microbial communities from Stordalen Mire, Sweden - 2014 IH-SH_18cm	PRJNA1341476	
@@ -691,6 +713,7 @@ LakeSediment.2014_MH_D_10cm	ena_name_match	2014 MH_D_10cm	SRR35914184	SAMN526406
 LakeSediment.2014_MH_D_30cm	ena_name_match	2014 MH_D_30cm	SRR35914368	SAMN52640584	SRS26958765	Lake sediment microbial communities from Stordalen Mire, Sweden - 2014 MH-D_30cm	PRJNA1341582	
 LakeSediment.2014_MH_S_10cm	ena_name_match	2014 MH_S_10cm	SRR35914808	SAMN52640486	SRS26959206	Lake sediment microbial communities from Stordalen Mire, Sweden - 2014 MH-S_10cm	PRJNA1341583	
 LakeSediment.2014_MH_S_30cm	ena_name_match	2014 MH_S_30cm	SRR35917032	SAMN52642305	SRS26961420	Lake sediment microbial communities from Stordalen Mire, Sweden - 2014 MH-S_30cm	PRJNA1342079	
+LakeSediment.2015_IHHC7_1_12	ena_name_match	2015 IH-HC-7_12cm	SRR35914872	SAMN52642429	SRS26959270	Lake sediment microbial communities from Stordalen Mire, Sweden - 2015 IH-HC-7_12cm	PRJNA1341585	
 LakeSediment.2015_IH_HC_7_12cm	ena_name_match	2015 IH_HC_7_12cm	SRR35914872	SAMN52642429	SRS26959270	Lake sediment microbial communities from Stordalen Mire, Sweden - 2015 IH-HC-7_12cm	PRJNA1341585	
 LakeSediment.2015_IH_HC_7_17cm	ena_name_match	2015 IH_HC_7_17cm	SRR35914900	SAMN52641071	SRS26959296	Lake sediment microbial communities from Stordalen Mire, Sweden - 2015 IH-HC-7_17cm	PRJNA1341740	
 LakeSediment.2015_IH_HC_7_7cm	ena_name_match	2015 IH_HC_7_7cm	SRR35914897	SAMN52641584	SRS26959294	Lake sediment microbial communities from Stordalen Mire, Sweden - 2015 IH-HC-7_7cm	PRJNA1341480	
@@ -729,154 +752,187 @@ LowGalAInc_9to19.201807_BG2-08_D50	ena_name_match	BG2-08_D50	SRR35908601	SAMN526
 LowGalAInc_9to19.201807_BG2-11_D0	ena_name_match	BG2-11_D0	SRR35909145	SAMN52641890	SRS26953016	Peatland microbial communities from Stordalen Mire, Sweden - BG2-11_D0	PRJNA1343193	
 LowGalAInc_9to19.201807_BG2-12_D0	ena_name_match	BG2-12_D0	SRR35908956	SAMN52641469	SRS26952907	Peatland microbial communities from Stordalen Mire, Sweden - BG2-12_D0	PRJNA1342829	
 LowGalAInc_9to19.201807_BG2-15_preinc	ena_name_match	BG2-15_preinc	SRR35909171	SAMN52641285	SRS26953042	Peatland microbial communities from Stordalen Mire, Sweden - BG2-15_pre-inc	PRJNA1341967	
-MainAutochamber.201009_E_1_1to4	temporal_paper_biosample	SAMN07124882	SRR7151643	SAMN07124882	SRS3288954	20100900_E1S	PRJNA386568	
-MainAutochamber.201009_E_1_24to27	temporal_paper_biosample	SAMN07124883	SRR7151642	SAMN07124883	SRS3288991	20100900_E1D	PRJNA386568	
-MainAutochamber.201009_E_2_1to4	temporal_paper_biosample	SAMN07124884	SRR7151544	SAMN07124884	SRS3289035	20100900_E2S	PRJNA386568	
-MainAutochamber.201009_E_2_24to27	temporal_paper_biosample	SAMN07124885	SRR7151644	SAMN07124885	SRS3288953	20100900_E2D	PRJNA386568	
-MainAutochamber.201009_E_3_1to4	temporal_paper_biosample	SAMN07124886	SRR7151518	SAMN07124886	SRS3289056	20100900_E3S	PRJNA386568	
-MainAutochamber.201009_E_3_24to27	temporal_paper_biosample	SAMN07124887	SRR7151720	SAMN07124887	SRS3288883	20100900_E3D	PRJNA386568	
-MainAutochamber.201106_E_1_24to27	temporal_paper_biosample	SAMN07124903	SRR7151488	SAMN07124903	SRS3289075	20110600_E1D	PRJNA386568	
-MainAutochamber.201106_E_1_5to8	temporal_paper_biosample	SAMN07124902	SRR7151523	SAMN07124902	SRS3289052	20110600_E1M	PRJNA386568	
-MainAutochamber.201106_E_2_24to26	temporal_paper_biosample	SAMN07124905	SRR7151637	SAMN07124905	SRS3288959	20110600_E2D	PRJNA386568	
-MainAutochamber.201106_E_3_1to4	temporal_paper_biosample	SAMN07124906	SRR7151715	SAMN07124906	SRS3288886	20110600_E3S	PRJNA386568	
-MainAutochamber.201106_E_3_24to26	temporal_paper_biosample	SAMN07124908	SRR7151713	SAMN07124908	SRS3288887	20110600_E3D	PRJNA386568	
-MainAutochamber.201106_E_3_5to8	temporal_paper_biosample	SAMN07124907	SRR7151714	SAMN07124907	SRS3288961	20110600_E3M	PRJNA386568	
-MainAutochamber.201106_P_1_12to15	temporal_paper_biosample	SAMN07124888	SRR7151717	SAMN07124888	SRS3288884	20110600_P1M	PRJNA386568	
-MainAutochamber.201106_P_1_24to26	temporal_paper_biosample	SAMN07124889	SRR7151716	SAMN07124889	SRS3288885	20110600_P1D	PRJNA386568	
-MainAutochamber.201106_P_2_1to4	temporal_paper_biosample	SAMN07124890	SRR7151718	SAMN07124890	SRS3288882	20110600_P2S	PRJNA386568	
-MainAutochamber.201106_P_3_1to4	temporal_paper_biosample	SAMN07124891	SRR7151719	SAMN07124891	SRS3288952	20110600_P3S	PRJNA386568	
-MainAutochamber.201106_S_1_12to15	temporal_paper_biosample	SAMN07124893	SRR7151711	SAMN07124893	SRS3288889	20110600_S1M	PRJNA386568	
-MainAutochamber.201106_S_1_17to20	temporal_paper_biosample	SAMN07124894	SRR7151710	SAMN07124894	SRS3288890	20110600_S1D	PRJNA386568	
-MainAutochamber.201106_S_1_1to4	temporal_paper_biosample	SAMN07124892	SRR7151738	SAMN07124892	SRS3288871	20110600_S1S	PRJNA386568	
-MainAutochamber.201106_S_2_12to15	temporal_paper_biosample	SAMN07124896	SRR7151740	SAMN07124896	SRS3288868	20110600_S2M	PRJNA386568	
-MainAutochamber.201106_S_2_17to20	temporal_paper_biosample	SAMN07124897	SRR7151737	SAMN07124897	SRS3288873	20110600_S2D	PRJNA386568	
-MainAutochamber.201106_S_2_1to4	temporal_paper_biosample	SAMN07124895	SRR7151739	SAMN07124895	SRS3288870	20110600_S2S	PRJNA386568	
-MainAutochamber.201106_S_3_13to16	temporal_paper_biosample	SAMN07124899	SRR7151733	SAMN07124899	SRS3288876	20110600_S3M	PRJNA386568	
-MainAutochamber.201106_S_3_18to21	temporal_paper_biosample	SAMN07124900	SRR7151734	SAMN07124900	SRS3288875	20110600_S3D	PRJNA386568	
-MainAutochamber.201108_E_1_1to4	temporal_paper_biosample	SAMN07124948	SRR7151600	SAMN07124948	SRS3288989	20110800_E1S	PRJNA386568	
-MainAutochamber.201108_E_1_24to27	temporal_paper_biosample	SAMN07124950	SRR7151598	SAMN07124950	SRS3288990	20110800_E1D	PRJNA386568	
-MainAutochamber.201108_E_1_5to8	temporal_paper_biosample	SAMN07124949	SRR7151599	SAMN07124949	SRS3289006	20110800_E1M	PRJNA386568	
-MainAutochamber.201108_E_2_1to4	temporal_paper_biosample	SAMN07124951	SRR7151595	SAMN07124951	SRS3288993	20110800_E2S	PRJNA386568	
-MainAutochamber.201108_E_2_24to27	temporal_paper_biosample	SAMN07124953	SRR7151593	SAMN07124953	SRS3288995	20110800_E2D	PRJNA386568	
-MainAutochamber.201108_E_2_5to8	temporal_paper_biosample	SAMN07124952	SRR7151594	SAMN07124952	SRS3288994	20110800_E2M	PRJNA386568	
-MainAutochamber.201108_E_3_1to4	temporal_paper_biosample	SAMN07124954	SRR7151592	SAMN07124954	SRS3288996	20110800_E3S	PRJNA386568	
-MainAutochamber.201108_E_3_24to27	temporal_paper_biosample	SAMN07124956	SRR7151596	SAMN07124956	SRS3288992	20110800_E3D	PRJNA386568	
-MainAutochamber.201108_E_3_5to8	temporal_paper_biosample	SAMN07124955	SRR7151591	SAMN07124955	SRS3288997	20110800_E3M	PRJNA386568	
-MainAutochamber.201108_P_1_19p5to22p5	temporal_paper_biosample	SAMN07124934	SRR7151624	SAMN07124934	SRS3288970	20110800_P1M	PRJNA386568	
-MainAutochamber.201108_P_1_19p5to22p5	temporal_paper_biosample	SAMN07124934	SRR7151627	SAMN07124934	SRS3288970	20110800_P1M	PRJNA386568	
-MainAutochamber.201108_P_1_33to36	temporal_paper_biosample	SAMN07124935	SRR7151625	SAMN07124935	SRS3288972	20110800_P1D	PRJNA386568	
-MainAutochamber.201108_P_2_33to36	temporal_paper_biosample	SAMN07124936	SRR7151629	SAMN07124936	SRS3288968	20110800_P2D	PRJNA386568	
-MainAutochamber.201108_P_3_19to22	temporal_paper_biosample	SAMN07124938	SRR7151628	SAMN07124938	SRS3288969	20110800_P3M	PRJNA386568	
-MainAutochamber.201108_P_3_1to4	temporal_paper_biosample	SAMN07124937	SRR7151631	SAMN07124937	SRS3288967	20110800_P3S	PRJNA386568	
-MainAutochamber.201108_S_1_20to23	temporal_paper_biosample	SAMN07124940	SRR7151622	SAMN07124940	SRS3288973	20110800_S1M	PRJNA386568	
-MainAutochamber.201108_S_1_20to23	temporal_paper_biosample	SAMN07124940	SRR7151623	SAMN07124940	SRS3288973	20110800_S1M	PRJNA386568	
-MainAutochamber.201108_S_1_25to28	temporal_paper_biosample	SAMN07124941	SRR7151630	SAMN07124941	SRS3288966	20110800_S1D	PRJNA386568	
-MainAutochamber.201108_S_2_20to23	temporal_paper_biosample	SAMN07124943	SRR7151660	SAMN07124943	SRS3288937	20110800_S2M	PRJNA386568	
-MainAutochamber.201108_S_2_25to28	temporal_paper_biosample	SAMN07124944	SRR7151632	SAMN07124944	SRS3288964	20110800_S2D	PRJNA386568	
-MainAutochamber.201108_S_3_18to21	temporal_paper_biosample	SAMN07124946	SRR7151663	SAMN07124946	SRS3288935	20110800_S3M	PRJNA386568	
-MainAutochamber.201108_S_3_1to4	temporal_paper_biosample	SAMN07124945	SRR7151664	SAMN07124945	SRS3288934	20110800_S3S	PRJNA386568	
-MainAutochamber.201108_S_3_23to26	temporal_paper_biosample	SAMN07124947	SRR7151666	SAMN07124947	SRS3288932	20110800_S3D	PRJNA386568	
-MainAutochamber.201110_E_2_24to27	temporal_paper_biosample	SAMN07124977	SRR7151657	SAMN07124977	SRS3288940	20111000_E2D	PRJNA386568	
-MainAutochamber.201110_E_3_24to27	temporal_paper_biosample	SAMN07124980	SRR7151683	SAMN07124980	SRS3288916	20111000_E3D	PRJNA386568	
-MainAutochamber.201110_E_3_5to8	temporal_paper_biosample	SAMN07124979	SRR7151722	SAMN07124979	SRS3288880	20111000_E3M	PRJNA386568	
-MainAutochamber.201110_P_1_1to4	temporal_paper_biosample	SAMN07124957	SRR7151678	SAMN07124957	SRS3288921	20111000_P1S	PRJNA386568	
-MainAutochamber.201110_P_1_26to29	temporal_paper_biosample	SAMN07124958	SRR7151679	SAMN07124958	SRS3288920	20111000_P1M	PRJNA386568	
-MainAutochamber.201110_P_1_43to46	temporal_paper_biosample	SAMN07124959	SRR7151680	SAMN07124959	SRS3288919	20111000_P1D	PRJNA386568	
-MainAutochamber.201110_P_2_1to4	temporal_paper_biosample	SAMN07124960	SRR7151693	SAMN07124960	SRS3288906	20111000_P2S	PRJNA386568	
-MainAutochamber.201110_P_2_28to31	temporal_paper_biosample	SAMN07124961	SRR7151667	SAMN07124961	SRS3288931	20111000_P2M	PRJNA386568	
-MainAutochamber.201110_P_2_48to51	temporal_paper_biosample	SAMN07124962	SRR7151677	SAMN07124962	SRS3288922	20111000_P2D	PRJNA386568	
-MainAutochamber.201110_P_3_26to29	temporal_paper_biosample	SAMN07124964	SRR7151668	SAMN07124964	SRS3288904	20111000_P3M	PRJNA386568	
-MainAutochamber.201110_P_3_26to29	temporal_paper_biosample	SAMN07124964	SRR7151695	SAMN07124964	SRS3288904	20111000_P3M	PRJNA386568	
-MainAutochamber.201110_P_3_45to48	temporal_paper_biosample	SAMN07124965	SRR7151694	SAMN07124965	SRS3288905	20111000_P3D	PRJNA386568	
-MainAutochamber.201110_S_1_10to13	temporal_paper_biosample	SAMN07124968	SRR7151698	SAMN07124968	SRS3288901	20111000_S1D	PRJNA386568	
-MainAutochamber.201110_S_1_1to4	temporal_paper_biosample	SAMN07124966	SRR7151700	SAMN07124966	SRS3288899	20111000_S1S	PRJNA386568	
-MainAutochamber.201110_S_1_5to8	temporal_paper_biosample	SAMN07124967	SRR7151699	SAMN07124967	SRS3288900	20111000_S1M	PRJNA386568	
-MainAutochamber.201110_S_2_11to14	temporal_paper_biosample	SAMN07124970	SRR7151613	SAMN07124970	SRS3288977	20111000_S2M	PRJNA386568	
-MainAutochamber.201110_S_2_16to19	temporal_paper_biosample	SAMN07124971	SRR7151701	SAMN07124971	SRS3288898	20111000_S2D	PRJNA386568	
-MainAutochamber.201110_S_2_1to4	temporal_paper_biosample	SAMN07124969	SRR7151741	SAMN07124969	SRS3288867	20111000_S2S	PRJNA386568	
-MainAutochamber.201110_S_3_14to17	temporal_paper_biosample	SAMN07124974	SRR7151590	SAMN07124974	SRS3288998	20111000_S3D	PRJNA386568	
-MainAutochamber.201110_S_3_9to12	temporal_paper_biosample	SAMN07124973	SRR7151589	SAMN07124973	SRS3289044	20111000_S3M	PRJNA386568	
-MainAutochamber.201205_P_1_10to15	temporal_paper_biosample	SAMN07124982	SRR7151586	SAMN07124982	SRS3289001	20120500_P12	PRJNA386568	
-MainAutochamber.201205_P_1_1to5	temporal_paper_biosample	SAMN07124981	SRR7151587	SAMN07124981	SRS3289000	20120500_P11	PRJNA386568	
-MainAutochamber.201205_P_1_20to25	temporal_paper_biosample	SAMN07124983	SRR7151585	SAMN07124983	SRS3289002	20120500_P13	PRJNA386568	
-MainAutochamber.201205_P_1_30to35	temporal_paper_biosample	SAMN07124984	SRR7151584	SAMN07124984	SRS3289003	20120500_P14	PRJNA386568	
-MainAutochamber.201205_P_1_40to45	temporal_paper_biosample	SAMN07124985	SRR7151583	SAMN07124985	SRS3289004	20120500_P15	PRJNA386568	
-MainAutochamber.201205_P_1_50to55	temporal_paper_biosample	SAMN07124986	SRR7151582	SAMN07124986	SRS3289005	20120500_P16	PRJNA386568	
-MainAutochamber.201205_P_1_60to65	temporal_paper_biosample	SAMN07124987	SRR7151581	SAMN07124987	SRS3289007	20120500_P17	PRJNA386568	
-MainAutochamber.201205_P_1_70to75	temporal_paper_biosample	SAMN07124988	SRR7151545	SAMN07124988	SRS3289034	20120500_P18	PRJNA386568	
-MainAutochamber.201205_P_1_80to85	temporal_paper_biosample	SAMN07124989	SRR7151546	SAMN07124989	SRS3289078	20120500_P19	PRJNA386568	
-MainAutochamber.201205_P_2_10to15	temporal_paper_biosample	SAMN07124991	SRR7151548	SAMN07124991	SRS3289031	20120500_P22	PRJNA386568	
-MainAutochamber.201205_P_2_20to25	temporal_paper_biosample	SAMN07124992	SRR7151549	SAMN07124992	SRS3289032	20120500_P23	PRJNA386568	
-MainAutochamber.201205_P_2_30to35	temporal_paper_biosample	SAMN07124993	SRR7151550	SAMN07124993	SRS3289030	20120500_P24	PRJNA386568	
-MainAutochamber.201205_P_2_40to45	temporal_paper_biosample	SAMN07124994	SRR7151551	SAMN07124994	SRS3289029	20120500_P25	PRJNA386568	
-MainAutochamber.201205_P_2_50to55	temporal_paper_biosample	SAMN07124995	SRR7151552	SAMN07124995	SRS3289067	20120500_P26	PRJNA386568	
-MainAutochamber.201205_P_2_60to65	temporal_paper_biosample	SAMN07124996	SRR7151553	SAMN07124996	SRS3289068	20120500_P27	PRJNA386568	
-MainAutochamber.201205_P_2_70to75	temporal_paper_biosample	SAMN07124997	SRR7151554	SAMN07124997	SRS3289028	20120500_P28	PRJNA386568	
-MainAutochamber.201205_P_3_10to15	temporal_paper_biosample	SAMN07124999	SRR7151649	SAMN07124999	SRS3288948	20120500_P32	PRJNA386568	
-MainAutochamber.201205_P_3_1to5	temporal_paper_biosample	SAMN07124998	SRR7151650	SAMN07124998	SRS3288946	20120500_P31	PRJNA386568	
-MainAutochamber.201205_P_3_20to25	temporal_paper_biosample	SAMN07125000	SRR7151652	SAMN07125000	SRS3288945	20120500_P33	PRJNA386568	
-MainAutochamber.201205_P_3_30to35	temporal_paper_biosample	SAMN07125001	SRR7151651	SAMN07125001	SRS3289043	20120500_P34	PRJNA386568	
-MainAutochamber.201205_P_3_40to45	temporal_paper_biosample	SAMN07125002	SRR7151654	SAMN07125002	SRS3288943	20120500_P35	PRJNA386568	
-MainAutochamber.201205_P_3_50to55	temporal_paper_biosample	SAMN07125003	SRR7151653	SAMN07125003	SRS3288944	20120500_P36	PRJNA386568	
-MainAutochamber.201205_P_3_60to65	temporal_paper_biosample	SAMN07125004	SRR7151656	SAMN07125004	SRS3288941	20120500_P37	PRJNA386568	
-MainAutochamber.201205_P_3_70to75	temporal_paper_biosample	SAMN07125005	SRR7151655	SAMN07125005	SRS3288942	20120500_P38	PRJNA386568	
-MainAutochamber.201205_P_3_80to85	temporal_paper_biosample	SAMN07125006	SRR7151647	SAMN07125006	SRS3288949	20120500_P39	PRJNA386568	
-MainAutochamber.201206_E_1_11to14	temporal_paper_biosample	SAMN07125027	SRR7151616	SAMN07125027	SRS3288950	20120600_E1D	PRJNA386568	
-MainAutochamber.201206_E_1_11to14	temporal_paper_biosample	SAMN07125027	SRR7151617	SAMN07125027	SRS3288950	20120600_E1D	PRJNA386568	
-MainAutochamber.201206_E_1_11to14	temporal_paper_biosample	SAMN07125027	SRR7151646	SAMN07125027	SRS3288950	20120600_E1D	PRJNA386568	
-MainAutochamber.201206_E_2_12to15	temporal_paper_biosample	SAMN07125030	SRR7151618	SAMN07125030	SRS3288974	20120600_E2D	PRJNA386568	
-MainAutochamber.201206_E_2_12to15	temporal_paper_biosample	SAMN07125030	SRR7151620	SAMN07125030	SRS3288974	20120600_E2D	PRJNA386568	
-MainAutochamber.201206_E_2_12to15	temporal_paper_biosample	SAMN07125030	SRR7151621	SAMN07125030	SRS3288974	20120600_E2D	PRJNA386568	
-MainAutochamber.201206_E_3_11to14	temporal_paper_biosample	SAMN07125033	SRR7151612	SAMN07125033	SRS3288895	20120600_E3D	PRJNA386568	
-MainAutochamber.201206_E_3_11to14	temporal_paper_biosample	SAMN07125033	SRR7151704	SAMN07125033	SRS3288895	20120600_E3D	PRJNA386568	
-MainAutochamber.201206_E_3_11to14	temporal_paper_biosample	SAMN07125033	SRR7151705	SAMN07125033	SRS3288895	20120600_E3D	PRJNA386568	
-MainAutochamber.201206_E_3_1to4	temporal_paper_biosample	SAMN07125031	SRR7151702	SAMN07125031	SRS3288897	20120600_E3S	PRJNA386568	
-MainAutochamber.201206_E_3_5to8	temporal_paper_biosample	SAMN07125032	SRR7151703	SAMN07125032	SRS3288896	20120600_E3M	PRJNA386568	
-MainAutochamber.201206_P_2_15to18	temporal_paper_biosample	SAMN07125012	SRR7151706	SAMN07125012	SRS3288894	20120600_P2D	PRJNA386568	
-MainAutochamber.201206_P_2_1to4	temporal_paper_biosample	SAMN07125010	SRR7151696	SAMN07125010	SRS3288903	20120600_P2S	PRJNA386568	
-MainAutochamber.201206_P_3_17to20	temporal_paper_biosample	SAMN07125015	SRR7151689	SAMN07125015	SRS3288910	20120600_P3D	PRJNA386568	
-MainAutochamber.201206_P_3_1to4	temporal_paper_biosample	SAMN07125013	SRR7151691	SAMN07125013	SRS3288908	20120600_P3S	PRJNA386568	
-MainAutochamber.201206_P_3_8to11	temporal_paper_biosample	SAMN07125014	SRR7151690	SAMN07125014	SRS3288909	20120600_P3M	PRJNA386568	
-MainAutochamber.201206_S_1_14to17	temporal_paper_biosample	SAMN07125018	SRR7151692	SAMN07125018	SRS3288907	20120600_S1D	PRJNA386568	
-MainAutochamber.201206_S_1_1to4	temporal_paper_biosample	SAMN07125016	SRR7151686	SAMN07125016	SRS3288913	20120600_S1S	PRJNA386568	
-MainAutochamber.201206_S_1_4to7	temporal_paper_biosample	SAMN07125017	SRR7151685	SAMN07125017	SRS3288914	20120600_S1M	PRJNA386568	
-MainAutochamber.201206_S_2_10to13	temporal_paper_biosample	SAMN07125020	SRR7151688	SAMN07125020	SRS3288911	20120600_S2M	PRJNA386568	
-MainAutochamber.201206_S_2_17to20	temporal_paper_biosample	SAMN07125021	SRR7151687	SAMN07125021	SRS3288912	20120600_S2D	PRJNA386568	
-MainAutochamber.201206_S_2_1to4	temporal_paper_biosample	SAMN07125019	SRR7151681	SAMN07125019	SRS3288918	20120600_S2S	PRJNA386568	
-MainAutochamber.201206_S_3_16to19	temporal_paper_biosample	SAMN07125024	SRR7151682	SAMN07125024	SRS3288917	20120600_S3D	PRJNA386568	
-MainAutochamber.201206_S_3_1to4	temporal_paper_biosample	SAMN07125022	SRR7151504	SAMN07125022	SRS3289066	20120600_S3S	PRJNA386568	
-MainAutochamber.201206_S_3_9to12	temporal_paper_biosample	SAMN07125023	SRR7151505	SAMN07125023	SRS3289065	20120600_S3M	PRJNA386568	
-MainAutochamber.201208_E_1_24to27	temporal_paper_biosample	SAMN07125086	SRR7151576	SAMN07125086	SRS3289013	20120800_E1D	PRJNA386568	
-MainAutochamber.201208_E_1_47to50	temporal_paper_biosample	SAMN07125087	SRR7151659	SAMN07125087	SRS3288938	20120800_E1X	PRJNA386568	
-MainAutochamber.201208_E_2_1to4	temporal_paper_biosample	SAMN07125088	SRR7151607	SAMN07125088	SRS3288982	20120800_E2S	PRJNA386568	
-MainAutochamber.201208_E_2_24to27	temporal_paper_biosample	SAMN07125090	SRR7151665	SAMN07125090	SRS3288933	20120800_E2D	PRJNA386568	
-MainAutochamber.201208_E_2_47to50	temporal_paper_biosample	SAMN07125091	SRR7151610	SAMN07125091	SRS3288979	20120800_E2X	PRJNA386568	
-MainAutochamber.201208_E_2_5to8	temporal_paper_biosample	SAMN07125089	SRR7151608	SAMN07125089	SRS3288981	20120800_E2M	PRJNA386568	
-MainAutochamber.201208_E_3_1to4	temporal_paper_biosample	SAMN07125092	SRR7151603	SAMN07125092	SRS3288985	20120800_E3S	PRJNA386568	
-MainAutochamber.201208_E_3_24to27	temporal_paper_biosample	SAMN07125094	SRR7151609	SAMN07125094	SRS3288980	20120800_E3D	PRJNA386568	
-MainAutochamber.201208_E_3_44to47	temporal_paper_biosample	SAMN07125095	SRR7151606	SAMN07125095	SRS3288984	20120800_E3X	PRJNA386568	
-MainAutochamber.201208_P_1_37to40	temporal_paper_biosample	SAMN07125067	SRR7151605	SAMN07125067	SRS3288983	20120800_P1D	PRJNA386568	
-MainAutochamber.201208_P_2_1to4	temporal_paper_biosample	SAMN07125068	SRR7151640	SAMN07125068	SRS3288956	20120800_P2S	PRJNA386568	
-MainAutochamber.201208_P_2_21to24	temporal_paper_biosample	SAMN07125069	SRR7151639	SAMN07125069	SRS3288957	20120800_P2M	PRJNA386568	
-MainAutochamber.201208_P_2_41to44	temporal_paper_biosample	SAMN07125070	SRR7151638	SAMN07125070	SRS3288958	20120800_P2D	PRJNA386568	
-MainAutochamber.201208_P_3_21to24	temporal_paper_biosample	SAMN07125071	SRR7151641	SAMN07125071	SRS3288955	20120800_P3M	PRJNA386568	
-MainAutochamber.201208_S_1_11to14	temporal_paper_biosample	SAMN07125073	SRR7151648	SAMN07125073	SRS3288947	20120800_S1M	PRJNA386568	
-MainAutochamber.201208_S_1_1to4	temporal_paper_biosample	SAMN07125072	SRR7151540	SAMN07125072	SRS3289038	20120800_S1S	PRJNA386568	
-MainAutochamber.201208_S_1_30to33	temporal_paper_biosample	SAMN07125075	SRR7151645	SAMN07125075	SRS3288951	20120800_S1X	PRJNA386568	
-MainAutochamber.201208_S_2_10to13	temporal_paper_biosample	SAMN07125077	SRR7151635	SAMN07125077	SRS3288962	20120800_S2M	PRJNA386568	
-MainAutochamber.201208_S_2_15to18	temporal_paper_biosample	SAMN07125078	SRR7151634	SAMN07125078	SRS3288963	20120800_S2D	PRJNA386568	
-MainAutochamber.201208_S_2_1to4	temporal_paper_biosample	SAMN07125076	SRR7151674	SAMN07125076	SRS3288925	20120800_S2S	PRJNA386568	
-MainAutochamber.201208_S_2_30to33	temporal_paper_biosample	SAMN07125079	SRR7151673	SAMN07125079	SRS3288926	20120800_S2X	PRJNA386568	
-MainAutochamber.201208_S_3_10to13	temporal_paper_biosample	SAMN07125081	SRR7151671	SAMN07125081	SRS3288928	20120800_S3M	PRJNA386568	
-MainAutochamber.201208_S_3_15to18	temporal_paper_biosample	SAMN07125082	SRR7151672	SAMN07125082	SRS3288927	20120800_S3D	PRJNA386568	
-MainAutochamber.201208_S_3_1to4	temporal_paper_biosample	SAMN07125080	SRR7151670	SAMN07125080	SRS3288929	20120800_S3S	PRJNA386568	
-MainAutochamber.201208_S_3_30to33	temporal_paper_biosample	SAMN07125083	SRR7151669	SAMN07125083	SRS3288930	20120800_S3X	PRJNA386568	
-MainAutochamber.201307_S_2_30to34	temporal_paper_biosample	SAMN32901014	SRR23247701	SAMN32901014	SRS16603813	MainAutochamber.201307_S_2_30to34 (alternate names: 20130700_S2Y)	PRJNA386568	
-MainAutochamber.201507_S_2_1to5	temporal_paper_biosample	SAMN32901074	SRR23247663	SAMN32901074	SRS16603850	MainAutochamber.201507_S_2_1to5 (alternate names: 20150700_S21)	PRJNA386568	
-MainAutochamber.201507_S_3_10to14	temporal_paper_biosample	SAMN32901077	SRR23247660	SAMN32901077	SRS16603854	MainAutochamber.201507_S_3_10to14 (alternate names: 20150700_S33)	PRJNA386568	
-MainAutochamber.201507_S_3_1to5	ena_name_match	MainAutochamber.201507_S_3_1to5	SRR23247659	SAMN32901078	SRS16603855	MainAutochamber.201507_S_3_1to5 (alternate names: 20150700_S31)	PRJNA386568	
-MainAutochamber.201607_E_2_30to34	temporal_paper_biosample	SAMN32901088	SRR23247783	SAMN32901088	SRS16603751	MainAutochamber.201607_E_2_30to34 (alternate names: 20160700_E25)	PRJNA386568	
-MainAutochamber.201707_S_3_30to34	ena_name_match	717 S3 30-34	SRR7549194	SAMN09201728	SRS3568646	Peat soil microbial communities from Stordalen Mire, Sweden - 717 S3 30-34	PRJNA467676	
+MainAutochamber.201009_E_1_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151643	SAMN07124882		20100900_E1S	PRJNA386568	
+MainAutochamber.201009_E_1_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151642	SAMN07124883		20100900_E1D	PRJNA386568	
+MainAutochamber.201009_E_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151544	SAMN07124884		20100900_E2S	PRJNA386568	
+MainAutochamber.201009_E_2_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151644	SAMN07124885		20100900_E2D	PRJNA386568	
+MainAutochamber.201009_E_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151518	SAMN07124886		20100900_E3S	PRJNA386568	
+MainAutochamber.201009_E_3_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151720	SAMN07124887		20100900_E3D	PRJNA386568	
+MainAutochamber.201106_E_1_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151488	SAMN07124903		20110600_E1D	PRJNA386568	
+MainAutochamber.201106_E_1_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6490521	SAMN07631786		Permafrost microbial communities from Stordalen Mire, Sweden - 611E1M metaG	PRJNA406790	
+MainAutochamber.201106_E_1_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151523	SAMN07124902		20110600_E1M	PRJNA386568	
+MainAutochamber.201106_E_2_24to26	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151637	SAMN07124905		20110600_E2D	PRJNA386568	
+MainAutochamber.201106_E_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151715	SAMN07124906		20110600_E3S	PRJNA386568	
+MainAutochamber.201106_E_3_24to26	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151713	SAMN07124908		20110600_E3D	PRJNA386568	
+MainAutochamber.201106_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151714	SAMN07124907		20110600_E3M	PRJNA386568	
+MainAutochamber.201106_P_1_12to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151717	SAMN07124888		20110600_P1M	PRJNA386568	
+MainAutochamber.201106_P_1_24to26	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151716	SAMN07124889		20110600_P1D	PRJNA386568	
+MainAutochamber.201106_P_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151718	SAMN07124890		20110600_P2S	PRJNA386568	
+MainAutochamber.201106_P_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151719	SAMN07124891		20110600_P3S	PRJNA386568	
+MainAutochamber.201106_S_1_12to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151711	SAMN07124893		20110600_S1M	PRJNA386568	
+MainAutochamber.201106_S_1_17to20	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151710	SAMN07124894		20110600_S1D	PRJNA386568	
+MainAutochamber.201106_S_1_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151738	SAMN07124892		20110600_S1S	PRJNA386568	
+MainAutochamber.201106_S_2_12to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151740	SAMN07124896		20110600_S2M	PRJNA386568	
+MainAutochamber.201106_S_2_17to20	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151737	SAMN07124897		20110600_S2D	PRJNA386568	
+MainAutochamber.201106_S_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151739	SAMN07124895		20110600_S2S	PRJNA386568	
+MainAutochamber.201106_S_3_13to16	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151733	SAMN07124899		20110600_S3M	PRJNA386568	
+MainAutochamber.201106_S_3_18to21	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151734	SAMN07124900		20110600_S3D	PRJNA386568	
+MainAutochamber.201108_E_1_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151600	SAMN07124948		20110800_E1S	PRJNA386568	
+MainAutochamber.201108_E_1_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151598	SAMN07124950		20110800_E1D	PRJNA386568	
+MainAutochamber.201108_E_1_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151599	SAMN07124949		20110800_E1M	PRJNA386568	
+MainAutochamber.201108_E_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151595	SAMN07124951		20110800_E2S	PRJNA386568	
+MainAutochamber.201108_E_2_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151593	SAMN07124953		20110800_E2D	PRJNA386568	
+MainAutochamber.201108_E_2_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151594	SAMN07124952		20110800_E2M	PRJNA386568	
+MainAutochamber.201108_E_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151592	SAMN07124954		20110800_E3S	PRJNA386568	
+MainAutochamber.201108_E_3_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151596	SAMN07124956		20110800_E3D	PRJNA386568	
+MainAutochamber.201108_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151591	SAMN07124955		20110800_E3M	PRJNA386568	
+MainAutochamber.201108_P_1_19p5to22p5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151624	SAMN07124934		20110800_P1M	PRJNA386568	
+MainAutochamber.201108_P_1_19p5to22p5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151627	SAMN07124934		20110800_P1M	PRJNA386568	
+MainAutochamber.201108_P_1_33to36	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151625	SAMN07124935		20110800_P1D	PRJNA386568	
+MainAutochamber.201108_P_2_33to36	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151629	SAMN07124936		20110800_P2D	PRJNA386568	
+MainAutochamber.201108_P_3_19to22	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151628	SAMN07124938		20110800_P3M	PRJNA386568	
+MainAutochamber.201108_P_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151631	SAMN07124937		20110800_P3S	PRJNA386568	
+MainAutochamber.201108_S_1_20to23	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151622	SAMN07124940		20110800_S1M	PRJNA386568	
+MainAutochamber.201108_S_1_20to23	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151623	SAMN07124940		20110800_S1M	PRJNA386568	
+MainAutochamber.201108_S_1_25to28	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151630	SAMN07124941		20110800_S1D	PRJNA386568	
+MainAutochamber.201108_S_2_20to23	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151660	SAMN07124943		20110800_S2M	PRJNA386568	
+MainAutochamber.201108_S_2_25to28	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151632	SAMN07124944		20110800_S2D	PRJNA386568	
+MainAutochamber.201108_S_3_18to21	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151663	SAMN07124946		20110800_S3M	PRJNA386568	
+MainAutochamber.201108_S_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151664	SAMN07124945		20110800_S3S	PRJNA386568	
+MainAutochamber.201108_S_3_23to26	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151666	SAMN07124947		20110800_S3D	PRJNA386568	
+MainAutochamber.201110_E_2_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151657	SAMN07124977		20111000_E2D	PRJNA386568	
+MainAutochamber.201110_E_3_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151683	SAMN07124980		20111000_E3D	PRJNA386568	
+MainAutochamber.201110_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151722	SAMN07124979		20111000_E3M	PRJNA386568	
+MainAutochamber.201110_P_1_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151678	SAMN07124957		20111000_P1S	PRJNA386568	
+MainAutochamber.201110_P_1_26to29	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151679	SAMN07124958		20111000_P1M	PRJNA386568	
+MainAutochamber.201110_P_1_43to46	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151680	SAMN07124959		20111000_P1D	PRJNA386568	
+MainAutochamber.201110_P_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151693	SAMN07124960		20111000_P2S	PRJNA386568	
+MainAutochamber.201110_P_2_28to31	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151667	SAMN07124961		20111000_P2M	PRJNA386568	
+MainAutochamber.201110_P_2_48to51	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151677	SAMN07124962		20111000_P2D	PRJNA386568	
+MainAutochamber.201110_P_3_26to29	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151668	SAMN07124964		20111000_P3M	PRJNA386568	
+MainAutochamber.201110_P_3_26to29	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151695	SAMN07124964		20111000_P3M	PRJNA386568	
+MainAutochamber.201110_P_3_45to48	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151694	SAMN07124965		20111000_P3D	PRJNA386568	
+MainAutochamber.201110_S_1_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151698	SAMN07124968		20111000_S1D	PRJNA386568	
+MainAutochamber.201110_S_1_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151700	SAMN07124966		20111000_S1S	PRJNA386568	
+MainAutochamber.201110_S_1_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151699	SAMN07124967		20111000_S1M	PRJNA386568	
+MainAutochamber.201110_S_2_11to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151613	SAMN07124970		20111000_S2M	PRJNA386568	
+MainAutochamber.201110_S_2_16to19	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151701	SAMN07124971		20111000_S2D	PRJNA386568	
+MainAutochamber.201110_S_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151741	SAMN07124969		20111000_S2S	PRJNA386568	
+MainAutochamber.201110_S_3_14to17	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151590	SAMN07124974		20111000_S3D	PRJNA386568	
+MainAutochamber.201110_S_3_9to12	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151589	SAMN07124973		20111000_S3M	PRJNA386568	
+MainAutochamber.201205_P_1_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151586	SAMN07124982		20120500_P12	PRJNA386568	
+MainAutochamber.201205_P_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151587	SAMN07124981		20120500_P11	PRJNA386568	
+MainAutochamber.201205_P_1_20to25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151585	SAMN07124983		20120500_P13	PRJNA386568	
+MainAutochamber.201205_P_1_30to35	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151584	SAMN07124984		20120500_P14	PRJNA386568	
+MainAutochamber.201205_P_1_40to45	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151583	SAMN07124985		20120500_P15	PRJNA386568	
+MainAutochamber.201205_P_1_50to55	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151582	SAMN07124986		20120500_P16	PRJNA386568	
+MainAutochamber.201205_P_1_60to65	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151581	SAMN07124987		20120500_P17	PRJNA386568	
+MainAutochamber.201205_P_1_70to75	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151545	SAMN07124988		20120500_P18	PRJNA386568	
+MainAutochamber.201205_P_1_80to85	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151546	SAMN07124989		20120500_P19	PRJNA386568	
+MainAutochamber.201205_P_2_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151548	SAMN07124991		20120500_P22	PRJNA386568	
+MainAutochamber.201205_P_2_20to25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151549	SAMN07124992		20120500_P23	PRJNA386568	
+MainAutochamber.201205_P_2_30to35	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151550	SAMN07124993		20120500_P24	PRJNA386568	
+MainAutochamber.201205_P_2_40to45	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151551	SAMN07124994		20120500_P25	PRJNA386568	
+MainAutochamber.201205_P_2_50to55	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151552	SAMN07124995		20120500_P26	PRJNA386568	
+MainAutochamber.201205_P_2_60to65	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151553	SAMN07124996		20120500_P27	PRJNA386568	
+MainAutochamber.201205_P_2_70to75	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151554	SAMN07124997		20120500_P28	PRJNA386568	
+MainAutochamber.201205_P_3_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960533	SAMN08778865		Permafrost microbial communities from Stordalen Mire, Sweden - P3-2 metaG	PRJNA443724	
+MainAutochamber.201205_P_3_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960534	SAMN08778865		Permafrost microbial communities from Stordalen Mire, Sweden - P3-2 metaG	PRJNA443724	
+MainAutochamber.201205_P_3_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960535	SAMN08778865		Permafrost microbial communities from Stordalen Mire, Sweden - P3-2 metaG	PRJNA443724	
+MainAutochamber.201205_P_3_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960536	SAMN08778865		Permafrost microbial communities from Stordalen Mire, Sweden - P3-2 metaG	PRJNA443724	
+MainAutochamber.201205_P_3_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960537	SAMN08778865		Permafrost microbial communities from Stordalen Mire, Sweden - P3-2 metaG	PRJNA443724	
+MainAutochamber.201205_P_3_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960538	SAMN08778865		Permafrost microbial communities from Stordalen Mire, Sweden - P3-2 metaG	PRJNA443724	
+MainAutochamber.201205_P_3_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960539	SAMN08778865		Permafrost microbial communities from Stordalen Mire, Sweden - P3-2 metaG	PRJNA443724	
+MainAutochamber.201205_P_3_10to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151649	SAMN07124999		20120500_P32	PRJNA386568	
+MainAutochamber.201205_P_3_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151650	SAMN07124998		20120500_P31	PRJNA386568	
+MainAutochamber.201205_P_3_20to25	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151652	SAMN07125000		20120500_P33	PRJNA386568	
+MainAutochamber.201205_P_3_30to35	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151651	SAMN07125001		20120500_P34	PRJNA386568	
+MainAutochamber.201205_P_3_40to45	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151654	SAMN07125002		20120500_P35	PRJNA386568	
+MainAutochamber.201205_P_3_50to55	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151653	SAMN07125003		20120500_P36	PRJNA386568	
+MainAutochamber.201205_P_3_60to65	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151656	SAMN07125004		20120500_P37	PRJNA386568	
+MainAutochamber.201205_P_3_70to75	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151655	SAMN07125005		20120500_P38	PRJNA386568	
+MainAutochamber.201205_P_3_80to85	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151647	SAMN07125006		20120500_P39	PRJNA386568	
+MainAutochamber.201206_E_1_11to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151616	SAMN07125027		20120600_E1D	PRJNA386568	
+MainAutochamber.201206_E_1_11to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151617	SAMN07125027		20120600_E1D	PRJNA386568	
+MainAutochamber.201206_E_1_11to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151646	SAMN07125027		20120600_E1D	PRJNA386568	
+MainAutochamber.201206_E_1_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151615	SAMN07125025		20120600_E1S	PRJNA386568	
+MainAutochamber.201206_E_2_12to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151618	SAMN07125030		20120600_E2D	PRJNA386568	
+MainAutochamber.201206_E_2_12to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151620	SAMN07125030		20120600_E2D	PRJNA386568	
+MainAutochamber.201206_E_2_12to15	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151621	SAMN07125030		20120600_E2D	PRJNA386568	
+MainAutochamber.201206_E_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151611	SAMN07125028		20120600_E2S	PRJNA386568	
+MainAutochamber.201206_E_3_11to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151612	SAMN07125033		20120600_E3D	PRJNA386568	
+MainAutochamber.201206_E_3_11to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151704	SAMN07125033		20120600_E3D	PRJNA386568	
+MainAutochamber.201206_E_3_11to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151705	SAMN07125033		20120600_E3D	PRJNA386568	
+MainAutochamber.201206_E_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151702	SAMN07125031		20120600_E3S	PRJNA386568	
+MainAutochamber.201206_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960552	SAMN08777510		Permafrost microbial communities from Stordalen Mire, Sweden - 612E3M metaG	PRJNA443723	
+MainAutochamber.201206_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960553	SAMN08777510		Permafrost microbial communities from Stordalen Mire, Sweden - 612E3M metaG	PRJNA443723	
+MainAutochamber.201206_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960554	SAMN08777510		Permafrost microbial communities from Stordalen Mire, Sweden - 612E3M metaG	PRJNA443723	
+MainAutochamber.201206_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960555	SAMN08777510		Permafrost microbial communities from Stordalen Mire, Sweden - 612E3M metaG	PRJNA443723	
+MainAutochamber.201206_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960556	SAMN08777510		Permafrost microbial communities from Stordalen Mire, Sweden - 612E3M metaG	PRJNA443723	
+MainAutochamber.201206_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960557	SAMN08777510		Permafrost microbial communities from Stordalen Mire, Sweden - 612E3M metaG	PRJNA443723	
+MainAutochamber.201206_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960558	SAMN08777510		Permafrost microbial communities from Stordalen Mire, Sweden - 612E3M metaG	PRJNA443723	
+MainAutochamber.201206_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151703	SAMN07125032		20120600_E3M	PRJNA386568	
+MainAutochamber.201206_P_1_14to17	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151709	SAMN07125009		20120600_P1D	PRJNA386568	
+MainAutochamber.201206_P_2_15to18	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151706	SAMN07125012		20120600_P2D	PRJNA386568	
+MainAutochamber.201206_P_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151696	SAMN07125010		20120600_P2S	PRJNA386568	
+MainAutochamber.201206_P_3_17to20	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151689	SAMN07125015		20120600_P3D	PRJNA386568	
+MainAutochamber.201206_P_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151691	SAMN07125013		20120600_P3S	PRJNA386568	
+MainAutochamber.201206_P_3_8to11	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151690	SAMN07125014		20120600_P3M	PRJNA386568	
+MainAutochamber.201206_S_1_14to17	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151692	SAMN07125018		20120600_S1D	PRJNA386568	
+MainAutochamber.201206_S_1_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151686	SAMN07125016		20120600_S1S	PRJNA386568	
+MainAutochamber.201206_S_1_4to7	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151685	SAMN07125017		20120600_S1M	PRJNA386568	
+MainAutochamber.201206_S_2_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6490523	SAMN07631789		Permafrost microbial communities from Stordalen Mire, Sweden - 612S2M metaG	PRJNA406793	
+MainAutochamber.201206_S_2_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151688	SAMN07125020		20120600_S2M	PRJNA386568	
+MainAutochamber.201206_S_2_17to20	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6491179	SAMN07631790		Permafrost microbial communities from Stordalen Mire, Sweden - 612S2D metaG	PRJNA406794	
+MainAutochamber.201206_S_2_17to20	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151687	SAMN07125021		20120600_S2D	PRJNA386568	
+MainAutochamber.201206_S_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6490520	SAMN07631788		Permafrost microbial communities from Stordalen Mire, Sweden - 612S2S metaG	PRJNA406792	
+MainAutochamber.201206_S_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151681	SAMN07125019		20120600_S2S	PRJNA386568	
+MainAutochamber.201206_S_3_16to19	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151682	SAMN07125024		20120600_S3D	PRJNA386568	
+MainAutochamber.201206_S_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151504	SAMN07125022		20120600_S3S	PRJNA386568	
+MainAutochamber.201206_S_3_9to12	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151505	SAMN07125023		20120600_S3M	PRJNA386568	
+MainAutochamber.201208_E_1_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151576	SAMN07125086		20120800_E1D	PRJNA386568	
+MainAutochamber.201208_E_1_47to50	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151659	SAMN07125087		20120800_E1X	PRJNA386568	
+MainAutochamber.201208_E_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151607	SAMN07125088		20120800_E2S	PRJNA386568	
+MainAutochamber.201208_E_2_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151665	SAMN07125090		20120800_E2D	PRJNA386568	
+MainAutochamber.201208_E_2_47to50	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151610	SAMN07125091		20120800_E2X	PRJNA386568	
+MainAutochamber.201208_E_2_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6505095	SAMN07631795		Permafrost microbial communities from Stordalen Mire, Sweden - 812E2M metaG	PRJNA406799	
+MainAutochamber.201208_E_2_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151608	SAMN07125089		20120800_E2M	PRJNA386568	
+MainAutochamber.201208_E_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151603	SAMN07125092		20120800_E3S	PRJNA386568	
+MainAutochamber.201208_E_3_24to27	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151609	SAMN07125094		20120800_E3D	PRJNA386568	
+MainAutochamber.201208_E_3_44to47	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151606	SAMN07125095		20120800_E3X	PRJNA386568	
+MainAutochamber.201208_E_3_5to8	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151604	SAMN07125093		20120800_E3M	PRJNA386568	
+MainAutochamber.201208_P_1_21to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151602	SAMN07125066		20120800_P1M	PRJNA386568	
+MainAutochamber.201208_P_1_37to40	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151605	SAMN07125067		20120800_P1D	PRJNA386568	
+MainAutochamber.201208_P_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151640	SAMN07125068		20120800_P2S	PRJNA386568	
+MainAutochamber.201208_P_2_21to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6505094	SAMN07631794		Permafrost microbial communities from Stordalen Mire, Sweden - 812P2M metaG	PRJNA406798	
+MainAutochamber.201208_P_2_21to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151639	SAMN07125069		20120800_P2M	PRJNA386568	
+MainAutochamber.201208_P_2_41to44	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151638	SAMN07125070		20120800_P2D	PRJNA386568	
+MainAutochamber.201208_P_3_21to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151641	SAMN07125071		20120800_P3M	PRJNA386568	
+MainAutochamber.201208_S_1_11to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151648	SAMN07125073		20120800_S1M	PRJNA386568	
+MainAutochamber.201208_S_1_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151540	SAMN07125072		20120800_S1S	PRJNA386568	
+MainAutochamber.201208_S_1_30to33	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151645	SAMN07125075		20120800_S1X	PRJNA386568	
+MainAutochamber.201208_S_2_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151635	SAMN07125077		20120800_S2M	PRJNA386568	
+MainAutochamber.201208_S_2_15to18	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151634	SAMN07125078		20120800_S2D	PRJNA386568	
+MainAutochamber.201208_S_2_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151674	SAMN07125076		20120800_S2S	PRJNA386568	
+MainAutochamber.201208_S_2_30to33	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151673	SAMN07125079		20120800_S2X	PRJNA386568	
+MainAutochamber.201208_S_3_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960541	SAMN08778866		Permafrost microbial communities from Stordalen Mire, Sweden - 812S3M metaG	PRJNA443726	
+MainAutochamber.201208_S_3_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960542	SAMN08778866		Permafrost microbial communities from Stordalen Mire, Sweden - 812S3M metaG	PRJNA443726	
+MainAutochamber.201208_S_3_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960543	SAMN08778866		Permafrost microbial communities from Stordalen Mire, Sweden - 812S3M metaG	PRJNA443726	
+MainAutochamber.201208_S_3_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960544	SAMN08778866		Permafrost microbial communities from Stordalen Mire, Sweden - 812S3M metaG	PRJNA443726	
+MainAutochamber.201208_S_3_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960545	SAMN08778866		Permafrost microbial communities from Stordalen Mire, Sweden - 812S3M metaG	PRJNA443726	
+MainAutochamber.201208_S_3_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960546	SAMN08778866		Permafrost microbial communities from Stordalen Mire, Sweden - 812S3M metaG	PRJNA443726	
+MainAutochamber.201208_S_3_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960547	SAMN08778866		Permafrost microbial communities from Stordalen Mire, Sweden - 812S3M metaG	PRJNA443726	
+MainAutochamber.201208_S_3_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR6960548	SAMN08778866		Permafrost microbial communities from Stordalen Mire, Sweden - 812S3M metaG	PRJNA443726	
+MainAutochamber.201208_S_3_10to13	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151671	SAMN07125081		20120800_S3M	PRJNA386568	
+MainAutochamber.201208_S_3_15to18	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151672	SAMN07125082		20120800_S3D	PRJNA386568	
+MainAutochamber.201208_S_3_1to4	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151670	SAMN07125080		20120800_S3S	PRJNA386568	
+MainAutochamber.201208_S_3_30to33	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7151669	SAMN07125083		20120800_S3X	PRJNA386568	
+MainAutochamber.201307_S_2_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247701	SAMN32901014		MainAutochamber.201307_S_2_30to34 (alternate names: 20130700_S2Y)	PRJNA386568	
+MainAutochamber.201507_S_2_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247663	SAMN32901074		MainAutochamber.201507_S_2_1to5 (alternate names: 20150700_S21)	PRJNA386568	
+MainAutochamber.201507_S_3_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247660	SAMN32901077		MainAutochamber.201507_S_3_10to14 (alternate names: 20150700_S33)	PRJNA386568	
+MainAutochamber.201507_S_3_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247659	SAMN32901078		MainAutochamber.201507_S_3_1to5 (alternate names: 20150700_S31)	PRJNA386568	
+MainAutochamber.201607_E_2_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR23247783	SAMN32901088		MainAutochamber.201607_E_2_30to34 (alternate names: 20160700_E25)	PRJNA386568	
+MainAutochamber.201707_S_3_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR7549194	SAMN09201728		Peat soil microbial communities from Stordalen Mire, Sweden - 717 S3 30-34	PRJNA467676	
 MainAutochamber.201807_E_1_10to14	ena_name_match	718 E1 10-14	SRR35911462	SAMN52641432	SRS26956217	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E1 10-14	PRJNA1342630	
 MainAutochamber.201807_E_1_1to5	ena_name_match	718 E1 1-5	SRR35911460	SAMN52640756	SRS26956215	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E1 1-5	PRJNA1342236	
 MainAutochamber.201807_E_1_20to24	ena_name_match	718 E1 20-24	SRR35911546	SAMN52641076	SRS26956301	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E1 20-24	PRJNA1341905	
@@ -922,12 +978,23 @@ MainAutochamber.201807_S_3_30to34	ena_name_match	718 S3 30-34	SRR35911954	SAMN52
 MainAutochamber.201807_S_3_40to44	ena_name_match	718 S3 40-44	SRR35911956	SAMN52640487	SRS26956711	Peat soil microbial communities from Stordalen Mire, Sweden - 718 S3 40-44	PRJNA1342728	
 MainAutochamber.201807_S_3_50to54	ena_name_match	718 S3 50-54	SRR35911959	SAMN52641072	SRS26956714	Peat soil microbial communities from Stordalen Mire, Sweden - 718 S3 50-54	PRJNA1342392	
 MainAutochamber.201807_S_3_60to64	ena_name_match	718 S3 60-64	SRR35912369	SAMN52640683	SRS26957124	Peat soil microbial communities from Stordalen Mire, Sweden - 718 S3 60-64	PRJNA1341306	
+MainAutochamber.2018_E_1_10to14	ena_name_match	718 E1 10-14	SRR35911462	SAMN52641432	SRS26956217	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E1 10-14	PRJNA1342630	
+MainAutochamber.2018_E_1_20to24	ena_name_match	718 E1 20-24	SRR35911546	SAMN52641076	SRS26956301	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E1 20-24	PRJNA1341905	
+MainAutochamber.2018_E_1_30to34	ena_name_match	718 E1 30-34	SRR35911465	SAMN52640492	SRS26956220	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E1 30-34	PRJNA1341573	
+MainAutochamber.2018_E_2_10to14	ena_name_match	718 E2 10-14	SRR35911470	SAMN52641946	SRS26956223	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E2 10-14	PRJNA1343276	
+MainAutochamber.2018_E_2_1to5	ena_name_match	718 E2 1-5	SRR35914901	SAMN52640586	SRS26959298	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E2 1-5	PRJNA1341380	
+MainAutochamber.2018_E_2_20to24	ena_name_match	718 E2 20-24	SRR35911486	SAMN52642471	SRS26956241	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E2 20-24	PRJNA1341993	
+MainAutochamber.2018_E_2_30to34	ena_name_match	718 E2 30-34	SRR35911568	SAMN52642730	SRS26956322	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E2 30-34	PRJNA1342531	
+MainAutochamber.2018_E_3_10to14	ena_name_match	718 E3 10-14	SRR35911541	SAMN52640690	SRS26956296	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E3 10-14	PRJNA1342856	
+MainAutochamber.2018_E_3_1to5	ena_name_match	718 E3 1-5	SRR35911487	SAMN52640493	SRS26956242	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E3 1-5	PRJNA1342652	
+MainAutochamber.2018_E_3_20to24	ena_name_match	718 E3 20-24	SRR35911540	SAMN52641943	SRS26956295	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E3 20-24	PRJNA1341574	
+MainAutochamber.2018_E_3_30to34	ena_name_match	718 E3 30-34	SRR35911547	SAMN52640961	SRS26956302	Peat soil microbial communities from Stordalen Mire, Sweden - 718 E3 30-34	PRJNA1341828	
 MainAutochamber.201907_E_1_10to14	ena_name_match	719 E1 10-14	SRR35913575	SAMN52642254	SRS26957983	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 10-14	PRJNA1341653	
-MainAutochamber.201907_E_1_1to5	ena_name_match_pacbio_illumina_pair	719 E1 1-5	SRR30280120	SAMN43208126	SRS22380557	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 1-5	PRJNA1148637	
-MainAutochamber.201907_E_1_1to5	ena_name_match_pacbio_illumina_pair	719 E1 1-5	SRR30280130	SAMN43207080	SRS22380565	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 1-5	PRJNA1148537	
-MainAutochamber.201907_E_1_20to24	ena_name_match_pacbio_illumina_pair	719 E1 20-24	SRR30280116	SAMN43207072	SRS22380554	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 20-24	PRJNA1148570	
-MainAutochamber.201907_E_1_20to24	ena_name_match_pacbio_illumina_pair	719 E1 20-24	SRR30280117	SAMN43207072	SRS22380554	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 20-24	PRJNA1148570	
-MainAutochamber.201907_E_1_20to24	ena_name_match_pacbio_illumina_pair	719 E1 20-24	SRR30280132	SAMN43207249	SRS22380567	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 20-24	PRJNA1148566	
+MainAutochamber.201907_E_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280120	SAMN43208126		Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 1-5	PRJNA1148637	
+MainAutochamber.201907_E_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280130	SAMN43207080		Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 1-5	PRJNA1148537	
+MainAutochamber.201907_E_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280116	SAMN43207072		Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 20-24	PRJNA1148570	
+MainAutochamber.201907_E_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280117	SAMN43207072		Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 20-24	PRJNA1148570	
+MainAutochamber.201907_E_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280132	SAMN43207249		Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 20-24	PRJNA1148566	
 MainAutochamber.201907_E_1_30to34	ena_name_match	719 E1 30-34	SRR35913574	SAMN52640864	SRS26957982	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E1 30-34	PRJNA1341592	
 MainAutochamber.201907_E_2_10to14	ena_name_match	719 E2 10-14	SRR35913515	SAMN52642729	SRS26957923	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E2 10-14	PRJNA1341589	
 MainAutochamber.201907_E_2_1to5	ena_name_match	719 E2 1-5	SRR35913596	SAMN52641869	SRS26958004	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E2 1-5	PRJNA1341367	
@@ -937,19 +1004,19 @@ MainAutochamber.201907_E_3_1to5	ena_name_match	719 E3 1-5	SRR35913613	SAMN526415
 MainAutochamber.201907_E_3_20to24	ena_name_match	719 E3 20-24	SRR35913614	SAMN52640955	SRS26958022	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E3 20-24	PRJNA1341482	
 MainAutochamber.201907_E_3_30to34	ena_name_match	719 E3 30-34	SRR35913629	SAMN52641512	SRS26958038	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E3 30-34	PRJNA1343284	
 MainAutochamber.201907_E_3_40to44	ena_name_match	719 E3 40-44	SRR35913630	SAMN52640407	SRS26958037	Peat soil microbial communities from Stordalen Mire, Sweden - 719 E3 40-44	PRJNA1341369	
-MainAutochamber.201907_P_1_1to5	ena_name_match_pacbio_illumina_pair	719 P1 1-5	SRR30280129	SAMN43207246	SRS22380564	Peat soil microbial communities from Stordalen Mire, Sweden - 719 P1 1-5	PRJNA1148562	
-MainAutochamber.201907_P_1_1to5	ena_name_match_pacbio_illumina_pair	719 P1 1-5	SRR30280138	SAMN43207251	SRS22380571	Peat soil microbial communities from Stordalen Mire, Sweden - 719 P1 1-5	PRJNA1148591	
-MainAutochamber.201907_P_1_20to24	ena_name_match_pacbio_illumina_pair	719 P1 20-24	SRR30280127	SAMN43207079	SRS22380562	Peat soil microbial communities from Stordalen Mire, Sweden - 719 P1 20-24	PRJNA1148536	
-MainAutochamber.201907_P_1_20to24	ena_name_match_pacbio_illumina_pair	719 P1 20-24	SRR30280131	SAMN43207372	SRS22380566	Peat soil microbial communities from Stordalen Mire, Sweden - 719 P1 20-24	PRJNA1148538	
+MainAutochamber.201907_P_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280129	SAMN43207246		Peat soil microbial communities from Stordalen Mire, Sweden - 719 P1 1-5	PRJNA1148562	
+MainAutochamber.201907_P_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280138	SAMN43207251		Peat soil microbial communities from Stordalen Mire, Sweden - 719 P1 1-5	PRJNA1148591	
+MainAutochamber.201907_P_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280127	SAMN43207079		Peat soil microbial communities from Stordalen Mire, Sweden - 719 P1 20-24	PRJNA1148536	
+MainAutochamber.201907_P_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280131	SAMN43207372		Peat soil microbial communities from Stordalen Mire, Sweden - 719 P1 20-24	PRJNA1148538	
 MainAutochamber.201907_P_2_20to24	ena_name_match	719 P2 20-24	SRR35913323	SAMN52642082	SRS26957734	Peat soil microbial communities from Stordalen Mire, Sweden - 719 P2 20-24	PRJNA1343146	
 MainAutochamber.201907_P_2_30to34	ena_name_match	719 P2 30-34	SRR35912792	SAMN52640481	SRS26957243	Peat soil microbial communities from Stordalen Mire, Sweden - 719 P2 30-34	PRJNA1341304	
 MainAutochamber.201907_P_3_20to24	ena_name_match	719 P3 20-24	SRR35912865	SAMN52641430	SRS26957317	Peat soil microbial communities from Stordalen Mire, Sweden - 719 P3 20-24	PRJNA1341832	
 MainAutochamber.201907_P_3_30to34	ena_name_match	719 P3 30-34	SRR35912848	SAMN52642001	SRS26957299	Peat soil microbial communities from Stordalen Mire, Sweden - 719 P3 30-34	PRJNA1341477	
 MainAutochamber.201907_S_1_10to14	ena_name_match	719 S1 10-14	SRR35913724	SAMN52642576	SRS26958121	Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 10-14	PRJNA1341479	
-MainAutochamber.201907_S_1_1to5	ena_name_match_pacbio_illumina_pair	719 S1 1-5	SRR30280133	SAMN43208296	SRS22380568	Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 1-5	PRJNA1148583	
-MainAutochamber.201907_S_1_1to5	ena_name_match_pacbio_illumina_pair	719 S1 1-5	SRR30280140	SAMN43207294	SRS22380573	Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 1-5	PRJNA1148584	
-MainAutochamber.201907_S_1_20to24	ena_name_match_pacbio_illumina_pair	719 S1 20-24	SRR30280139	SAMN43207230	SRS22380572	Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 20-24	PRJNA1148588	
-MainAutochamber.201907_S_1_20to24	ena_name_match_pacbio_illumina_pair	719 S1 20-24	SRR30280143	SAMN43207250	SRS22380575	Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 20-24	PRJNA1148567	
+MainAutochamber.201907_S_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280133	SAMN43208296		Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 1-5	PRJNA1148583	
+MainAutochamber.201907_S_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280140	SAMN43207294		Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 1-5	PRJNA1148584	
+MainAutochamber.201907_S_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280139	SAMN43207230		Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 20-24	PRJNA1148588	
+MainAutochamber.201907_S_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280143	SAMN43207250		Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 20-24	PRJNA1148567	
 MainAutochamber.201907_S_1_30to34	ena_name_match	719 S1 30-34	SRR35912849	SAMN52641327	SRS26957304	Peat soil microbial communities from Stordalen Mire, Sweden - 719 S1 30-34	PRJNA1341365	
 MainAutochamber.201907_S_2_10to14	ena_name_match	719 S2 10-14	SRR35912870	SAMN52642130	SRS26957321	Peat soil microbial communities from Stordalen Mire, Sweden - 719 S2 10-14	PRJNA1342863	
 MainAutochamber.201907_S_2_1to5	ena_name_match	719 S2 1-5	SRR35914571	SAMN52642255	SRS26958968	Peat soil microbial communities from Stordalen Mire, Sweden - 719 S2 1-5	PRJNA1343280	
@@ -975,6 +1042,16 @@ MalhotraTransect.201807_AvCeC_3_10to14	ena_name_match	718 AvC-C3 10-14	SRR359120
 MalhotraTransect.201807_AvCeC_3_1to5	ena_name_match	718 AvC-C3 1-5	SRR35912379	SAMN52640867	SRS26957130	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-C3 1-5	PRJNA1341580	
 MalhotraTransect.201807_AvCeC_3_20to24	ena_name_match	718 AvC-C3 20-24	SRR35912378	SAMN52641078	SRS26957129	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-C3 20-24	PRJNA1342858	
 MalhotraTransect.201807_AvCeC_3_30to34	ena_name_match	718 AvC-C3 30-34	SRR35912774	SAMN52642628	SRS26957224	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-C3 30-34	PRJNA1343227	
+MalhotraTransect.201807_AvCeP_1_10to14	ena_name_match	718 AvC-P1(1) 10-14	SRR35912867	SAMN52640489	SRS26957318	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(1) 10-14	PRJNA1341300	
+MalhotraTransect.201807_AvCeP_1_20to24	ena_name_match	718 AvC-P1(1) 20-24	SRR35912342	SAMN52642132	SRS26957096	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(1) 20-24	PRJNA1341649	
+MalhotraTransect.201807_AvCeP_1_30to34	ena_name_match	718 AvC-P1(1) 30-34	SRR35912384	SAMN52642179	SRS26957135	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(1) 30-34	PRJNA1343282	
+MalhotraTransect.201807_AvCeP_1_40to44	ena_name_match	718 AvC-P1(1) 40-44	SRR35912370	SAMN52642133	SRS26957125	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(1) 40-44	PRJNA1341908	
+MalhotraTransect.201807_AvCeP_2_20to24	ena_name_match	718 AvC-P1(2) 20-24	SRR35912381	SAMN52640684	SRS26957132	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(2) 20-24	PRJNA1343072	
+MalhotraTransect.201807_AvCeP_2_40to44	ena_name_match	718 AvC-P1(2) 40-44	SRR35912383	SAMN52642374	SRS26957134	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(2) 40-44	PRJNA1343073	
+MalhotraTransect.201807_AvCeP_3_10to14	ena_name_match	718 AvC-P1(3) 10-14	SRR35912762	SAMN52640406	SRS26957212	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(3) 10-14	PRJNA1341646	
+MalhotraTransect.201807_AvCeP_3_20to24	ena_name_match	718 AvC-P1(3) 20-24	SRR35912761	SAMN52642601	SRS26957213	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(3) 20-24	PRJNA1341744	
+MalhotraTransect.201807_AvCeP_3_30to34	ena_name_match	718 AvC-P1(3) 30-34	SRR35912764	SAMN52641729	SRS26957215	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(3) 30-34	PRJNA1343144	
+MalhotraTransect.201807_AvCeP_3_40to44	ena_name_match	718 AvC-P1(3) 40-44	SRR35912766	SAMN52641867	SRS26957217	Peat soil microbial communities from Stordalen Mire, Sweden - 718 AvC-P1(3) 40-44	PRJNA1343143	
 MalhotraTransect.201907_AvCeC_1_10to14	ena_name_match	719 AvCe-C1 10-14	SRR35913716	SAMN52641066	SRS26958113	Peat soil microbial communities from Stordalen Mire, Sweden - 719 AvCe-C(1) 10-14	PRJNA1341373	
 MalhotraTransect.201907_AvCeC_1_1to5	ena_name_match	719 AvCe-C1 1-5	SRR35913691	SAMN52641067	SRS26958088	Peat soil microbial communities from Stordalen Mire, Sweden - 719 AvCe-C(1) 1-5	PRJNA1341372	
 MalhotraTransect.201907_AvCeC_1_20to24	ena_name_match	719 AvCe-C1 20-24	SRR35916721	SAMN52640579	SRS26961118	Peat soil microbial communities from Stordalen Mire, Sweden - 719 AvCe-C(1) 20-24	PRJNA1341593	
@@ -1045,6 +1122,35 @@ MalhotraTransectPerryman.201707_S2_R2_B	ena_name_match	S2-R2-B	SRR35493482	SAMN5
 MalhotraTransectPerryman.201807_CP_10_A	ena_name_match	CP-10A	SRR35493541	SAMN51146655	SRS26599704	Permafrost peat microbial communities from Stordalen, Sweden - CP-10A	PRJNA1316017	
 MalhotraTransectPerryman.201807_CP_10_B	ena_name_match	CP-10B	SRR35493835	SAMN51146924	SRS26599996	Permafrost peat microbial communities from Stordalen, Sweden - CP-10B	PRJNA1317059	
 MalhotraTransectPerryman.201807_CP_10_C	ena_name_match	CP-10C	SRR35532031	SAMN51146771	SRS26632784	Permafrost peat microbial communities from Stordalen, Sweden - CP-10C	PRJNA1316229	
+PalsaHole.201307_CPN1H_1_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362147	SAMN14504115		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-1-D	PRJNA618124	
+PalsaHole.201307_CPN1H_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11596275	SAMN14504101		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-1-S	PRJNA618097	
+PalsaHole.201307_CPN1H_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362148	SAMN14505370		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-1-X0	PRJNA618125	
+PalsaHole.201307_CPN1H_1_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362146	SAMN14506011		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-1-X1	PRJNA618126	
+PalsaHole.201307_CPN1H_1_40to44	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362149	SAMN14503917		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-1-X2	PRJNA618127	
+PalsaHole.201307_CPN1H_1_5to9	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12613917	SAMN15741795		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-1-M	PRJNA654179	
+PalsaHole.201307_CPN1H_1_60to64	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362154	SAMN14503948		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-1-X4	PRJNA618128	
+PalsaHole.201307_CPN1H_2_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11596274	SAMN14505384		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-2-D	PRJNA618098	
+PalsaHole.201307_CPN1H_2_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362164	SAMN14505474		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-2-S	PRJNA618129	
+PalsaHole.201307_CPN1H_2_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11596272	SAMN14504052		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-2-X0	PRJNA618099	
+PalsaHole.201307_CPN1H_2_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362719	SAMN14503937		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-2-X1	PRJNA618131	
+PalsaHole.201307_CPN1H_2_40to44	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11596694	SAMN14506225		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-2-X2	PRJNA618100	
+PalsaHole.201307_CPN1H_2_5to9	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362597	SAMN14505467		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN1-2-M	PRJNA618130	
+PalsaHole.201307_CPN1R_1_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11596693	SAMN14505445		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON1-1-D	PRJNA618102	
+PalsaHole.201307_CPN1R_1_1to5	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11596692	SAMN14505452		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON1-1-S	PRJNA618101	
+PalsaHole.201307_CPN1R_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11596703	SAMN14505062		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON1-1-X0	PRJNA618103	
+PalsaHole.201307_CPN1R_1_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11596856	SAMN14506000		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON1-1-X1	PRJNA618104	
+PalsaHole.201307_CPN1R_1_5to9	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12613927	SAMN15739581		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON1-1-M	PRJNA654180	
+PalsaHole.201307_CPN1R_2_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11607806	SAMN14505403		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON1-2-X0	PRJNA618106	
+PalsaHole.201307_CPN1R_2_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11597346	SAMN14506017		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON1-2-X1	PRJNA618107	
+PalsaHole.201307_CPN1R_2_40to44	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11599182	SAMN14505053		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON1-2-X2	PRJNA618108	
+PalsaHole.201307_CPN1R_2_5to9	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12362780	SAMN14505450		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON1-2-M	PRJNA618132	
+PalsaHole.201307_CPN2H_1_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11600279	SAMN14503911		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN2-1-D	PRJNA618111	
+PalsaHole.201307_CPN2H_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11600278	SAMN14505377		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN2-1-X0	PRJNA618112	
+PalsaHole.201307_CPN2H_1_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11600280	SAMN14506202		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN2-1-X1	PRJNA618113	
+PalsaHole.201307_CPN2H_1_40to44	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR30280121	SAMN43207245		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPN2-1-X2	PRJNA1148546	
+PalsaHole.201307_CPN2R_1_10to14	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11600451	SAMN14506013		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON2-1-D	PRJNA618116	
+PalsaHole.201307_CPN2R_1_20to24	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR11601051	SAMN14504116		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON2-1-X0	PRJNA618117	
+PalsaHole.201307_CPN2R_1_30to34	seq_release_naming_conversions	Seq_Release ncbi_naming_conversions	SRR12613926	SAMN15741603		Peatland microbial communities from Stordalen Mire, Sweden - 713 CPON2-1-X1	PRJNA654181	
 PalsaHole.201407_PHBR_1_100to104	ena_name_match	714 PHB-Rim1 100-104	SRR35931070	SAMN52640204	SRS26973497	Peatland microbial communities from Stordalen Mire, Sweden - 714 PHB-Rim1 100-104	PRJNA1341671	
 PalsaHole.201407_PHBR_1_1to5	ena_name_match	714 PHB-Rim1 1-5	SRR35930597	SAMN52640108	SRS26973028	Peatland microbial communities from Stordalen Mire, Sweden - 714 PHB-Rim1 1-5	PRJNA1341155	
 PalsaHole.201407_PHBR_1_20to24	ena_name_match	714 PHB-Rim1 20-24	SRR35930655	SAMN52640383	SRS26973080	Peatland microbial communities from Stordalen Mire, Sweden - 714 PHB-Rim1 20-24	PRJNA1342089	

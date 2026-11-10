@@ -12,6 +12,11 @@ Matches are name based only: the earlier DeepOceanEukaryotes checks also confirm
 against the JGI portal read_data.tsv, which is not done here. Review matches_by_family and the
 ambiguous report before use. Existing crosswalk rows are never changed.
 
+Order of evidence: (1) the Seq_Release master crosswalk (ncbi_naming_conversions_manual-combine,
+SampleID__ <-> Kingfisher/NCBI run), (2) the BioSample recorded in the 2023 temporal-paper MAG
+submission, (3) name matching. Where a lower-priority source disagrees with the master crosswalk
+the report flags it ("conflict_with_master").
+
 ENA is queried through the portal API (needs a CA bundle: /etc/ssl/certs/ca-bundle.crt here) and
 cached in --cache-dir, so reruns and tests are offline.
 """
@@ -74,6 +79,11 @@ def candidates(local_id, sip_names=None, perryman=None):
                 f"{jgi_month_year(ym)} {av}-{hab}({rep}) {depth_dash(depth)}",
                 f"{jgi_month_year(ym)} AvC-{hab}{rep} {depth_dash(depth)}",
                 f"{jgi_month_year(ym)} AvC-{hab}({rep}) {depth_dash(depth)}"]
+    m = re.match(r"^(\d{6})_AvCeP_(\d+)_(\d+to\d+)$", tail) if head == "MalhotraTransect" else None
+    if m:  # 201807_AvCeP_1_10to14 -> "718 AvC-P1(1) 10-14"; 201907 -> "719 AvC-P(1) 10-14"
+        ym, rep, depth = m.groups()
+        out += [f"{jgi_month_year(ym)} AvC-P1({rep}) {depth_dash(depth)}" if ym.startswith("2018") else
+                f"{jgi_month_year(ym)} AvC-P({rep}) {depth_dash(depth)}"]
     m = re.match(r"^(\d{6})_PHBR_(\d+)_(\d+to\d+)$", tail) if head == "PalsaHole" else None
     if m:  # 201407_PHBR_3_90to94 -> "714 PHB-Rim3 90-94"
         ym, rep, depth = m.groups()
@@ -90,6 +100,23 @@ def candidates(local_id, sip_names=None, perryman=None):
     if head == "LakeSediment":  # 2013_ID1_MC_37cm -> "2013 ID1-MC_37cm"
         y, rest = tail.split("_", 1)
         out += [f"{y} {rest}", f"{y} {rest.replace('_MC_', '-MC_')}", f"{y} {rest.replace('_MC_', '_')}"]
+    m = re.match(r"^(\d{4})_(IH|MH|IS|MS|ID|MD)(SL|SH|HC\d*|D|S)?_(\d+)_(\d+)$", tail) if head == "LakeSediment" else None
+    if m:  # 2014_IHSL_1_24 -> "2014 IH-SL_24cm"; 2015_IHHC7_1_12 -> "2015 IH-HC-7_12cm"
+        y, site, sub, _core, depth = m.groups()
+        sub = sub or ""
+        hc = re.match(r"HC(\d*)$", sub)
+        sub_fmt = f"-HC-{hc.group(1)}" if hc and hc.group(1) else (f"-{sub}" if sub else "")
+        out.append(f"{y} {site}{sub_fmt}_{depth}cm")
+    m = re.match(r"^(2018)_([A-Z])_(\d)_(\d+to\d+)$", tail) if head == "MainAutochamber" else None
+    if m:  # ID without a month (MainAutochamber.2018_E_1_10to14): July 2018 assumed, review
+        y, hab, rep, depth = m.groups()
+        out.append(f"718 {hab}{rep} {depth_dash(depth)}")
+    m = re.match(r"^(\d{6})_([A-Z])_(\d)_(\d+)to(\d+)$", tail) if head == "MainAutochamber" else None
+    if m:  # older JGI titles: S/M/D depth class, "711 E-1-D" / "712P3M"
+        ym, hab, rep, a, b = m.groups()
+        cls = "S" if int(a) <= 5 else ("D" if int(a) >= 20 else "M")
+        jm = jgi_month_year(ym)
+        out += [f"{jm} {hab}-{rep}-{cls}", f"{jm} {hab}{rep}{cls}", f"{jm}{hab}{rep}{cls}", f"{jm} {hab}{rep}-{cls}"]
     if "Wrighton_Bioreactor" in head:
         out.append(tail)
     return [c for c in out if c]
@@ -202,6 +229,21 @@ def read_biosample_records(path):
     return out
 
 
+def read_naming_conversions(path):
+    """Seq_Release ncbi_naming_conversions_manual-combine csv: SampleID__ -> WGS run records."""
+    out = defaultdict(list)
+    with open(path, newline="") as f:
+        for r in csv.DictReader(f):
+            sid, run = r.get("SampleID__", ""), r.get("NCBI_Kingfisher.run", "")
+            if sid and run and r.get("NCBI_Kingfisher.library_strategy") == "WGS":
+                out[sid].append({
+                    "run_accession": run, "sample_accession": r["NCBI_Kingfisher.biosample"],
+                    "secondary_sample_accession": "", "sample_title": r["NCBI_Kingfisher.sample_title"],
+                    "study_accession": r["NCBI_Kingfisher.bioproject"],
+                    "instrument_model": r["NCBI_Kingfisher.model"]})
+    return out
+
+
 def by_biosample(records):
     idx = defaultdict(list)
     for r in records:
@@ -228,6 +270,8 @@ def main():
                    help="to-release_SIP_metaGs.csv (Identifier, reconstituted_name_OSC-format)")
     p.add_argument("--biosample-records", required=True,
                    help="binned_metagenome_prep_records.csv (tsv) of the 2023 temporal-paper MAG submission")
+    p.add_argument("--naming-conversions", required=True,
+                   help="Seq_Release compiling-final-SRAs/ncbi_naming_conversions_manual-combine-*.csv")
     p.add_argument("--perryman", required=True, help="perryman_conversion.tsv (SampleID__, samples)")
     p.add_argument("--output", required=True, help="extended crosswalk")
     p.add_argument("--report", required=True, help="per-sample match report")
@@ -241,6 +285,7 @@ def main():
     idx = build_index(records)
     bs_idx = by_biosample(records)
     biosamples = read_biosample_records(a.biosample_records)
+    master = read_naming_conversions(a.naming_conversions)
 
     existing = read_tsv(a.crosswalk)
     new_rows, report = [], []
@@ -248,18 +293,28 @@ def main():
         s = r["sample"]
         method = "ena_name_match"
         # authoritative first: BioSample registered for this metagenome by the 2023 submission
-        via, hits = (biosamples[s], bs_idx.get(biosamples[s], [])) if s in biosamples else (None, [])
-        if hits:
-            method = "temporal_paper_biosample"
+        conflict = ""
+        low_via, low_hits = (biosamples[s], bs_idx.get(biosamples[s], [])) if s in biosamples else (None, [])
+        if low_hits:
+            low_method = "temporal_paper_biosample"
         else:
-            via, hits = match_sample(s, idx, sip, perryman)
+            low_via, low_hits = match_sample(s, idx, sip, perryman)
+            low_method = "ena_name_match"
+        if s in master:
+            via, hits, method = "Seq_Release ncbi_naming_conversions", master[s], "seq_release_naming_conversions"
+            if low_hits and {h["run_accession"] for h in low_hits} - {h["run_accession"] for h in hits}:
+                conflict = ",".join(sorted({h["run_accession"] for h in low_hits} - {h["run_accession"] for h in hits}))
+        else:
+            via, hits, method = low_via, low_hits, low_method
         n_samples = len(distinct_samples(hits))
         status = "unmatched" if not hits else ("ambiguous_multiple_biosamples" if n_samples > 1 else "matched")
+        if status == "ambiguous_multiple_biosamples" and method == "seq_release_naming_conversions":
+            status = "matched"  # master crosswalk is authoritative (e.g. re-sequenced samples)
         if status == "ambiguous_multiple_biosamples" and is_pacbio_illumina_pair(hits):
             status, method = "matched", "ena_name_match_pacbio_illumina_pair"
         if status == "matched":
             new_rows += rows_for(s, via, hits, method)
-        report.append({"sample": s, "status": status, "method": method if hits else "", "matched_via": via or "",
+        report.append({"sample": s, "status": status, "conflict_with_master": conflict, "method": method if hits else "", "matched_via": via or "",
                        "n_runs": len(hits), "n_biosamples": n_samples,
                        "runs": ",".join(sorted(h["run_accession"] for h in hits)),
                        "biosamples": ",".join(distinct_samples(hits))})
