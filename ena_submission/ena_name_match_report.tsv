@@ -1,0 +1,790 @@
+sample	status	method	matched_via	n_runs	n_biosamples	runs	biosamples
+201607_SubstrateInc_9to19.C_B_S_T0.d1	matched	ena_name_match	C.B.S.T0	2	1	SRR11059757,SRR7549137	SAMN09201187
+201607_SubstrateInc_9to19.C_B_S_T0.d2	matched	ena_name_match	C.B.S.T0	2	1	SRR11059757,SRR7549137	SAMN09201187
+201607_SubstrateInc_9to19.C_B_S_T100.d1	matched	ena_name_match	C.B.S.T100	2	1	SRR11059776,SRR7549140	SAMN09201185
+201607_SubstrateInc_9to19.C_B_S_T100.d2	matched	ena_name_match	C.B.S.T100	2	1	SRR11059776,SRR7549140	SAMN09201185
+201607_SubstrateInc_9to19.C_B_S_T25.d1	matched	ena_name_match	C.B.S.T25	2	1	SRR11059777,SRR7549136	SAMN09202485
+201607_SubstrateInc_9to19.C_B_S_T25.d2	matched	ena_name_match	C.B.S.T25	2	1	SRR11059777,SRR7549136	SAMN09202485
+201607_SubstrateInc_9to19.C_B_S_T50.d1	matched	ena_name_match	C.B.S.T50	2	1	SRR11059756,SRR7549138	SAMN09201186
+201607_SubstrateInc_9to19.C_B_S_T50.d2	matched	ena_name_match	C.B.S.T50	2	1	SRR11059756,SRR7549138	SAMN09201186
+201607_SubstrateInc_9to19.C_B_S_T75.d1	matched	ena_name_match	C.B.S.T75	2	1	SRR11059775,SRR7549139	SAMN09202486
+201607_SubstrateInc_9to19.C_B_S_T75.d2	matched	ena_name_match	C.B.S.T75	2	1	SRR11059775,SRR7549139	SAMN09202486
+201607_SubstrateInc_9to19.C_F_S_T-25	matched	ena_name_match	C.F.S.T-25	2	1	SRR11059604,SRR7549125	SAMN09202460
+201607_SubstrateInc_9to19.C_F_S_T-25.d1	matched	ena_name_match	C.F.S.T-25	2	1	SRR11059604,SRR7549125	SAMN09202460
+201607_SubstrateInc_9to19.C_F_S_T-25.d2	matched	ena_name_match	C.F.S.T-25	2	1	SRR11059604,SRR7549125	SAMN09202460
+201607_SubstrateInc_9to19.C_F_S_T0	matched	ena_name_match	C.F.S.T0	2	1	SRR11059606,SRR7549126	SAMN09201191
+201607_SubstrateInc_9to19.C_F_S_T0.d1	matched	ena_name_match	C.F.S.T0	2	1	SRR11059606,SRR7549126	SAMN09201191
+201607_SubstrateInc_9to19.C_F_S_T100	matched	ena_name_match	C.F.S.T100	2	1	SRR11059607,SRR7549134	SAMN09202484
+201607_SubstrateInc_9to19.C_F_S_T100.d1	matched	ena_name_match	C.F.S.T100	2	1	SRR11059607,SRR7549134	SAMN09202484
+201607_SubstrateInc_9to19.C_F_S_T100.d2	matched	ena_name_match	C.F.S.T100	2	1	SRR11059607,SRR7549134	SAMN09202484
+201607_SubstrateInc_9to19.C_F_S_T25	matched	ena_name_match	C.F.S.T25	2	1	SRR11059605,SRR7549128	SAMN09202483
+201607_SubstrateInc_9to19.C_F_S_T25.d1	matched	ena_name_match	C.F.S.T25	2	1	SRR11059605,SRR7549128	SAMN09202483
+201607_SubstrateInc_9to19.C_F_S_T25.d2	matched	ena_name_match	C.F.S.T25	2	1	SRR11059605,SRR7549128	SAMN09202483
+201607_SubstrateInc_9to19.C_F_S_T50	matched	ena_name_match	C.F.S.T50	2	1	SRR11059747,SRR7549131	SAMN09201190
+201607_SubstrateInc_9to19.C_F_S_T50.d1	matched	ena_name_match	C.F.S.T50	2	1	SRR11059747,SRR7549131	SAMN09201190
+201607_SubstrateInc_9to19.C_F_S_T50.d2	matched	ena_name_match	C.F.S.T50	2	1	SRR11059747,SRR7549131	SAMN09201190
+201607_SubstrateInc_9to19.C_F_S_T75	matched	ena_name_match	C.F.S.T75	2	1	SRR11059745,SRR7549132	SAMN09201189
+201607_SubstrateInc_9to19.C_F_S_T75.d1	matched	ena_name_match	C.F.S.T75	2	1	SRR11059745,SRR7549132	SAMN09201189
+201607_SubstrateInc_9to19.C_F_S_T75.d2	matched	ena_name_match	C.F.S.T75	2	1	SRR11059745,SRR7549132	SAMN09201189
+201607_SubstrateInc_9to19.G_F_S_T0	matched	ena_name_match	G.F.S.T0	2	1	SRR11558420,SRR11558421	SAMN14515116
+201607_SubstrateInc_9to19.G_F_S_T0.d1	matched	ena_name_match	G.F.S.T0	2	1	SRR11558420,SRR11558421	SAMN14515116
+201607_SubstrateInc_9to19.G_F_S_T0.d2	matched	ena_name_match	G.F.S.T0	2	1	SRR11558420,SRR11558421	SAMN14515116
+201607_SubstrateInc_9to19.G_F_S_T100.d1	matched	ena_name_match	G.F.S.T100	2	1	SRR30280141,SRR7690565	SAMN09094364
+201607_SubstrateInc_9to19.G_F_S_T100.d2	matched	ena_name_match	G.F.S.T100	2	1	SRR30280141,SRR7690565	SAMN09094364
+201607_SubstrateInc_9to19.G_F_S_T25.d2	matched	ena_name_match	G.F.S.T25	2	1	SRR30280135,SRR30280136	SAMN18257889
+201607_SubstrateInc_9to19.G_F_S_T50.d2	matched	ena_name_match	G.F.S.T50	2	1	SRR30280137,SRR7690494	SAMN09094028
+201607_SubstrateInc_9to19.G_F_S_T75_r1	matched	ena_name_match	G.F.S.T75.r1	2	1	SRR30280146,SRR7690495	SAMN09094214
+201607_SubstrateInc_9to19.G_F_S_T75_r2	matched	ena_name_match	G.F.S.T75.r2	1	1	SRR7690493	SAMN09093780
+201607_SubstrateInc_9to19.H_B_S_T0.d1	matched	ena_name_match	H.B.S.T0	2	1	SRR11558405,SRR11558406	SAMN14515406
+201607_SubstrateInc_9to19.H_B_S_T0.d2	matched	ena_name_match	H.B.S.T0	2	1	SRR11558405,SRR11558406	SAMN14515406
+201607_SubstrateInc_9to19.H_B_S_T100.d1	matched	ena_name_match	H.B.S.T100	2	1	SRR11558416,SRR11558417	SAMN14515504
+201607_SubstrateInc_9to19.H_B_S_T100.d2	matched	ena_name_match	H.B.S.T100	2	1	SRR11558416,SRR11558417	SAMN14515504
+201607_SubstrateInc_9to19.H_B_S_T25.d1	matched	ena_name_match	H.B.S.T25	2	1	SRR11558413,SRR11558414	SAMN14515812
+201607_SubstrateInc_9to19.H_B_S_T25.d2	matched	ena_name_match	H.B.S.T25	2	1	SRR11558413,SRR11558414	SAMN14515812
+201607_SubstrateInc_9to19.H_B_S_T50.d1	matched	ena_name_match	H.B.S.T50	2	1	SRR11059934,SRR11059935	SAMN13482789
+201607_SubstrateInc_9to19.H_B_S_T50.d2	matched	ena_name_match	H.B.S.T50	2	1	SRR11059934,SRR11059935	SAMN13482789
+201607_SubstrateInc_9to19.H_B_S_T75.d1	matched	ena_name_match	H.B.S.T75	2	1	SRR11558411,SRR11558412	SAMN14515731
+201607_SubstrateInc_9to19.H_B_S_T75.d2	matched	ena_name_match	H.B.S.T75	2	1	SRR11558411,SRR11558412	SAMN14515731
+201607_SubstrateInc_9to19.IR_B_S_T-25.d1	matched	ena_name_match	IR.B.S.T-25	2	1	SRR30280150,SRR7549077	SAMN09202459
+201607_SubstrateInc_9to19.IR_B_S_T-25.d2	matched	ena_name_match	IR.B.S.T-25	2	1	SRR30280150,SRR7549077	SAMN09202459
+201607_SubstrateInc_9to19.IR_B_S_T0	matched	ena_name_match	IR.B.S.T0	1	1	SRR7549127	SAMN09201192
+201607_SubstrateInc_9to19.IR_F_S_T-25	matched	ena_name_match	IR.F.S.T-25	2	1	SRR11059590,SRR7549076	SAMN09201211
+201607_SubstrateInc_9to19.IR_F_S_T-25.d1	matched	ena_name_match	IR.F.S.T-25	2	1	SRR11059590,SRR7549076	SAMN09201211
+201607_SubstrateInc_9to19.IR_F_S_T-25.d2	matched	ena_name_match	IR.F.S.T-25	2	1	SRR11059590,SRR7549076	SAMN09201211
+201607_SubstrateInc_9to19.IR_F_S_T0	matched	ena_name_match	IR.F.S.T0	2	1	SRR11059591,SRR7549078	SAMN09202458
+201607_SubstrateInc_9to19.IR_F_S_T0.d1	matched	ena_name_match	IR.F.S.T0	2	1	SRR11059591,SRR7549078	SAMN09202458
+201607_SubstrateInc_9to19.N_F_S_T-18	matched	ena_name_match	N.F.S.T-18	1	1	SRR30280125	SAMN43207252
+201607_SubstrateInc_9to19.N_F_S_T0	matched	ena_name_match	N.F.S.T0	1	1	SRR30280114	SAMN43207084
+201607_SubstrateInc_9to19.N_F_S_T100	matched	ena_name_match	N.F.S.T100	1	1	SRR30280115	SAMN43207202
+201607_SubstrateInc_9to19.P_F_S_T-25	matched	ena_name_match	P.F.S.T-25	2	1	SRR11059931,SRR7690569	SAMN09199259
+201607_SubstrateInc_9to19.P_F_S_T-25.d1	matched	ena_name_match	P.F.S.T-25	2	1	SRR11059931,SRR7690569	SAMN09199259
+201607_SubstrateInc_9to19.P_F_S_T-25.d2	matched	ena_name_match	P.F.S.T-25	2	1	SRR11059931,SRR7690569	SAMN09199259
+201607_SubstrateInc_9to19.P_F_S_T0	matched	ena_name_match	P.F.S.T0	2	1	SRR11059932,SRR7690566	SAMN09199198
+201607_SubstrateInc_9to19.P_F_S_T0.d2	matched	ena_name_match	P.F.S.T0	2	1	SRR11059932,SRR7690566	SAMN09199198
+201607_SubstrateInc_9to19.P_F_S_T100_v12	matched	ena_name_match	P.F.S.T100.v12	1	1	SRR30280153	SAMN43207373
+201607_SubstrateInc_9to19.P_F_S_T25.d1	matched	ena_name_match	P.F.S.T25	2	1	SRR23410277,SRR7690567	SAMN09200064
+201607_SubstrateInc_9to19.P_F_S_T25.d2	matched	ena_name_match	P.F.S.T25	2	1	SRR23410277,SRR7690567	SAMN09200064
+201607_SubstrateInc_9to19.P_F_S_T50.d2	matched	ena_name_match	P.F.S.T50	2	1	SRR30280148,SRR7690570	SAMN09199197
+201607_Wrighton_Bioreactor.STM_0716_E_M_E001	matched	ena_name_match	STM_0716_E_M_E001	1	1	SRR29884478	SAMN42585971
+201607_Wrighton_Bioreactor.STM_0716_E_M_E013	unmatched			0	0		
+201607_Wrighton_Bioreactor.STM_0716_E_M_E026	matched	ena_name_match	STM_0716_E_M_E026	1	1	SRR29884477	SAMN42585972
+201607_Wrighton_Bioreactor.STM_0716_E_M_E030	matched	ena_name_match	STM_0716_E_M_E030	1	1	SRR29884474	SAMN42585973
+201607_Wrighton_Bioreactor.STM_0716_E_M_E034	matched	ena_name_match	STM_0716_E_M_E034	1	1	SRR29884473	SAMN42585974
+201607_Wrighton_Bioreactor.STM_0716_E_M_E050	matched	ena_name_match	STM_0716_E_M_E050	1	1	SRR29884472	SAMN42585975
+201607_Wrighton_Bioreactor.STM_0716_E_M_E054	matched	ena_name_match	STM_0716_E_M_E054	1	1	SRR29884471	SAMN42585976
+201607_Wrighton_Bioreactor.STM_0716_E_M_E058	matched	ena_name_match	STM_0716_E_M_E058	1	1	SRR29884470	SAMN42585977
+201607_Wrighton_Bioreactor.STM_0716_E_M_E061	matched	ena_name_match	STM_0716_E_M_E061	1	1	SRR29884469	SAMN42585978
+201607_Wrighton_Bioreactor.STM_0716_E_M_E065	matched	ena_name_match	STM_0716_E_M_E065	1	1	SRR29884468	SAMN42585979
+201607_Wrighton_Bioreactor.STM_0716_E_M_E069	matched	ena_name_match	STM_0716_E_M_E069	1	1	SRR29884467	SAMN42585980
+201607_Wrighton_Bioreactor.STM_0716_E_M_E085	unmatched			0	0		
+201610_SIP_0to5.Bog_Labelled_R1_T1_F2	matched	ena_name_match	I_Bog_E1_2	1	1	SRR8553822	SAMN10864235
+201610_SIP_0to5.Bog_Labelled_R1_T1_F3	matched	ena_name_match	I_Bog_E1_3	1	1	SRR8553821	SAMN10863994
+201610_SIP_0to5.Bog_Labelled_R1_T2_F1	matched	ena_name_match	II_Bog_E1_1	1	1	SRR8553952	SAMN10864021
+201610_SIP_0to5.Bog_Labelled_R1_T2_F3	matched	ena_name_match	II_Bog_E1_3	2	1	SRR9021104,SRR9021105	SAMN11532863
+201610_SIP_0to5.Bog_Labelled_R1_T3_F2	matched	ena_name_match	III_Bog_E1_2	1	1	SRR8554892	SAMN10863977
+201610_SIP_0to5.Bog_Labelled_R1_T3_F3	matched	ena_name_match	III_Bog_E1_3	1	1	SRR8554897	SAMN10863976
+201610_SIP_0to5.Bog_Labelled_R2_T1_F3	matched	ena_name_match	I_Bog_E2_3	1	1	SRR8475545	SAMN10351099
+201610_SIP_0to5.Bog_Labelled_R2_T2_F1	matched	ena_name_match	II_Bog_E2_1	1	1	SRR9021103	SAMN11532365
+201610_SIP_0to5.Bog_Labelled_R2_T2_F2	matched	ena_name_match	II_Bog_E2_2	1	1	SRR8553981	SAMN10864020
+201610_SIP_0to5.Bog_Labelled_R2_T2_F3	matched	ena_name_match	II_Bog_E2_3	1	1	SRR8553977	SAMN10864006
+201610_SIP_0to5.Bog_Labelled_R2_T3_F1	matched	ena_name_match	III_Bog_E2_1	1	1	SRR8554894	SAMN10863958
+201610_SIP_0to5.Bog_Labelled_R2_T3_F3	matched	ena_name_match	III_Bog_E2_3	1	1	SRR8554899	SAMN10863975
+201610_SIP_0to5.Bog_Labelled_R3_T1_F1	matched	ena_name_match	I_Bog_E3_1	1	1	SRR8553829	SAMN10864438
+201610_SIP_0to5.Bog_Labelled_R3_T1_F2	matched	ena_name_match	I_Bog_E3_2	1	1	SRR8475547	SAMN10350947
+201610_SIP_0to5.Bog_Labelled_R3_T1_F3	matched	ena_name_match	I_Bog_E3_3	1	1	SRR9021073	SAMN11532089
+201610_SIP_0to5.Bog_Labelled_R3_T2_F1	matched	ena_name_match	II_Bog_E3_1	1	1	SRR8553982	SAMN10864236
+201610_SIP_0to5.Bog_Labelled_R3_T2_F2	matched	ena_name_match	II_Bog_E3_2	1	1	SRR9021112	SAMN11532265
+201610_SIP_0to5.Bog_Labelled_R3_T2_F3	matched	ena_name_match	II_Bog_E3_3	1	1	SRR9021114	SAMN11532954
+201610_SIP_0to5.Bog_None_R1_T0	matched	ena_name_match	Bog_T0_1	1	1	SRR8556220	SAMN10863960
+201610_SIP_0to5.Bog_None_R1_T1	unmatched			0	0		
+201610_SIP_0to5.Bog_None_R1_T3	unmatched			0	0		
+201610_SIP_0to5.Bog_None_R2_T0	matched	ena_name_match	Bog_T0_2	1	1	SRR9648400	SAMN11532526
+201610_SIP_0to5.Bog_None_R2_T1	unmatched			0	0		
+201610_SIP_0to5.Bog_None_R2_T2	unmatched			0	0		
+201610_SIP_0to5.Bog_None_R3_T1	unmatched			0	0		
+201610_SIP_0to5.Bog_None_R3_T2	unmatched			0	0		
+201610_SIP_0to5.Bog_None_R3_T3	unmatched			0	0		
+201610_SIP_0to5.Bog_UnlabelledCrossed_R1_T3	unmatched			0	0		
+201610_SIP_0to5.Bog_UnlabelledCrossed_R2_T3	unmatched			0	0		
+201610_SIP_0to5.Bog_Unlabelled_R1_T1_F2	matched	ena_name_match	I_Bog_N1_2	1	1	SRR8553828	SAMN10863993
+201610_SIP_0to5.Bog_Unlabelled_R1_T1_F3	matched	ena_name_match	I_Bog_N1_3	1	1	SRR8475549	SAMN10351331
+201610_SIP_0to5.Bog_Unlabelled_R1_T2_F1	matched	ena_name_match	II_Bog_N1_1	1	1	SRR9021116	SAMN11532364
+201610_SIP_0to5.Bog_Unlabelled_R1_T2_F2	matched	ena_name_match	II_Bog_N1_2	1	1	SRR8554006	SAMN10863985
+201610_SIP_0to5.Bog_Unlabelled_R1_T3_F1	matched	ena_name_match	III_Bog_N1_1	1	1	SRR8554905	SAMN10864383
+201610_SIP_0to5.Bog_Unlabelled_R1_T3_F2	matched	ena_name_match	III_Bog_N1_2	1	1	SRR8554904	SAMN10864003
+201610_SIP_0to5.Bog_Unlabelled_R1_T3_F3	matched	ena_name_match	III_Bog_N1_3	1	1	SRR8555042	SAMN10863974
+201610_SIP_0to5.Bog_Unlabelled_R2_T1_F2	matched	ena_name_match	I_Bog_N2_2	1	1	SRR8475548	SAMN10351347
+201610_SIP_0to5.Bog_Unlabelled_R2_T1_F3	matched	ena_name_match	I_Bog_N2_3	1	1	SRR9021064	SAMN11532530
+201610_SIP_0to5.Bog_Unlabelled_R2_T2_F1	matched	ena_name_match	II_Bog_N2_1	1	1	SRR8554049	SAMN10863984
+201610_SIP_0to5.Bog_Unlabelled_R2_T2_F2	matched	ena_name_match	II_Bog_N2_2	1	1	SRR8554043	SAMN10864369
+201610_SIP_0to5.Bog_Unlabelled_R2_T2_F3	matched	ena_name_match	II_Bog_N2_3	1	1	SRR9021113	SAMN11533412
+201610_SIP_0to5.Bog_Unlabelled_R2_T3_F1	matched	ena_name_match	III_Bog_N2_1	1	1	SRR8555051	SAMN10864278
+201610_SIP_0to5.Bog_Unlabelled_R2_T3_F2	matched	ena_name_match	III_Bog_N2_2	1	1	SRR8555128	SAMN10863973
+201610_SIP_0to5.Bog_Unlabelled_R2_T3_F3	matched	ena_name_match	III_Bog_N2_3	1	1	SRR8555127	SAMN10864312
+201610_SIP_0to5.Bog_Unlabelled_R3_T1_F2	matched	ena_name_match	I_Bog_N3_2	1	1	SRR8553831	SAMN10864439
+201610_SIP_0to5.Bog_Unlabelled_R3_T1_F3	matched	ena_name_match	I_Bog_N3_3	1	1	SRR8553830	SAMN10863992
+201610_SIP_0to5.Bog_Unlabelled_R3_T2_F1	matched	ena_name_match	II_Bog_N3_1	1	1	SRR8554046	SAMN10864005
+201610_SIP_0to5.Bog_Unlabelled_R3_T2_F2	matched	ena_name_match	II_Bog_N3_2	1	1	SRR9021115	SAMN11532280
+201610_SIP_0to5.Bog_Unlabelled_R3_T2_F3	matched	ena_name_match	II_Bog_N3_3	1	1	SRR9021166	SAMN11528530
+201610_SIP_0to5.Bog_Unlabelled_R3_T3_F1	matched	ena_name_match	III_Bog_N3_1	1	1	SRR8555123	SAMN10864002
+201610_SIP_0to5.Bog_Unlabelled_R3_T3_F2	matched	ena_name_match	III_Bog_N3_2	1	1	SRR8555068	SAMN10864228
+201610_SIP_0to5.Bog_Unlabelled_R3_T3_F3	matched	ena_name_match	III_Bog_N3_3	1	1	SRR8555122	SAMN10864001
+201610_SIP_0to5.Fen_Labelled_R1_T1_F2	matched	ena_name_match	I_Fen_E1_2	1	1	SRR8475651	SAMN10350946
+201610_SIP_0to5.Fen_Labelled_R1_T1_F3	matched	ena_name_match	I_Fen_E1_3	1	1	SRR8475652	SAMN10351150
+201610_SIP_0to5.Fen_Labelled_R1_T1_F4	matched	ena_name_match	I_Fen_E1_4	1	1	SRR8554879	SAMN10864011
+201610_SIP_0to5.Fen_Labelled_R1_T2_F1	matched	ena_name_match	II_Fen_E1_1	1	1	SRR8554042	SAMN10864019
+201610_SIP_0to5.Fen_Labelled_R1_T2_F2	matched	ena_name_match	II_Fen_E1_2	1	1	SRR9021244	SAMN11532876
+201610_SIP_0to5.Fen_Labelled_R1_T2_F3	matched	ena_name_match	II_Fen_E1_3	1	1	SRR9021245	SAMN11532531
+201610_SIP_0to5.Fen_Labelled_R1_T2_F4	matched	ena_name_match	II_Fen_E1_4	1	1	SRR8554887	SAMN10864008
+201610_SIP_0to5.Fen_Labelled_R1_T3_F4	matched	ena_name_match	III_Fen_E1_4	1	1	SRR8555679	SAMN10864249
+201610_SIP_0to5.Fen_Labelled_R2_T1_F1	matched	ena_name_match	I_Fen_E2_1	1	1	SRR8553834	SAMN10864440
+201610_SIP_0to5.Fen_Labelled_R2_T1_F2	matched	ena_name_match	I_Fen_E2_2	1	1	SRR8475653	SAMN10350945
+201610_SIP_0to5.Fen_Labelled_R2_T1_F3	matched	ena_name_match	I_Fen_E2_3	1	1	SRR9020977	SAMN11533331
+201610_SIP_0to5.Fen_Labelled_R2_T1_F4	matched	ena_name_match	I_Fen_E2_4	1	1	SRR8554878	SAMN10864276
+201610_SIP_0to5.Fen_Labelled_R2_T2_F1	matched	ena_name_match	II_Fen_E2_1	1	1	SRR8554074	SAMN10864273
+201610_SIP_0to5.Fen_Labelled_R2_T2_F2	matched	ena_name_match	II_Fen_E2_2	1	1	SRR9021243	SAMN11532663
+201610_SIP_0to5.Fen_Labelled_R2_T2_F3	matched	ena_name_match	II_Fen_E2_3	1	1	SRR9021249	SAMN11532864
+201610_SIP_0to5.Fen_Labelled_R2_T2_F4	matched	ena_name_match	II_Fen_E2_4	1	1	SRR8554885	SAMN10864373
+201610_SIP_0to5.Fen_Labelled_R2_T3_F1	matched	ena_name_match	III_Fen_E2_1	1	1	SRR8555677	SAMN10863971
+201610_SIP_0to5.Fen_Labelled_R2_T3_F2	matched	ena_name_match	III_Fen_E2_2	1	1	SRR8555681	SAMN10863970
+201610_SIP_0to5.Fen_Labelled_R2_T3_F3	matched	ena_name_match	III_Fen_E2_3	1	1	SRR8555691	SAMN10864250
+201610_SIP_0to5.Fen_Labelled_R2_T3_F4	matched	ena_name_match	III_Fen_E2_4	1	1	SRR8555683	SAMN10864324
+201610_SIP_0to5.Fen_Labelled_R3_T1_F1	matched	ena_name_match	I_Fen_E3_1	1	1	SRR8475662	SAMN10351348
+201610_SIP_0to5.Fen_Labelled_R3_T1_F2	matched	ena_name_match	I_Fen_E3_2	1	1	SRR8553843	SAMN10864025
+201610_SIP_0to5.Fen_Labelled_R3_T1_F3	matched	ena_name_match	I_Fen_E3_3	1	1	SRR8476209	SAMN10351075
+201610_SIP_0to5.Fen_Labelled_R3_T1_F4	matched	ena_name_match	I_Fen_E3_4	1	1	SRR8554881	SAMN10864010
+201610_SIP_0to5.Fen_Labelled_R3_T2_F1	matched	ena_name_match	II_Fen_E3_1	1	1	SRR8554076	SAMN10864018
+201610_SIP_0to5.Fen_Labelled_R3_T2_F2	matched	ena_name_match	II_Fen_E3_2	1	1	SRR9021247	SAMN11532363
+201610_SIP_0to5.Fen_Labelled_R3_T2_F3	matched	ena_name_match	II_Fen_E3_3	1	1	SRR9021246	SAMN11533336
+201610_SIP_0to5.Fen_Labelled_R3_T2_F4	matched	ena_name_match	II_Fen_E3_4	1	1	SRR8554888	SAMN10863978
+201610_SIP_0to5.Fen_None_R1_T0	matched	ena_name_match	Fen_T0_1	1	1	SRR8556258	SAMN10863989
+201610_SIP_0to5.Fen_None_R2_T0	matched	ena_name_match	Fen_T0_2	1	1	SRR9023608	SAMN11532366
+201610_SIP_0to5.Fen_None_R2_T3	unmatched			0	0		
+201610_SIP_0to5.Fen_None_R3_T0	matched	ena_name_match	Fen_T0_3	1	1	SRR8556252	SAMN10864431
+201610_SIP_0to5.Fen_UnlabelledCrossed_R1_T3	unmatched			0	0		
+201610_SIP_0to5.Fen_UnlabelledCrossed_R2_T3	unmatched			0	0		
+201610_SIP_0to5.Fen_Unlabelled_R1_T1_F1	matched	ena_name_match	I_Fen_N1_1	1	1	SRR9020976	SAMN11532509
+201610_SIP_0to5.Fen_Unlabelled_R1_T1_F2	matched	ena_name_match	I_Fen_N1_2	1	1	SRR8476221	SAMN10350944
+201610_SIP_0to5.Fen_Unlabelled_R1_T1_F3	matched	ena_name_match	I_Fen_N1_3	1	1	SRR8553848	SAMN10864024
+201610_SIP_0to5.Fen_Unlabelled_R1_T1_F4	matched	ena_name_match	I_Fen_N1_4	1	1	SRR8554880	SAMN10864315
+201610_SIP_0to5.Fen_Unlabelled_R1_T2_F1	matched	ena_name_match	II_Fen_N1_1	1	1	SRR8554078	SAMN10864274
+201610_SIP_0to5.Fen_Unlabelled_R1_T2_F2	matched	ena_name_match	II_Fen_N1_2	1	1	SRR9021270	SAMN11532528
+201610_SIP_0to5.Fen_Unlabelled_R1_T2_F3	matched	ena_name_match	II_Fen_N1_3	1	1	SRR8554077	SAMN10864370
+201610_SIP_0to5.Fen_Unlabelled_R1_T2_F4	matched	ena_name_match	II_Fen_N1_4	1	1	SRR8554891	SAMN10864237
+201610_SIP_0to5.Fen_Unlabelled_R1_T3_F1	matched	ena_name_match	III_Fen_N1_1	1	1	SRR8555684	SAMN10863999
+201610_SIP_0to5.Fen_Unlabelled_R1_T3_F2	matched	ena_name_match	III_Fen_N1_2	1	1	SRR8555682	SAMN10863969
+201610_SIP_0to5.Fen_Unlabelled_R1_T3_F3	matched	ena_name_match	III_Fen_N1_3	1	1	SRR8555678	SAMN10863998
+201610_SIP_0to5.Fen_Unlabelled_R1_T3_F4	matched	ena_name_match	III_Fen_N1_4	1	1	SRR8555680	SAMN10864251
+201610_SIP_0to5.Fen_Unlabelled_R2_T1_F1	matched	ena_name_match	I_Fen_N2_1	1	1	SRR8476227	SAMN10350943
+201610_SIP_0to5.Fen_Unlabelled_R2_T1_F2	matched	ena_name_match	I_Fen_N2_2	1	1	SRR8476228	SAMN10351100
+201610_SIP_0to5.Fen_Unlabelled_R2_T1_F3	matched	ena_name_match	I_Fen_N2_3	1	1	SRR8553847	SAMN10863959
+201610_SIP_0to5.Fen_Unlabelled_R2_T1_F4	matched	ena_name_match	I_Fen_N2_4	1	1	SRR8554883	SAMN10864009
+201610_SIP_0to5.Fen_Unlabelled_R2_T3_F1	matched	ena_name_match	III_Fen_N2_1	1	1	SRR8555692	SAMN10864384
+201610_SIP_0to5.Fen_Unlabelled_R2_T3_F2	matched	ena_name_match	III_Fen_N2_2	1	1	SRR8555696	SAMN10863968
+201610_SIP_0to5.Fen_Unlabelled_R2_T3_F3	matched	ena_name_match	III_Fen_N2_3	1	1	SRR8555697	SAMN10863997
+201610_SIP_0to5.Fen_Unlabelled_R2_T3_F4	matched	ena_name_match	III_Fen_N2_4	1	1	SRR8555694	SAMN10864307
+201610_SIP_0to5.Fen_Unlabelled_R3_T1_F1	matched	ena_name_match	I_Fen_N3_1	1	1	SRR9021057	SAMN11532193
+201610_SIP_0to5.Fen_Unlabelled_R3_T1_F2	matched	ena_name_match	I_Fen_N3_2	1	1	SRR8553849	SAMN10864425
+201610_SIP_0to5.Fen_Unlabelled_R3_T1_F3	matched	ena_name_match	I_Fen_N3_3	1	1	SRR9020972	SAMN11528532
+201610_SIP_0to5.Fen_Unlabelled_R3_T1_F4	matched	ena_name_match	I_Fen_N3_4	1	1	SRR8554886	SAMN10864004
+201610_SIP_0to5.Fen_Unlabelled_R3_T2_F1	matched	ena_name_match	II_Fen_N3_1	1	1	SRR9021248	SAMN11532925
+201610_SIP_0to5.Fen_Unlabelled_R3_T2_F2	matched	ena_name_match	II_Fen_N3_2	1	1	SRR8554079	SAMN10864017
+201610_SIP_0to5.Fen_Unlabelled_R3_T2_F3	matched	ena_name_match	II_Fen_N3_3	1	1	SRR8554080	SAMN10863983
+201610_SIP_0to5.Fen_Unlabelled_R3_T2_F4	matched	ena_name_match	II_Fen_N3_4	1	1	SRR8554889	SAMN10864382
+201610_SIP_0to5.Fen_Unlabelled_R3_T3_F1	matched	ena_name_match	III_Fen_N3_1	1	1	SRR8555698	SAMN10864385
+201610_SIP_0to5.Fen_Unlabelled_R3_T3_F2	matched	ena_name_match	III_Fen_N3_2	2	1	SRR9023237,SRR9023238	SAMN11532194
+201610_SIP_0to5.Fen_Unlabelled_R3_T3_F3	matched	ena_name_match	III_Fen_N3_3	1	1	SRR8555695	SAMN10863996
+201610_SIP_0to5.Fen_Unlabelled_R3_T3_F4	matched	ena_name_match	III_Fen_N3_4	1	1	SRR8555699	SAMN10863967
+201610_SIP_0to5.Palsa_Labelled_R1_T2_F1	matched	ena_name_match	II_Palsa_E1_1	1	1	SRR8554084	SAMN10864318
+201610_SIP_0to5.Palsa_Labelled_R1_T3_F2	matched	ena_name_match	III_Palsa_E1_2	1	1	SRR8555693	SAMN10863995
+201610_SIP_0to5.Palsa_Labelled_R2_T3_F3	matched	ena_name_match	III_Palsa_E2_3	1	1	SRR8556065	SAMN10864238
+201610_SIP_0to5.Palsa_Labelled_R3_T1_F3	matched	ena_name_match	I_Palsa_E3_3	1	1	SRR8553858	SAMN10864429
+201610_SIP_0to5.Palsa_None_R1_T0	matched	ena_name_match	Palsa_T0_1	1	1	SRR8556255	SAMN10863988
+201610_SIP_0to5.Palsa_None_R1_T1	unmatched			0	0		
+201610_SIP_0to5.Palsa_None_R1_T2	unmatched			0	0		
+201610_SIP_0to5.Palsa_None_R2_T1	unmatched			0	0		
+201610_SIP_0to5.Palsa_None_R2_T2	unmatched			0	0		
+201610_SIP_0to5.Palsa_None_R2_T3	unmatched			0	0		
+201610_SIP_0to5.Palsa_None_R3_T2	unmatched			0	0		
+201610_SIP_0to5.Palsa_None_R3_T3	unmatched			0	0		
+201610_SIP_0to5.Palsa_Unlabelled_R1_T2_F3	matched	ena_name_match	II_Palsa_N1_3	1	1	SRR8554095	SAMN10864306
+201610_SIP_0to5.Palsa_Unlabelled_R1_T3_F3	matched	ena_name_match	III_Palsa_N1_3	1	1	SRR8556103	SAMN10864325
+201610_SIP_0to5.Palsa_Unlabelled_R2_T2_F3	matched	ena_name_match	II_Palsa_N2_3	1	1	SRR8554098	SAMN10863980
+201610_SIP_0to5.Palsa_Unlabelled_R2_T3_F2	matched	ena_name_match	III_Palsa_N2_2	1	1	SRR8556125	SAMN10863962
+201610_SIP_0to5.Palsa_Unlabelled_R3_T1_F2	matched	ena_name_match	I_Palsa_N3_2	1	1	SRR8553886	SAMN10864368
+201610_SIP_0to5.Palsa_Unlabelled_R3_T1_F3	matched	ena_name_match	I_Palsa_N3_3	1	1	SRR8553891	SAMN10864022
+201610_SIP_0to5.Palsa_Unlabelled_R3_T2_F2	matched	ena_name_match	II_Palsa_N3_2	1	1	SRR8554099	SAMN10864430
+201610_SIP_0to5.Palsa_Unlabelled_R3_T3_F2	matched	ena_name_match	III_Palsa_N3_2	1	1	SRR8556137	SAMN10863961
+201907_TempControlInc_9to19.BT-preinc-01_redo	matched	ena_name_match	BT-preinc-01_redo	1	1	SRR35908957	SAMN52642884
+201907_TempControlInc_9to19.BT-preinc-02_redo	matched	ena_name_match	BT-preinc-02_redo	1	1	SRR35909209	SAMN52641677
+201907_TempControlInc_9to19.BT-preinc-03_redo	matched	ena_name_match	BT-preinc-03_redo	1	1	SRR35909172	SAMN52642026
+201907_TempControlInc_9to19.BT04-01_D0_redo	matched	ena_name_match	BT04-01redo_D0	1	1	SRR35908543	SAMN52641827
+201907_TempControlInc_9to19.BT04-01_D100	matched	ena_name_match	BT04-01_D100	1	1	SRR35909165	SAMN52641475
+201907_TempControlInc_9to19.BT04-02_D0_redo	matched	ena_name_match	BT04-02redo_D0	1	1	SRR35908558	SAMN52642643
+201907_TempControlInc_9to19.BT04-02_D100	matched	ena_name_match	BT04-02_D100	1	1	SRR35908514	SAMN52642749
+201907_TempControlInc_9to19.BT04-03_D100	matched	ena_name_match	BT04-03_D100	1	1	SRR35908599	SAMN52642934
+201907_TempControlInc_9to19.BT11-01_D0_redo	matched	ena_name_match	BT11-01redo_D0	1	1	SRR35908519	SAMN52641829
+201907_TempControlInc_9to19.BT11-02_D0_redo	matched	ena_name_match	BT11-02redo_D0	1	1	SRR35909479	SAMN52642102
+201907_TempControlInc_9to19.BT11-05_D100	matched	ena_name_match	BT11-05_D100	1	1	SRR35908520	SAMN52641474
+201907_TempControlInc_9to19.BT11-06_D100	matched	ena_name_match	BT11-06_D100	1	1	SRR35909164	SAMN52642108
+201907_TempControlInc_9to19.BT11-07_D100	matched	ena_name_match	BT11-07_D100	1	1	SRR35908528	SAMN52641678
+201907_TempControlInc_9to19.BT18-01_D0_redo	matched	ena_name_match	BT18-01redo_D0	1	1	SRR35909200	SAMN52642234
+201907_TempControlInc_9to19.BT18-01_D100	matched	ena_name_match	BT18-01_D100	1	1	SRR35908597	SAMN52641758
+201907_TempControlInc_9to19.BT18-02_D0_redo	matched	ena_name_match	BT18-02redo_D0	1	1	SRR35908542	SAMN52641359
+201907_TempControlInc_9to19.BT18-02_D100	matched	ena_name_match	BT18-02_D100	1	1	SRR35908600	SAMN52642387
+201907_TempControlInc_9to19.BT18-03_D100	matched	ena_name_match	BT18-03_D100	1	1	SRR35909173	SAMN52641362
+201907_TempControlInc_9to19.BT26-05_D100	matched	ena_name_match	BT26-05_D100	1	1	SRR35908577	SAMN52641473
+201907_TempControlInc_9to19.BT26-06_D100	matched	ena_name_match	BT26-06_D100	1	1	SRR35909477	SAMN52642852
+201907_TempControlInc_9to19.BT26-07_D100	matched	ena_name_match	BT26-07_D100	1	1	SRR35908517	SAMN52641614
+201907_TempControlInc_9to19.BT26-08_D0	matched	ena_name_match	BT26-08_D0	1	1	SRR35908571	SAMN52642232
+201907_TempControlInc_9to19.BT26-09_D0	matched	ena_name_match	BT26-09_D0	1	1	SRR35909168	SAMN52641611
+201907_TempControlInc_9to19.BT33-06_D100	matched	ena_name_match	BT33-06_D100	1	1	SRR35909201	SAMN52641960
+201907_TempControlInc_9to19.BT33-08_D0	matched	ena_name_match	BT33-08_D0	1	1	SRR35908588	SAMN52642483
+CMR_bioreactor2.baby_control_day105	unmatched			0	0		
+CMR_bioreactor2.baby_control_day106	unmatched			0	0		
+CMR_bioreactor2.baby_control_day112	unmatched			0	0		
+CMR_bioreactor2.baby_control_day115	unmatched			0	0		
+CMR_bioreactor2.baby_control_day119	unmatched			0	0		
+CMR_bioreactor2.baby_control_day148	unmatched			0	0		
+CMR_bioreactor2.baby_control_day154	unmatched			0	0		
+CMR_bioreactor2.baby_control_day157	unmatched			0	0		
+CMR_bioreactor2.baby_control_day70	unmatched			0	0		
+CMR_bioreactor2.baby_control_day73	unmatched			0	0		
+CMR_bioreactor2.baby_control_day77	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day105	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day106	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day108	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day112	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day115	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day148	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day150	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day154	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day157	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day161	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day64	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day66	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day70	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day73	unmatched			0	0		
+CMR_bioreactor2.baby_monosaccharides_day77	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day106	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day108	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day112	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day115	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day119	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day150	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day154	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day157	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day161	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day64	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day66	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day70	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day73	unmatched			0	0		
+CMR_bioreactor2.baby_polysaccharides_day77	unmatched			0	0		
+CMR_bioreactor2.feed_day105	unmatched			0	0		
+CMR_bioreactor2.feed_day147	unmatched			0	0		
+CMR_bioreactor2.feed_day28	unmatched			0	0		
+CMR_bioreactor2.parent_day0	unmatched			0	0		
+CMR_bioreactor2.parent_day1	unmatched			0	0		
+CMR_bioreactor2.parent_day105	unmatched			0	0		
+CMR_bioreactor2.parent_day106	unmatched			0	0		
+CMR_bioreactor2.parent_day108	unmatched			0	0		
+CMR_bioreactor2.parent_day112	unmatched			0	0		
+CMR_bioreactor2.parent_day119	unmatched			0	0		
+CMR_bioreactor2.parent_day126	unmatched			0	0		
+CMR_bioreactor2.parent_day136	unmatched			0	0		
+CMR_bioreactor2.parent_day14	unmatched			0	0		
+CMR_bioreactor2.parent_day140	unmatched			0	0		
+CMR_bioreactor2.parent_day147	unmatched			0	0		
+CMR_bioreactor2.parent_day148	unmatched			0	0		
+CMR_bioreactor2.parent_day154	unmatched			0	0		
+CMR_bioreactor2.parent_day161	unmatched			0	0		
+CMR_bioreactor2.parent_day168	unmatched			0	0		
+CMR_bioreactor2.parent_day175	unmatched			0	0		
+CMR_bioreactor2.parent_day21	unmatched			0	0		
+CMR_bioreactor2.parent_day28	unmatched			0	0		
+CMR_bioreactor2.parent_day29	unmatched			0	0		
+CMR_bioreactor2.parent_day3	unmatched			0	0		
+CMR_bioreactor2.parent_day31	unmatched			0	0		
+CMR_bioreactor2.parent_day35	unmatched			0	0		
+CMR_bioreactor2.parent_day42	unmatched			0	0		
+CMR_bioreactor2.parent_day49	unmatched			0	0		
+CMR_bioreactor2.parent_day56	unmatched			0	0		
+CMR_bioreactor2.parent_day63	unmatched			0	0		
+CMR_bioreactor2.parent_day64	unmatched			0	0		
+CMR_bioreactor2.parent_day66	unmatched			0	0		
+CMR_bioreactor2.parent_day7	unmatched			0	0		
+CMR_bioreactor2.parent_day70	unmatched			0	0		
+CMR_bioreactor2.parent_day84	unmatched			0	0		
+CMR_bioreactor2.parent_day91	unmatched			0	0		
+CMR_bioreactor2.parent_day98	unmatched			0	0		
+Hodgkins.201307_Fen2_1_10to14	matched	temporal_paper_biosample	SAMN32900979	1	1	SRR23247795	SAMN32900979
+Hodgkins.201307_Fen2_1_1to5	matched	ena_name_match	Hodgkins.201307_Fen2_1_1to5	1	1	SRR23247794	SAMN32900980
+Hodgkins.201307_Fen2_1_20to24	matched	temporal_paper_biosample	SAMN32900981	1	1	SRR23247746	SAMN32900981
+Hodgkins.201307_Fen2_1_30to34	matched	temporal_paper_biosample	SAMN32900982	1	1	SRR23247707	SAMN32900982
+Hodgkins.201307_Fen2_1_5to9	matched	temporal_paper_biosample	SAMN32900983	1	1	SRR23247696	SAMN32900983
+Hodgkins.201307_Fen2_2_10to14	matched	temporal_paper_biosample	SAMN32900984	1	1	SRR23247685	SAMN32900984
+Hodgkins.201307_Fen2_2_1to5	matched	temporal_paper_biosample	SAMN32900985	1	1	SRR23247730	SAMN32900985
+Hodgkins.201307_Fen2_2_20to24	matched	temporal_paper_biosample	SAMN32900986	1	1	SRR23247719	SAMN32900986
+Hodgkins.201307_Fen2_2_30to34	matched	temporal_paper_biosample	SAMN32900987	1	1	SRR23247680	SAMN32900987
+Hodgkins.201307_Fen2_2_5to9	matched	temporal_paper_biosample	SAMN32900988	1	1	SRR23247669	SAMN32900988
+IncubationMaterial.201407_E_Inc_8to18	unmatched			0	0		
+IncubationMaterial.201407_E_Inc_8to18_Day0_r2	unmatched			0	0		
+IncubationMaterial.201407_E_Inc_8to18_Day50_r1r2	unmatched			0	0		
+IncubationMaterial.201407_S_Inc_8to18	unmatched			0	0		
+IncubationMaterial.201407_S_Inc_8to18_Day0_r1	unmatched			0	0		
+LakeSediment.2013_ID1_MC_37cm	matched	ena_name_match	2013 ID1_MC_37cm	1	1	SRR35914215	SAMN52641074
+LakeSediment.2013_ID1_MC_7cm	matched	ena_name_match	2013 ID1_MC_7cm	1	1	SRR35914175	SAMN52642084
+LakeSediment.2013_IS1_MC_30cm	matched	ena_name_match	2013 IS1_MC_30cm	1	1	SRR35914221	SAMN52642468
+LakeSediment.2013_IS1_MC_5cm	matched	ena_name_match	2013 IS1_MC_5cm	1	1	SRR35914179	SAMN52640490
+LakeSediment.2013_MD1_MC_10cm	matched	ena_name_match	2013 MD1_MC_10cm	1	1	SRR35914165	SAMN52642602
+LakeSediment.2013_MD1_MC_30cm	matched	ena_name_match	2013 MD1_MC_30cm	1	1	SRR35914813	SAMN52642427
+LakeSediment.2013_MS1_MC_10cm	matched	ena_name_match	2013 MS1_MC_10cm	1	1	SRR35914806	SAMN52641240
+LakeSediment.2013_MS1_MC_25cm	matched	ena_name_match	2013 MS1_MC_25cm	1	1	SRR35914807	SAMN52641437
+LakeSediment.2014_IHSL_1_24	unmatched			0	0		
+LakeSediment.2014_IHSL_1_9	unmatched			0	0		
+LakeSediment.2014_IH_D_35cm	matched	ena_name_match	2014 IH_D_35cm	1	1	SRR35914823	SAMN52640960
+LakeSediment.2014_IH_D_5cm	matched	ena_name_match	2014 IH_D_5cm	1	1	SRR35914832	SAMN52641511
+LakeSediment.2014_IH_SH_18cm	matched	ena_name_match	2014 IH_SH_18cm	1	1	SRR35914822	SAMN52641069
+LakeSediment.2014_IH_SH_8cm	matched	ena_name_match	2014 IH_SH_8cm	1	1	SRR35914821	SAMN52641434
+LakeSediment.2014_IH_SL_24cm	matched	ena_name_match	2014 IH_SL_24cm	1	1	SRR35914367	SAMN52641734
+LakeSediment.2014_IH_SL_9cm	matched	ena_name_match	2014 IH_SL_9cm	1	1	SRR35915747	SAMN52640866
+LakeSediment.2014_MH_D_10cm	matched	ena_name_match	2014 MH_D_10cm	1	1	SRR35914184	SAMN52640685
+LakeSediment.2014_MH_D_30cm	matched	ena_name_match	2014 MH_D_30cm	1	1	SRR35914368	SAMN52640584
+LakeSediment.2014_MH_S_10cm	matched	ena_name_match	2014 MH_S_10cm	1	1	SRR35914808	SAMN52640486
+LakeSediment.2014_MH_S_30cm	matched	ena_name_match	2014 MH_S_30cm	1	1	SRR35917032	SAMN52642305
+LakeSediment.2014_MS_1_4	unmatched			0	0		
+LakeSediment.2015_IHHC7_1_12	unmatched			0	0		
+LakeSediment.2015_IH_HC_7_12cm	matched	ena_name_match	2015 IH_HC_7_12cm	1	1	SRR35914872	SAMN52642429
+LakeSediment.2015_IH_HC_7_17cm	matched	ena_name_match	2015 IH_HC_7_17cm	1	1	SRR35914900	SAMN52641071
+LakeSediment.2015_IH_HC_7_7cm	matched	ena_name_match	2015 IH_HC_7_7cm	1	1	SRR35914897	SAMN52641584
+LakeSediment.2015_IH_HC_9_11cm	matched	ena_name_match	2015 IH_HC_9_11cm	1	1	SRR35914834	SAMN52641324
+LakeSediment.2015_IH_HC_9_1cm	matched	ena_name_match	2015 IH_HC_9_1cm	1	1	SRR35914825	SAMN52642083
+LakeSediment.2017_IH01_21cm	matched	ena_name_match	2017 IH01_21cm	1	1	SRR35915802	SAMN52641941
+LakeSediment.2017_IH01_6cm	matched	ena_name_match	2017 IH01_6cm	1	1	SRR35915765	SAMN52640680
+LakeSediment.2017_IH02_5cm	matched	ena_name_match	2017 IH02_5cm	1	1	SRR35916910	SAMN52640488
+LakeSediment.2017_MH01_10cm	matched	ena_name_match	2017 MH01_10cm	1	1	SRR35915753	SAMN52640954
+LakeSediment.2017_MH01_25cm	matched	ena_name_match	2017 MH01_25cm	1	1	SRR35915766	SAMN52641162
+LakeSediment.2017_MH02_24cm	matched	ena_name_match	2017 MH02_24cm	1	1	SRR35915752	SAMN52641733
+LakeSediment.2017_MH02_9cm	matched	ena_name_match	2017 MH02_9cm	1	1	SRR35915758	SAMN52641510
+LakeSediment.2018_MH01_10cm	matched	ena_name_match	2018 MH01_10cm	1	1	SRR35915768	SAMN52641158
+LakeSediment.2018_MH01_30cm	matched	ena_name_match	2018 MH01_30cm	1	1	SRR35915801	SAMN52641243
+LakeSediment.2019_IH01_27cm	matched	ena_name_match	2019 IH01_27cm	1	1	SRR35915999	SAMN52640411
+LakeSediment.2019_IH01_7cm	matched	ena_name_match	2019 IH01_7cm	1	1	SRR35917665	SAMN52642575
+LakeSediment.2019_IH02_5cm	matched	ena_name_match	2019 IH02_5cm	1	1	SRR35915833	SAMN52641161
+LakeSediment.2019_MH01_24cm	matched	ena_name_match	2019 MH01_24cm	1	1	SRR35915816	SAMN52641070
+LakeSediment.2019_MH01_4cm	matched	ena_name_match	2019 MH01_4cm	1	1	SRR35915769	SAMN52640863
+LowGalAInc_9to19.201607_EG-01_D100	matched	ena_name_match	EG-01_D100	1	1	SRR35909227	SAMN52642802
+LowGalAInc_9to19.201607_EG-02_D100	matched	ena_name_match	EG-02_D100	1	1	SRR35909131	SAMN52642825
+LowGalAInc_9to19.201607_EG-03_D100	matched	ena_name_match	EG-03_D100	1	1	SRR35908598	SAMN52641358
+LowGalAInc_9to19.201607_EG-06_D50	matched	ena_name_match	EG-06_D50	1	1	SRR35908967	SAMN52641472
+LowGalAInc_9to19.201607_EG-07_D50	matched	ena_name_match	EG-07_D50	1	1	SRR35909174	SAMN52642386
+LowGalAInc_9to19.201607_EG-10_D0	matched	ena_name_match	EG-10_D0	1	1	SRR35909132	SAMN52641544
+LowGalAInc_9to19.201607_EG-11_D0	matched	ena_name_match	EG-11_D0	1	1	SRR35908602	SAMN52641363
+LowGalAInc_9to19.201607_EG-12_D0	matched	ena_name_match	EG-12_D0	1	1	SRR35908961	SAMN52642230
+LowGalAInc_9to19.201607_EG-13_preinc	matched	ena_name_match	EG-13_preinc	1	1	SRR35909167	SAMN52641477
+LowGalAInc_9to19.201607_EG-14_preinc	matched	ena_name_match	EG-14_preinc	1	1	SRR35909170	SAMN52641885
+LowGalAInc_9to19.201807_BG2-01_D100	matched	ena_name_match	BG2-01_D100	1	1	SRR35908965	SAMN52642325
+LowGalAInc_9to19.201807_BG2-02_D100	matched	ena_name_match	BG2-02_D100	1	1	SRR35909478	SAMN52642823
+LowGalAInc_9to19.201807_BG2-03_D100	matched	ena_name_match	BG2-03_D100	1	1	SRR35908968	SAMN52642744
+LowGalAInc_9to19.201807_BG2-06_D50	matched	ena_name_match	BG2-06_D50	1	1	SRR35909175	SAMN52642769
+LowGalAInc_9to19.201807_BG2-07_D50	matched	ena_name_match	BG2-07_D50	1	1	SRR35909161	SAMN52641762
+LowGalAInc_9to19.201807_BG2-08_D50	matched	ena_name_match	BG2-08_D50	1	1	SRR35908601	SAMN52641542
+LowGalAInc_9to19.201807_BG2-11_D0	matched	ena_name_match	BG2-11_D0	1	1	SRR35909145	SAMN52641890
+LowGalAInc_9to19.201807_BG2-12_D0	matched	ena_name_match	BG2-12_D0	1	1	SRR35908956	SAMN52641469
+LowGalAInc_9to19.201807_BG2-15_preinc	matched	ena_name_match	BG2-15_preinc	1	1	SRR35909171	SAMN52641285
+MainAutochamber.201009_E_1_1to4	matched	temporal_paper_biosample	SAMN07124882	1	1	SRR7151643	SAMN07124882
+MainAutochamber.201009_E_1_24to27	matched	temporal_paper_biosample	SAMN07124883	1	1	SRR7151642	SAMN07124883
+MainAutochamber.201009_E_2_1to4	matched	temporal_paper_biosample	SAMN07124884	1	1	SRR7151544	SAMN07124884
+MainAutochamber.201009_E_2_24to27	matched	temporal_paper_biosample	SAMN07124885	1	1	SRR7151644	SAMN07124885
+MainAutochamber.201009_E_3_1to4	matched	temporal_paper_biosample	SAMN07124886	1	1	SRR7151518	SAMN07124886
+MainAutochamber.201009_E_3_24to27	matched	temporal_paper_biosample	SAMN07124887	1	1	SRR7151720	SAMN07124887
+MainAutochamber.201106_E_1_24to27	matched	temporal_paper_biosample	SAMN07124903	1	1	SRR7151488	SAMN07124903
+MainAutochamber.201106_E_1_5to8	matched	temporal_paper_biosample	SAMN07124902	1	1	SRR7151523	SAMN07124902
+MainAutochamber.201106_E_2_24to26	matched	temporal_paper_biosample	SAMN07124905	1	1	SRR7151637	SAMN07124905
+MainAutochamber.201106_E_3_1to4	matched	temporal_paper_biosample	SAMN07124906	1	1	SRR7151715	SAMN07124906
+MainAutochamber.201106_E_3_24to26	matched	temporal_paper_biosample	SAMN07124908	1	1	SRR7151713	SAMN07124908
+MainAutochamber.201106_E_3_5to8	matched	temporal_paper_biosample	SAMN07124907	1	1	SRR7151714	SAMN07124907
+MainAutochamber.201106_P_1_12to15	matched	temporal_paper_biosample	SAMN07124888	1	1	SRR7151717	SAMN07124888
+MainAutochamber.201106_P_1_24to26	matched	temporal_paper_biosample	SAMN07124889	1	1	SRR7151716	SAMN07124889
+MainAutochamber.201106_P_2_1to4	matched	temporal_paper_biosample	SAMN07124890	1	1	SRR7151718	SAMN07124890
+MainAutochamber.201106_P_3_1to4	matched	temporal_paper_biosample	SAMN07124891	1	1	SRR7151719	SAMN07124891
+MainAutochamber.201106_S_1_12to15	matched	temporal_paper_biosample	SAMN07124893	1	1	SRR7151711	SAMN07124893
+MainAutochamber.201106_S_1_17to20	matched	temporal_paper_biosample	SAMN07124894	1	1	SRR7151710	SAMN07124894
+MainAutochamber.201106_S_1_1to4	matched	temporal_paper_biosample	SAMN07124892	1	1	SRR7151738	SAMN07124892
+MainAutochamber.201106_S_2_12to15	matched	temporal_paper_biosample	SAMN07124896	1	1	SRR7151740	SAMN07124896
+MainAutochamber.201106_S_2_17to20	matched	temporal_paper_biosample	SAMN07124897	1	1	SRR7151737	SAMN07124897
+MainAutochamber.201106_S_2_1to4	matched	temporal_paper_biosample	SAMN07124895	1	1	SRR7151739	SAMN07124895
+MainAutochamber.201106_S_3_13to16	matched	temporal_paper_biosample	SAMN07124899	1	1	SRR7151733	SAMN07124899
+MainAutochamber.201106_S_3_18to21	matched	temporal_paper_biosample	SAMN07124900	1	1	SRR7151734	SAMN07124900
+MainAutochamber.201108_E_1_1to4	matched	temporal_paper_biosample	SAMN07124948	1	1	SRR7151600	SAMN07124948
+MainAutochamber.201108_E_1_24to27	matched	temporal_paper_biosample	SAMN07124950	1	1	SRR7151598	SAMN07124950
+MainAutochamber.201108_E_1_5to8	matched	temporal_paper_biosample	SAMN07124949	1	1	SRR7151599	SAMN07124949
+MainAutochamber.201108_E_2_1to4	matched	temporal_paper_biosample	SAMN07124951	1	1	SRR7151595	SAMN07124951
+MainAutochamber.201108_E_2_24to27	matched	temporal_paper_biosample	SAMN07124953	1	1	SRR7151593	SAMN07124953
+MainAutochamber.201108_E_2_5to8	matched	temporal_paper_biosample	SAMN07124952	1	1	SRR7151594	SAMN07124952
+MainAutochamber.201108_E_3_1to4	matched	temporal_paper_biosample	SAMN07124954	1	1	SRR7151592	SAMN07124954
+MainAutochamber.201108_E_3_24to27	matched	temporal_paper_biosample	SAMN07124956	1	1	SRR7151596	SAMN07124956
+MainAutochamber.201108_E_3_5to8	matched	temporal_paper_biosample	SAMN07124955	1	1	SRR7151591	SAMN07124955
+MainAutochamber.201108_P_1_19p5to22p5	matched	temporal_paper_biosample	SAMN07124934	2	1	SRR7151624,SRR7151627	SAMN07124934
+MainAutochamber.201108_P_1_33to36	matched	temporal_paper_biosample	SAMN07124935	1	1	SRR7151625	SAMN07124935
+MainAutochamber.201108_P_2_33to36	matched	temporal_paper_biosample	SAMN07124936	1	1	SRR7151629	SAMN07124936
+MainAutochamber.201108_P_3_19to22	matched	temporal_paper_biosample	SAMN07124938	1	1	SRR7151628	SAMN07124938
+MainAutochamber.201108_P_3_1to4	matched	temporal_paper_biosample	SAMN07124937	1	1	SRR7151631	SAMN07124937
+MainAutochamber.201108_S_1_20to23	matched	temporal_paper_biosample	SAMN07124940	2	1	SRR7151622,SRR7151623	SAMN07124940
+MainAutochamber.201108_S_1_25to28	matched	temporal_paper_biosample	SAMN07124941	1	1	SRR7151630	SAMN07124941
+MainAutochamber.201108_S_2_20to23	matched	temporal_paper_biosample	SAMN07124943	1	1	SRR7151660	SAMN07124943
+MainAutochamber.201108_S_2_25to28	matched	temporal_paper_biosample	SAMN07124944	1	1	SRR7151632	SAMN07124944
+MainAutochamber.201108_S_3_18to21	matched	temporal_paper_biosample	SAMN07124946	1	1	SRR7151663	SAMN07124946
+MainAutochamber.201108_S_3_1to4	matched	temporal_paper_biosample	SAMN07124945	1	1	SRR7151664	SAMN07124945
+MainAutochamber.201108_S_3_23to26	matched	temporal_paper_biosample	SAMN07124947	1	1	SRR7151666	SAMN07124947
+MainAutochamber.201110_E_2_24to27	matched	temporal_paper_biosample	SAMN07124977	1	1	SRR7151657	SAMN07124977
+MainAutochamber.201110_E_3_24to27	matched	temporal_paper_biosample	SAMN07124980	1	1	SRR7151683	SAMN07124980
+MainAutochamber.201110_E_3_5to8	matched	temporal_paper_biosample	SAMN07124979	1	1	SRR7151722	SAMN07124979
+MainAutochamber.201110_P_1_1to4	matched	temporal_paper_biosample	SAMN07124957	1	1	SRR7151678	SAMN07124957
+MainAutochamber.201110_P_1_26to29	matched	temporal_paper_biosample	SAMN07124958	1	1	SRR7151679	SAMN07124958
+MainAutochamber.201110_P_1_43to46	matched	temporal_paper_biosample	SAMN07124959	1	1	SRR7151680	SAMN07124959
+MainAutochamber.201110_P_2_1to4	matched	temporal_paper_biosample	SAMN07124960	1	1	SRR7151693	SAMN07124960
+MainAutochamber.201110_P_2_28to31	matched	temporal_paper_biosample	SAMN07124961	1	1	SRR7151667	SAMN07124961
+MainAutochamber.201110_P_2_48to51	matched	temporal_paper_biosample	SAMN07124962	1	1	SRR7151677	SAMN07124962
+MainAutochamber.201110_P_3_1to4	unmatched			0	0		
+MainAutochamber.201110_P_3_26to29	matched	temporal_paper_biosample	SAMN07124964	2	1	SRR7151668,SRR7151695	SAMN07124964
+MainAutochamber.201110_P_3_45to48	matched	temporal_paper_biosample	SAMN07124965	1	1	SRR7151694	SAMN07124965
+MainAutochamber.201110_S_1_10to13	matched	temporal_paper_biosample	SAMN07124968	1	1	SRR7151698	SAMN07124968
+MainAutochamber.201110_S_1_1to4	matched	temporal_paper_biosample	SAMN07124966	1	1	SRR7151700	SAMN07124966
+MainAutochamber.201110_S_1_5to8	matched	temporal_paper_biosample	SAMN07124967	1	1	SRR7151699	SAMN07124967
+MainAutochamber.201110_S_2_11to14	matched	temporal_paper_biosample	SAMN07124970	1	1	SRR7151613	SAMN07124970
+MainAutochamber.201110_S_2_16to19	matched	temporal_paper_biosample	SAMN07124971	1	1	SRR7151701	SAMN07124971
+MainAutochamber.201110_S_2_1to4	matched	temporal_paper_biosample	SAMN07124969	1	1	SRR7151741	SAMN07124969
+MainAutochamber.201110_S_3_14to17	matched	temporal_paper_biosample	SAMN07124974	1	1	SRR7151590	SAMN07124974
+MainAutochamber.201110_S_3_9to12	matched	temporal_paper_biosample	SAMN07124973	1	1	SRR7151589	SAMN07124973
+MainAutochamber.201205_P_1_10to15	matched	temporal_paper_biosample	SAMN07124982	1	1	SRR7151586	SAMN07124982
+MainAutochamber.201205_P_1_1to5	matched	temporal_paper_biosample	SAMN07124981	1	1	SRR7151587	SAMN07124981
+MainAutochamber.201205_P_1_20to25	matched	temporal_paper_biosample	SAMN07124983	1	1	SRR7151585	SAMN07124983
+MainAutochamber.201205_P_1_30to35	matched	temporal_paper_biosample	SAMN07124984	1	1	SRR7151584	SAMN07124984
+MainAutochamber.201205_P_1_40to45	matched	temporal_paper_biosample	SAMN07124985	1	1	SRR7151583	SAMN07124985
+MainAutochamber.201205_P_1_50to55	matched	temporal_paper_biosample	SAMN07124986	1	1	SRR7151582	SAMN07124986
+MainAutochamber.201205_P_1_60to65	matched	temporal_paper_biosample	SAMN07124987	1	1	SRR7151581	SAMN07124987
+MainAutochamber.201205_P_1_70to75	matched	temporal_paper_biosample	SAMN07124988	1	1	SRR7151545	SAMN07124988
+MainAutochamber.201205_P_1_80to85	matched	temporal_paper_biosample	SAMN07124989	1	1	SRR7151546	SAMN07124989
+MainAutochamber.201205_P_2_10to15	matched	temporal_paper_biosample	SAMN07124991	1	1	SRR7151548	SAMN07124991
+MainAutochamber.201205_P_2_20to25	matched	temporal_paper_biosample	SAMN07124992	1	1	SRR7151549	SAMN07124992
+MainAutochamber.201205_P_2_30to35	matched	temporal_paper_biosample	SAMN07124993	1	1	SRR7151550	SAMN07124993
+MainAutochamber.201205_P_2_40to45	matched	temporal_paper_biosample	SAMN07124994	1	1	SRR7151551	SAMN07124994
+MainAutochamber.201205_P_2_50to55	matched	temporal_paper_biosample	SAMN07124995	1	1	SRR7151552	SAMN07124995
+MainAutochamber.201205_P_2_60to65	matched	temporal_paper_biosample	SAMN07124996	1	1	SRR7151553	SAMN07124996
+MainAutochamber.201205_P_2_70to75	matched	temporal_paper_biosample	SAMN07124997	1	1	SRR7151554	SAMN07124997
+MainAutochamber.201205_P_3_10to15	matched	temporal_paper_biosample	SAMN07124999	1	1	SRR7151649	SAMN07124999
+MainAutochamber.201205_P_3_1to5	matched	temporal_paper_biosample	SAMN07124998	1	1	SRR7151650	SAMN07124998
+MainAutochamber.201205_P_3_20to25	matched	temporal_paper_biosample	SAMN07125000	1	1	SRR7151652	SAMN07125000
+MainAutochamber.201205_P_3_30to35	matched	temporal_paper_biosample	SAMN07125001	1	1	SRR7151651	SAMN07125001
+MainAutochamber.201205_P_3_40to45	matched	temporal_paper_biosample	SAMN07125002	1	1	SRR7151654	SAMN07125002
+MainAutochamber.201205_P_3_50to55	matched	temporal_paper_biosample	SAMN07125003	1	1	SRR7151653	SAMN07125003
+MainAutochamber.201205_P_3_60to65	matched	temporal_paper_biosample	SAMN07125004	1	1	SRR7151656	SAMN07125004
+MainAutochamber.201205_P_3_70to75	matched	temporal_paper_biosample	SAMN07125005	1	1	SRR7151655	SAMN07125005
+MainAutochamber.201205_P_3_80to85	matched	temporal_paper_biosample	SAMN07125006	1	1	SRR7151647	SAMN07125006
+MainAutochamber.201206_E_1_11to14	matched	temporal_paper_biosample	SAMN07125027	3	1	SRR7151616,SRR7151617,SRR7151646	SAMN07125027
+MainAutochamber.201206_E_1_1to4	unmatched			0	0		
+MainAutochamber.201206_E_2_12to15	matched	temporal_paper_biosample	SAMN07125030	3	1	SRR7151618,SRR7151620,SRR7151621	SAMN07125030
+MainAutochamber.201206_E_2_1to4	unmatched			0	0		
+MainAutochamber.201206_E_3_11to14	matched	temporal_paper_biosample	SAMN07125033	3	1	SRR7151612,SRR7151704,SRR7151705	SAMN07125033
+MainAutochamber.201206_E_3_1to4	matched	temporal_paper_biosample	SAMN07125031	1	1	SRR7151702	SAMN07125031
+MainAutochamber.201206_E_3_5to8	matched	temporal_paper_biosample	SAMN07125032	1	1	SRR7151703	SAMN07125032
+MainAutochamber.201206_P_1_14to17	unmatched			0	0		
+MainAutochamber.201206_P_2_15to18	matched	temporal_paper_biosample	SAMN07125012	1	1	SRR7151706	SAMN07125012
+MainAutochamber.201206_P_2_1to4	matched	temporal_paper_biosample	SAMN07125010	1	1	SRR7151696	SAMN07125010
+MainAutochamber.201206_P_3_17to20	matched	temporal_paper_biosample	SAMN07125015	1	1	SRR7151689	SAMN07125015
+MainAutochamber.201206_P_3_1to4	matched	temporal_paper_biosample	SAMN07125013	1	1	SRR7151691	SAMN07125013
+MainAutochamber.201206_P_3_8to11	matched	temporal_paper_biosample	SAMN07125014	1	1	SRR7151690	SAMN07125014
+MainAutochamber.201206_S_1_14to17	matched	temporal_paper_biosample	SAMN07125018	1	1	SRR7151692	SAMN07125018
+MainAutochamber.201206_S_1_1to4	matched	temporal_paper_biosample	SAMN07125016	1	1	SRR7151686	SAMN07125016
+MainAutochamber.201206_S_1_4to7	matched	temporal_paper_biosample	SAMN07125017	1	1	SRR7151685	SAMN07125017
+MainAutochamber.201206_S_2_10to13	matched	temporal_paper_biosample	SAMN07125020	1	1	SRR7151688	SAMN07125020
+MainAutochamber.201206_S_2_17to20	matched	temporal_paper_biosample	SAMN07125021	1	1	SRR7151687	SAMN07125021
+MainAutochamber.201206_S_2_1to4	matched	temporal_paper_biosample	SAMN07125019	1	1	SRR7151681	SAMN07125019
+MainAutochamber.201206_S_3_16to19	matched	temporal_paper_biosample	SAMN07125024	1	1	SRR7151682	SAMN07125024
+MainAutochamber.201206_S_3_1to4	matched	temporal_paper_biosample	SAMN07125022	1	1	SRR7151504	SAMN07125022
+MainAutochamber.201206_S_3_9to12	matched	temporal_paper_biosample	SAMN07125023	1	1	SRR7151505	SAMN07125023
+MainAutochamber.201208_E_1_24to27	matched	temporal_paper_biosample	SAMN07125086	1	1	SRR7151576	SAMN07125086
+MainAutochamber.201208_E_1_47to50	matched	temporal_paper_biosample	SAMN07125087	1	1	SRR7151659	SAMN07125087
+MainAutochamber.201208_E_2_1to4	matched	temporal_paper_biosample	SAMN07125088	1	1	SRR7151607	SAMN07125088
+MainAutochamber.201208_E_2_24to27	matched	temporal_paper_biosample	SAMN07125090	1	1	SRR7151665	SAMN07125090
+MainAutochamber.201208_E_2_47to50	matched	temporal_paper_biosample	SAMN07125091	1	1	SRR7151610	SAMN07125091
+MainAutochamber.201208_E_2_5to8	matched	temporal_paper_biosample	SAMN07125089	1	1	SRR7151608	SAMN07125089
+MainAutochamber.201208_E_3_1to4	matched	temporal_paper_biosample	SAMN07125092	1	1	SRR7151603	SAMN07125092
+MainAutochamber.201208_E_3_24to27	matched	temporal_paper_biosample	SAMN07125094	1	1	SRR7151609	SAMN07125094
+MainAutochamber.201208_E_3_44to47	matched	temporal_paper_biosample	SAMN07125095	1	1	SRR7151606	SAMN07125095
+MainAutochamber.201208_E_3_5to8	unmatched			0	0		
+MainAutochamber.201208_P_1_21to24	unmatched			0	0		
+MainAutochamber.201208_P_1_37to40	matched	temporal_paper_biosample	SAMN07125067	1	1	SRR7151605	SAMN07125067
+MainAutochamber.201208_P_2_1to4	matched	temporal_paper_biosample	SAMN07125068	1	1	SRR7151640	SAMN07125068
+MainAutochamber.201208_P_2_21to24	matched	temporal_paper_biosample	SAMN07125069	1	1	SRR7151639	SAMN07125069
+MainAutochamber.201208_P_2_41to44	matched	temporal_paper_biosample	SAMN07125070	1	1	SRR7151638	SAMN07125070
+MainAutochamber.201208_P_3_21to24	matched	temporal_paper_biosample	SAMN07125071	1	1	SRR7151641	SAMN07125071
+MainAutochamber.201208_S_1_11to14	matched	temporal_paper_biosample	SAMN07125073	1	1	SRR7151648	SAMN07125073
+MainAutochamber.201208_S_1_1to4	matched	temporal_paper_biosample	SAMN07125072	1	1	SRR7151540	SAMN07125072
+MainAutochamber.201208_S_1_30to33	matched	temporal_paper_biosample	SAMN07125075	1	1	SRR7151645	SAMN07125075
+MainAutochamber.201208_S_2_10to13	matched	temporal_paper_biosample	SAMN07125077	1	1	SRR7151635	SAMN07125077
+MainAutochamber.201208_S_2_15to18	matched	temporal_paper_biosample	SAMN07125078	1	1	SRR7151634	SAMN07125078
+MainAutochamber.201208_S_2_1to4	matched	temporal_paper_biosample	SAMN07125076	1	1	SRR7151674	SAMN07125076
+MainAutochamber.201208_S_2_30to33	matched	temporal_paper_biosample	SAMN07125079	1	1	SRR7151673	SAMN07125079
+MainAutochamber.201208_S_3_10to13	matched	temporal_paper_biosample	SAMN07125081	1	1	SRR7151671	SAMN07125081
+MainAutochamber.201208_S_3_15to18	matched	temporal_paper_biosample	SAMN07125082	1	1	SRR7151672	SAMN07125082
+MainAutochamber.201208_S_3_1to4	matched	temporal_paper_biosample	SAMN07125080	1	1	SRR7151670	SAMN07125080
+MainAutochamber.201208_S_3_30to33	matched	temporal_paper_biosample	SAMN07125083	1	1	SRR7151669	SAMN07125083
+MainAutochamber.201307_S_2_30to34	matched	temporal_paper_biosample	SAMN32901014	1	1	SRR23247701	SAMN32901014
+MainAutochamber.201507_S_2_1to5	matched	temporal_paper_biosample	SAMN32901074	1	1	SRR23247663	SAMN32901074
+MainAutochamber.201507_S_3_10to14	matched	temporal_paper_biosample	SAMN32901077	1	1	SRR23247660	SAMN32901077
+MainAutochamber.201507_S_3_1to5	matched	ena_name_match	MainAutochamber.201507_S_3_1to5	1	1	SRR23247659	SAMN32901078
+MainAutochamber.201607_E_2_30to34	matched	temporal_paper_biosample	SAMN32901088	1	1	SRR23247783	SAMN32901088
+MainAutochamber.201707_S_3_30to34	matched	ena_name_match	717 S3 30-34	1	1	SRR7549194	SAMN09201728
+MainAutochamber.201807_E_1_10to14	matched	ena_name_match	718 E1 10-14	1	1	SRR35911462	SAMN52641432
+MainAutochamber.201807_E_1_1to5	matched	ena_name_match	718 E1 1-5	1	1	SRR35911460	SAMN52640756
+MainAutochamber.201807_E_1_20to24	matched	ena_name_match	718 E1 20-24	1	1	SRR35911546	SAMN52641076
+MainAutochamber.201807_E_1_30to34	matched	ena_name_match	718 E1 30-34	1	1	SRR35911465	SAMN52640492
+MainAutochamber.201807_E_2_10to14	matched	ena_name_match	718 E2 10-14	1	1	SRR35911470	SAMN52641946
+MainAutochamber.201807_E_2_1to5	matched	ena_name_match	718 E2 1-5	1	1	SRR35914901	SAMN52640586
+MainAutochamber.201807_E_2_20to24	matched	ena_name_match	718 E2 20-24	1	1	SRR35911486	SAMN52642471
+MainAutochamber.201807_E_2_30to34	matched	ena_name_match	718 E2 30-34	1	1	SRR35911568	SAMN52642730
+MainAutochamber.201807_E_3_10to14	matched	ena_name_match	718 E3 10-14	1	1	SRR35911541	SAMN52640690
+MainAutochamber.201807_E_3_1to5	matched	ena_name_match	718 E3 1-5	1	1	SRR35911487	SAMN52640493
+MainAutochamber.201807_E_3_20to24	matched	ena_name_match	718 E3 20-24	1	1	SRR35911540	SAMN52641943
+MainAutochamber.201807_E_3_30to34	matched	ena_name_match	718 E3 30-34	1	1	SRR35911547	SAMN52640961
+MainAutochamber.201807_P_1_10to14	matched	ena_name_match	718 P1 10-14	1	1	SRR35911082	SAMN52642473
+MainAutochamber.201807_P_1_20to24	matched	ena_name_match	718 P1 20-24	1	1	SRR35911454	SAMN52642757
+MainAutochamber.201807_P_1_40to44	matched	ena_name_match	718 P1 40-44	1	1	SRR35911955	SAMN52642215
+MainAutochamber.201807_P_1_50to54	matched	ena_name_match	718 P1 50-54	1	1	SRR35911405	SAMN52640958
+MainAutochamber.201807_P_1_60to64	matched	ena_name_match	718 P1 60-64	1	1	SRR35911552	SAMN52642256
+MainAutochamber.201807_P_1_70to74	matched	ena_name_match	718 P1 70-74	1	1	SRR35915826	SAMN52641241
+MainAutochamber.201807_P_2_20to24	matched	ena_name_match	718 P2 20-24	1	1	SRR35911387	SAMN52640755
+MainAutochamber.201807_P_2_30to34	matched	ena_name_match	718 P2 30-34	1	1	SRR35911388	SAMN52641515
+MainAutochamber.201807_P_2_40to44	matched	ena_name_match	718 P2 40-44	1	1	SRR35911402	SAMN52640754
+MainAutochamber.201807_P_2_50to54	matched	ena_name_match	718 P2 50-54	1	1	SRR35911453	SAMN52640752
+MainAutochamber.201807_P_3_1to5	unmatched			0	0		
+MainAutochamber.201807_P_3_20to24	matched	ena_name_match	718 P3 20-24	1	1	SRR35911461	SAMN52642183
+MainAutochamber.201807_P_3_30to34	matched	ena_name_match	718 P3 30-34	1	1	SRR35911458	SAMN52641804
+MainAutochamber.201807_P_3_40to44	matched	ena_name_match	718 P3 40-44	1	1	SRR35911567	SAMN52642375
+MainAutochamber.201807_P_3_50to54	matched	ena_name_match	718 P3 50-54	1	1	SRR35911467	SAMN52640751
+MainAutochamber.201807_P_3_60to64	unmatched			0	0		
+MainAutochamber.201807_S_1_10to14	matched	ena_name_match	718 S1 10-14	1	1	SRR35911544	SAMN52642306
+MainAutochamber.201807_S_1_1to5	matched	ena_name_match	718 S1 1-5	1	1	SRR35911545	SAMN52640491
+MainAutochamber.201807_S_1_20to24	matched	ena_name_match	718 S1 20-24	1	1	SRR35911952	SAMN52640583
+MainAutochamber.201807_S_1_30to34	matched	ena_name_match	718 S1 30-34	1	1	SRR35916079	SAMN52642603
+MainAutochamber.201807_S_1_40to44	matched	ena_name_match	718 S1 40-44	1	1	SRR35911584	SAMN52641326
+MainAutochamber.201807_S_1_50to54	matched	ena_name_match	718 S1 50-54	1	1	SRR35914902	SAMN52640753
+MainAutochamber.201807_S_2_10to14	matched	ena_name_match	718 S2 10-14	1	1	SRR35916294	SAMN52642469
+MainAutochamber.201807_S_2_1to5	matched	ena_name_match	718 S2 1-5	1	1	SRR35914183	SAMN52641164
+MainAutochamber.201807_S_2_20to24	matched	ena_name_match	718 S2 20-24	1	1	SRR35913657	SAMN52641944
+MainAutochamber.201807_S_2_30to34	matched	ena_name_match	718 S2 30-34	1	1	SRR35912054	SAMN52641586
+MainAutochamber.201807_S_2_50to54	matched	ena_name_match	718 S2 50-54	1	1	SRR35911958	SAMN52642004
+MainAutochamber.201807_S_2_60to64	matched	ena_name_match	718 S2 60-64	1	1	SRR35911601	SAMN52641073
+MainAutochamber.201807_S_3_10to14	matched	ena_name_match	718 S3 10-14	1	1	SRR35911951	SAMN52641160
+MainAutochamber.201807_S_3_1to5	matched	ena_name_match	718 S3 1-5	1	1	SRR35911570	SAMN52641648
+MainAutochamber.201807_S_3_20to24	matched	ena_name_match	718 S3 20-24	1	1	SRR35911950	SAMN52640409
+MainAutochamber.201807_S_3_30to34	matched	ena_name_match	718 S3 30-34	1	1	SRR35911954	SAMN52640580
+MainAutochamber.201807_S_3_40to44	matched	ena_name_match	718 S3 40-44	1	1	SRR35911956	SAMN52640487
+MainAutochamber.201807_S_3_50to54	matched	ena_name_match	718 S3 50-54	1	1	SRR35911959	SAMN52641072
+MainAutochamber.201807_S_3_60to64	matched	ena_name_match	718 S3 60-64	1	1	SRR35912369	SAMN52640683
+MainAutochamber.2018_E_1_10to14	unmatched			0	0		
+MainAutochamber.2018_E_1_20to24	unmatched			0	0		
+MainAutochamber.2018_E_1_30to34	unmatched			0	0		
+MainAutochamber.2018_E_2_10to14	unmatched			0	0		
+MainAutochamber.2018_E_2_1to5	unmatched			0	0		
+MainAutochamber.2018_E_2_20to24	unmatched			0	0		
+MainAutochamber.2018_E_2_30to34	unmatched			0	0		
+MainAutochamber.2018_E_3_10to14	unmatched			0	0		
+MainAutochamber.2018_E_3_1to5	unmatched			0	0		
+MainAutochamber.2018_E_3_20to24	unmatched			0	0		
+MainAutochamber.2018_E_3_30to34	unmatched			0	0		
+MainAutochamber.201907_E_1_10to14	matched	ena_name_match	719 E1 10-14	1	1	SRR35913575	SAMN52642254
+MainAutochamber.201907_E_1_1to5	matched	ena_name_match_pacbio_illumina_pair	719 E1 1-5	2	2	SRR30280120,SRR30280130	SAMN43207080,SAMN43208126
+MainAutochamber.201907_E_1_20to24	matched	ena_name_match_pacbio_illumina_pair	719 E1 20-24	3	2	SRR30280116,SRR30280117,SRR30280132	SAMN43207072,SAMN43207249
+MainAutochamber.201907_E_1_30to34	matched	ena_name_match	719 E1 30-34	1	1	SRR35913574	SAMN52640864
+MainAutochamber.201907_E_2_10to14	matched	ena_name_match	719 E2 10-14	1	1	SRR35913515	SAMN52642729
+MainAutochamber.201907_E_2_1to5	matched	ena_name_match	719 E2 1-5	1	1	SRR35913596	SAMN52641869
+MainAutochamber.201907_E_2_20to24	matched	ena_name_match	719 E2 20-24	1	1	SRR35913618	SAMN52641509
+MainAutochamber.201907_E_3_10to14	matched	ena_name_match	719 E3 10-14	1	1	SRR35913615	SAMN52641865
+MainAutochamber.201907_E_3_1to5	matched	ena_name_match	719 E3 1-5	1	1	SRR35913613	SAMN52641513
+MainAutochamber.201907_E_3_20to24	matched	ena_name_match	719 E3 20-24	1	1	SRR35913614	SAMN52640955
+MainAutochamber.201907_E_3_30to34	matched	ena_name_match	719 E3 30-34	1	1	SRR35913629	SAMN52641512
+MainAutochamber.201907_E_3_40to44	matched	ena_name_match	719 E3 40-44	1	1	SRR35913630	SAMN52640407
+MainAutochamber.201907_P_1_1to5	matched	ena_name_match_pacbio_illumina_pair	719 P1 1-5	2	2	SRR30280129,SRR30280138	SAMN43207246,SAMN43207251
+MainAutochamber.201907_P_1_20to24	matched	ena_name_match_pacbio_illumina_pair	719 P1 20-24	2	2	SRR30280127,SRR30280131	SAMN43207079,SAMN43207372
+MainAutochamber.201907_P_2_20to24	matched	ena_name_match	719 P2 20-24	1	1	SRR35913323	SAMN52642082
+MainAutochamber.201907_P_2_30to34	matched	ena_name_match	719 P2 30-34	1	1	SRR35912792	SAMN52640481
+MainAutochamber.201907_P_3_20to24	matched	ena_name_match	719 P3 20-24	1	1	SRR35912865	SAMN52641430
+MainAutochamber.201907_P_3_30to34	matched	ena_name_match	719 P3 30-34	1	1	SRR35912848	SAMN52642001
+MainAutochamber.201907_S_1_10to14	matched	ena_name_match	719 S1 10-14	1	1	SRR35913724	SAMN52642576
+MainAutochamber.201907_S_1_1to5	matched	ena_name_match_pacbio_illumina_pair	719 S1 1-5	2	2	SRR30280133,SRR30280140	SAMN43207294,SAMN43208296
+MainAutochamber.201907_S_1_20to24	matched	ena_name_match_pacbio_illumina_pair	719 S1 20-24	2	2	SRR30280139,SRR30280143	SAMN43207230,SAMN43207250
+MainAutochamber.201907_S_1_30to34	matched	ena_name_match	719 S1 30-34	1	1	SRR35912849	SAMN52641327
+MainAutochamber.201907_S_2_10to14	matched	ena_name_match	719 S2 10-14	1	1	SRR35912870	SAMN52642130
+MainAutochamber.201907_S_2_1to5	matched	ena_name_match	719 S2 1-5	1	1	SRR35914571	SAMN52642255
+MainAutochamber.201907_S_2_20to24	matched	ena_name_match	719 S2 20-24	1	1	SRR35913321	SAMN52641803
+MainAutochamber.201907_S_2_30to34	matched	ena_name_match	719 S2 30-34	1	1	SRR35913253	SAMN52641159
+MainAutochamber.201907_S_3_10to14	matched	ena_name_match	719 S3 10-14	1	1	SRR35913501	SAMN52640957
+MainAutochamber.201907_S_3_1to5	matched	ena_name_match	719 S3 1-5	1	1	SRR35913505	SAMN52641800
+MainAutochamber.201907_S_3_20to24	matched	ena_name_match	719 S3 20-24	1	1	SRR35913507	SAMN52640956
+MainAutochamber.201907_S_3_30to34	matched	ena_name_match	719 S3 30-34	1	1	SRR35913617	SAMN52640410
+MalhotraTransect.201807_AvCeC_1_10to14	matched	ena_name_match	718 AvC-C1 10-14	1	1	SRR35911962	SAMN52640585
+MalhotraTransect.201807_AvCeC_1_1to5	matched	ena_name_match	718 AvC-C1 1-5	1	1	SRR35911961	SAMN52642402
+MalhotraTransect.201807_AvCeC_1_20to24	matched	ena_name_match	718 AvC-C1 20-24	1	1	SRR35911960	SAMN52640868
+MalhotraTransect.201807_AvCeC_1_30to34	matched	ena_name_match	718 AvC-C1 30-34	1	1	SRR35912070	SAMN52642376
+MalhotraTransect.201807_AvCeC_1_40to44	matched	ena_name_match	718 AvC-C1 40-44	1	1	SRR35911963	SAMN52641514
+MalhotraTransect.201807_AvCeC_1_50to54	matched	ena_name_match	718 AvC-C1 50-54	1	1	SRR35912375	SAMN52642006
+MalhotraTransect.201807_AvCeC_1_60to64	matched	ena_name_match	718 AvC-C1 60-64	1	1	SRR35912055	SAMN52641732
+MalhotraTransect.201807_AvCeC_2_10to14	matched	ena_name_match	718 AvC-C2 10-14	1	1	SRR35912368	SAMN52641650
+MalhotraTransect.201807_AvCeC_2_20to24	matched	ena_name_match	718 AvC-C2 20-24	1	1	SRR35912071	SAMN52642428
+MalhotraTransect.201807_AvCeC_2_30to34	matched	ena_name_match	718 AvC-C2 30-34	1	1	SRR35912073	SAMN52641735
+MalhotraTransect.201807_AvCeC_2_40to44	matched	ena_name_match	718 AvC-C2 40-44	1	1	SRR35912343	SAMN52641731
+MalhotraTransect.201807_AvCeC_2_50to54	matched	ena_name_match	718 AvC-C2 50-54	1	1	SRR35912863	SAMN52642629
+MalhotraTransect.201807_AvCeC_3_10to14	matched	ena_name_match	718 AvC-C3 10-14	1	1	SRR35912072	SAMN52641585
+MalhotraTransect.201807_AvCeC_3_1to5	matched	ena_name_match	718 AvC-C3 1-5	1	1	SRR35912379	SAMN52640867
+MalhotraTransect.201807_AvCeC_3_20to24	matched	ena_name_match	718 AvC-C3 20-24	1	1	SRR35912378	SAMN52641078
+MalhotraTransect.201807_AvCeC_3_30to34	matched	ena_name_match	718 AvC-C3 30-34	1	1	SRR35912774	SAMN52642628
+MalhotraTransect.201807_AvCeP_1_10to14	unmatched			0	0		
+MalhotraTransect.201807_AvCeP_1_20to24	unmatched			0	0		
+MalhotraTransect.201807_AvCeP_1_30to34	unmatched			0	0		
+MalhotraTransect.201807_AvCeP_1_40to44	unmatched			0	0		
+MalhotraTransect.201807_AvCeP_2_20to24	unmatched			0	0		
+MalhotraTransect.201807_AvCeP_2_40to44	unmatched			0	0		
+MalhotraTransect.201807_AvCeP_3_10to14	unmatched			0	0		
+MalhotraTransect.201807_AvCeP_3_20to24	unmatched			0	0		
+MalhotraTransect.201807_AvCeP_3_30to34	unmatched			0	0		
+MalhotraTransect.201807_AvCeP_3_40to44	unmatched			0	0		
+MalhotraTransect.201808_AvCeF_1_10to14	unmatched			0	0		
+MalhotraTransect.201808_AvCeF_1_20to24	unmatched			0	0		
+MalhotraTransect.201808_AvCeF_1_30to34	unmatched			0	0		
+MalhotraTransect.201808_AvCeF_2_10to14	unmatched			0	0		
+MalhotraTransect.201808_AvCeF_2_20to24	unmatched			0	0		
+MalhotraTransect.201907_AvCeC_1_10to14	matched	ena_name_match	719 AvCe-C1 10-14	1	1	SRR35913716	SAMN52641066
+MalhotraTransect.201907_AvCeC_1_1to5	matched	ena_name_match	719 AvCe-C1 1-5	1	1	SRR35913691	SAMN52641067
+MalhotraTransect.201907_AvCeC_1_20to24	matched	ena_name_match	719 AvCe-C1 20-24	1	1	SRR35916721	SAMN52640579
+MalhotraTransect.201907_AvCeC_1_30to34	matched	ena_name_match	719 AvCe-C1 30-34	1	1	SRR35913927	SAMN52640485
+MalhotraTransect.201907_AvCeC_2_10to14	matched	ena_name_match	719 AvCe-C2 10-14	1	1	SRR35913665	SAMN52640480
+MalhotraTransect.201907_AvCeC_2_1to5	matched	ena_name_match	719 AvCe-C2 1-5	1	1	SRR35914220	SAMN52642214
+MalhotraTransect.201907_AvCeC_2_20to24	matched	ena_name_match	719 AvCe-C2 20-24	1	1	SRR35913720	SAMN52641320
+MalhotraTransect.201907_AvCeC_2_30to34	matched	ena_name_match	719 AvCe-C2 30-34	1	1	SRR35914135	SAMN52640344
+MalhotraTransect.201907_AvCeC_3_10to14	matched	ena_name_match	719 AvCe-C3 10-14	1	1	SRR35913723	SAMN52642627
+MalhotraTransect.201907_AvCeC_3_1to5	matched	ena_name_match	719 AvCe-C3 1-5	1	1	SRR35914136	SAMN52641582
+MalhotraTransect.201907_AvCeC_3_20to24	matched	ena_name_match	719 AvCe-C3 20-24	1	1	SRR35913928	SAMN52641323
+MalhotraTransect.201907_AvCeC_3_30to34	matched	ena_name_match	719 AvCe-C3 30-34	1	1	SRR35913752	SAMN52640404
+MalhotraTransect.201907_AvCeC_3_40to44	matched	ena_name_match	719 AvCe-C3 40-44	1	1	SRR35913753	SAMN52642000
+MalhotraTransect.201907_AvCeF_1_10to14	matched	ena_name_match	719 AvCe-F1 10-14	1	1	SRR35914358	SAMN52642180
+MalhotraTransect.201907_AvCeF_1_1to5	matched	ena_name_match	719 AvCe-F1 1-5	1	1	SRR35913982	SAMN52641236
+MalhotraTransect.201907_AvCeF_1_20to24	matched	ena_name_match	719 AvCe-F1 20-24	1	1	SRR35913929	SAMN52641433
+MalhotraTransect.201907_AvCeF_2_10to14	matched	ena_name_match	719 AvCe-F2 10-14	1	1	SRR35914137	SAMN52640748
+MalhotraTransect.201907_AvCeF_2_1to5	matched	ena_name_match	719 AvCe-F2 1-5	1	1	SRR35913981	SAMN52642426
+MalhotraTransect.201907_AvCeF_2_20to24	matched	ena_name_match	719 AvCe-F2 20-24	1	1	SRR35914153	SAMN52642400
+MalhotraTransect.201907_AvCeF_3_10to14	matched	ena_name_match	719 AvCe-F3 10-14	1	1	SRR35914152	SAMN52642401
+MalhotraTransect.201907_AvCeF_3_20to24	matched	ena_name_match	719 AvCe-F3 20-24	1	1	SRR35914161	SAMN52642213
+MalhotraTransect.201907_AvCeP_1_10to14	matched	ena_name_match	719 AvC-P1 10-14	1	1	SRR35913664	SAMN52640403
+MalhotraTransect.201907_AvCeP_1_1to5	matched	ena_name_match	719 AvC-P1 1-5	1	1	SRR35913637	SAMN52642080
+MalhotraTransect.201907_AvCeP_1_20to24	unmatched			0	0		
+MalhotraTransect.201907_AvCeP_2_10to14	matched	ena_name_match	719 AvC-P2 10-14	1	1	SRR35914810	SAMN52642467
+MalhotraTransect.201907_AvCeP_2_1to5	matched	ena_name_match	719 AvC-P2 1-5	1	1	SRR35913636	SAMN52641866
+MalhotraTransect.201907_AvCeP_2_20to24	matched	ena_name_match	719 AvC-P2 20-24	1	1	SRR35913705	SAMN52641325
+MalhotraTransect.201907_AvCeP_3_20to24	matched	ena_name_match	719 AvC-P3 20-24	1	1	SRR35913718	SAMN52640747
+MalhotraTransectPerryman.201707_G1_R1_A	matched	ena_name_match	G1-R1-A	1	1	SRR35489520	SAMN51146567
+MalhotraTransectPerryman.201707_G1_R1_B	matched	ena_name_match	G1-R1-B	1	1	SRR35489611	SAMN51149018
+MalhotraTransectPerryman.201707_G1_R2_A	matched	ena_name_match	G1-R2-A	1	1	SRR35489511	SAMN51148650
+MalhotraTransectPerryman.201707_G1_R2_B	matched	ena_name_match	G1-R2-B	1	1	SRR35489648	SAMN51149043
+MalhotraTransectPerryman.201707_G1_R3_A	matched	ena_name_match	G1-R3-A	1	1	SRR35489607	SAMN51148799
+MalhotraTransectPerryman.201707_G1_R3_B	matched	ena_name_match	G1-R3-B	1	1	SRR35489519	SAMN51146986
+MalhotraTransectPerryman.201707_G2_R1_A	matched	ena_name_match	G2-R1-A	1	1	SRR35489894	SAMN51148677
+MalhotraTransectPerryman.201707_G2_R1_B	matched	ena_name_match	G2-R1-B	1	1	SRR35489598	SAMN51146713
+MalhotraTransectPerryman.201707_G2_R2_A	matched	ena_name_match	G2-R2-A	1	1	SRR35489550	SAMN51146572
+MalhotraTransectPerryman.201707_G2_R2_B	matched	ena_name_match	G2-R2-B	1	1	SRR35489649	SAMN51147514
+MalhotraTransectPerryman.201707_G2_R3_A	matched	ena_name_match	G2-R3-A	1	1	SRR35493235	SAMN51146925
+MalhotraTransectPerryman.201707_G2_R3_B	matched	ena_name_match	G2-R3-B	1	1	SRR35489600	SAMN51146656
+MalhotraTransectPerryman.201707_G3_R1_A	matched	ena_name_match	G3-R1-A	1	1	SRR35493921	SAMN51147578
+MalhotraTransectPerryman.201707_G3_R1_B	matched	ena_name_match	G3-R1-B	1	1	SRR35493883	SAMN51146571
+MalhotraTransectPerryman.201707_G3_R2_A	matched	ena_name_match	G3-R2-A	1	1	SRR35493899	SAMN51148497
+MalhotraTransectPerryman.201707_G3_R2_B	matched	ena_name_match	G3-R2-B	1	1	SRR35489475	SAMN51147520
+MalhotraTransectPerryman.201707_G3_R3_A	matched	ena_name_match	G3-R3-A	1	1	SRR35489940	SAMN51146570
+MalhotraTransectPerryman.201707_G3_R3_B	matched	ena_name_match	G3-R3-B	1	1	SRR35489947	SAMN51147238
+MalhotraTransectPerryman.201707_P1_R1_A	matched	ena_name_match	P1-R1-A	1	1	SRR35489451	SAMN51147299
+MalhotraTransectPerryman.201707_P1_R1_B	matched	ena_name_match	P1-R1-B	1	1	SRR35515408	SAMN51147076
+MalhotraTransectPerryman.201707_P1_R2_B	matched	ena_name_match	P1-R2-B	1	1	SRR35493884	SAMN51147075
+MalhotraTransectPerryman.201707_P1_R3_A	matched	ena_name_match	P1-R3-A	1	1	SRR35489442	SAMN51146714
+MalhotraTransectPerryman.201707_P1_R3_B	matched	ena_name_match	P1-R3-B	1	1	SRR35489522	SAMN51147374
+MalhotraTransectPerryman.201707_P2_R1_B	matched	ena_name_match	P2-R1-B	1	1	SRR35493898	SAMN51146769
+MalhotraTransectPerryman.201707_P2_R2_B	matched	ena_name_match	P2-R2-B	1	1	SRR35493878	SAMN51146568
+MalhotraTransectPerryman.201707_P2_R3_B	matched	ena_name_match	P2-R3-B	1	1	SRR35493917	SAMN51148887
+MalhotraTransectPerryman.201707_P3_R1_A	matched	ena_name_match	P3-R1-A	1	1	SRR35489441	SAMN51149102
+MalhotraTransectPerryman.201707_P3_R1_B	matched	ena_name_match	P3-R1-B	1	1	SRR35489449	SAMN51149019
+MalhotraTransectPerryman.201707_P3_R2_A	matched	ena_name_match	P3-R2-A	1	1	SRR35489443	SAMN51149044
+MalhotraTransectPerryman.201707_P3_R2_B	matched	ena_name_match	P3-R2-B	1	1	SRR35514946	SAMN51146988
+MalhotraTransectPerryman.201707_P3_R3_A	matched	ena_name_match	P3-R3-A	1	1	SRR35489521	SAMN51147073
+MalhotraTransectPerryman.201707_P3_R3_B	matched	ena_name_match	P3-R3-B	1	1	SRR35489474	SAMN51146776
+MalhotraTransectPerryman.201707_S1_R1_A	matched	ena_name_match	S1-R1-A	1	1	SRR35489945	SAMN51146855
+MalhotraTransectPerryman.201707_S1_R1_B	matched	ena_name_match	S1-R1-B	1	1	SRR35489933	SAMN51146922
+MalhotraTransectPerryman.201707_S1_R2_A	matched	ena_name_match	S1-R2-A	1	1	SRR35489948	SAMN51146508
+MalhotraTransectPerryman.201707_S1_R3_A	matched	ena_name_match	S1-R3-A	1	1	SRR35493998	SAMN51146778
+MalhotraTransectPerryman.201707_S1_R3_B	matched	ena_name_match	S1-R3-B	1	1	SRR35493877	SAMN51147237
+MalhotraTransectPerryman.201707_S2_R1_B	matched	ena_name_match	S2-R1-B	1	1	SRR35489616	SAMN51148895
+MalhotraTransectPerryman.201707_S2_R2_A	matched	ena_name_match	S2-R2-A	1	1	SRR35493484	SAMN51146984
+MalhotraTransectPerryman.201707_S2_R2_B	matched	ena_name_match	S2-R2-B	1	1	SRR35493482	SAMN51149100
+MalhotraTransectPerryman.201807_CP_10_A	matched	ena_name_match	CP-10A	1	1	SRR35493541	SAMN51146655
+MalhotraTransectPerryman.201807_CP_10_B	matched	ena_name_match	CP-10B	1	1	SRR35493835	SAMN51146924
+MalhotraTransectPerryman.201807_CP_10_C	matched	ena_name_match	CP-10C	1	1	SRR35532031	SAMN51146771
+PalsaHole.201307_CPN1H_1_10to14	unmatched			0	0		
+PalsaHole.201307_CPN1H_1_1to5	unmatched			0	0		
+PalsaHole.201307_CPN1H_1_20to24	unmatched			0	0		
+PalsaHole.201307_CPN1H_1_30to34	unmatched			0	0		
+PalsaHole.201307_CPN1H_1_40to44	unmatched			0	0		
+PalsaHole.201307_CPN1H_1_5to9	unmatched			0	0		
+PalsaHole.201307_CPN1H_1_60to64	unmatched			0	0		
+PalsaHole.201307_CPN1H_2_10to14	unmatched			0	0		
+PalsaHole.201307_CPN1H_2_1to5	unmatched			0	0		
+PalsaHole.201307_CPN1H_2_20to24	unmatched			0	0		
+PalsaHole.201307_CPN1H_2_30to34	unmatched			0	0		
+PalsaHole.201307_CPN1H_2_40to44	unmatched			0	0		
+PalsaHole.201307_CPN1H_2_5to9	unmatched			0	0		
+PalsaHole.201307_CPN1R_1_10to14	unmatched			0	0		
+PalsaHole.201307_CPN1R_1_1to5	unmatched			0	0		
+PalsaHole.201307_CPN1R_1_20to24	unmatched			0	0		
+PalsaHole.201307_CPN1R_1_30to34	unmatched			0	0		
+PalsaHole.201307_CPN1R_1_5to9	unmatched			0	0		
+PalsaHole.201307_CPN1R_2_20to24	unmatched			0	0		
+PalsaHole.201307_CPN1R_2_30to34	unmatched			0	0		
+PalsaHole.201307_CPN1R_2_40to44	unmatched			0	0		
+PalsaHole.201307_CPN1R_2_5to9	unmatched			0	0		
+PalsaHole.201307_CPN2H_1_10to14	unmatched			0	0		
+PalsaHole.201307_CPN2H_1_20to24	unmatched			0	0		
+PalsaHole.201307_CPN2H_1_30to34	unmatched			0	0		
+PalsaHole.201307_CPN2H_1_40to44	unmatched			0	0		
+PalsaHole.201307_CPN2R_1_10to14	unmatched			0	0		
+PalsaHole.201307_CPN2R_1_20to24	unmatched			0	0		
+PalsaHole.201307_CPN2R_1_30to34	unmatched			0	0		
+PalsaHole.201407_PHBR_1_100to104	matched	ena_name_match	714 PHB-Rim1 100-104	1	1	SRR35931070	SAMN52640204
+PalsaHole.201407_PHBR_1_1to5	matched	ena_name_match	714 PHB-Rim1 1-5	1	1	SRR35930597	SAMN52640108
+PalsaHole.201407_PHBR_1_20to24	matched	ena_name_match	714 PHB-Rim1 20-24	1	1	SRR35930655	SAMN52640383
+PalsaHole.201407_PHBR_1_30to34	matched	ena_name_match	714 PHB-Rim1 30-34	1	1	SRR35930659	SAMN52641145
+PalsaHole.201407_PHBR_1_40to44	matched	ena_name_match	714 PHB-Rim1 40-44	1	1	SRR35930601	SAMN52640460
+PalsaHole.201407_PHBR_1_50to54	matched	ena_name_match	714 PHB-Rim1 50-54	1	1	SRR35930606	SAMN52639941
+PalsaHole.201407_PHBR_1_5to9	matched	ena_name_match	714 PHB-Rim1 5-9	1	1	SRR35930607	SAMN52640109
+PalsaHole.201407_PHBR_1_60to64	matched	ena_name_match	714 PHB-Rim1 60-64	1	1	SRR35930614	SAMN52639940
+PalsaHole.201407_PHBR_1_70to74	matched	ena_name_match	714 PHB-Rim1 70-74	1	1	SRR35930613	SAMN52641224
+PalsaHole.201407_PHBR_1_80to84	matched	ena_name_match	714 PHB-Rim1 80-84	1	1	SRR35930966	SAMN52640384
+PalsaHole.201407_PHBR_1_90to94	matched	ena_name_match	714 PHB-Rim1 90-94	1	1	SRR35930637	SAMN52639942
+PalsaHole.201407_PHBR_2_100to104	matched	ena_name_match	714 PHB-Rim2 100-104	1	1	SRR35930696	SAMN52639594
+PalsaHole.201407_PHBR_2_10to14	matched	ena_name_match	714 PHB-Rim2 10-14	1	1	SRR35930654	SAMN52639599
+PalsaHole.201407_PHBR_2_1to5	matched	ena_name_match	714 PHB-Rim2 1-5	1	1	SRR35930658	SAMN52640458
+PalsaHole.201407_PHBR_2_20to24	matched	ena_name_match	714 PHB-Rim2 20-24	1	1	SRR35930681	SAMN52640040
+PalsaHole.201407_PHBR_2_30to34	matched	ena_name_match	714 PHB-Rim2 30-34	1	1	SRR35930985	SAMN52639598
+PalsaHole.201407_PHBR_2_40to44	matched	ena_name_match	714 PHB-Rim2 40-44	1	1	SRR35930657	SAMN52640038
+PalsaHole.201407_PHBR_2_50to54	unmatched			0	0		
+PalsaHole.201407_PHBR_2_5to9	matched	ena_name_match	714 PHB-Rim2 5-9	1	1	SRR35930653	SAMN52639873
+PalsaHole.201407_PHBR_2_60to64	matched	ena_name_match	714 PHB-Rim2 60-64	1	1	SRR35930680	SAMN52640461
+PalsaHole.201407_PHBR_2_70to74	matched	ena_name_match	714 PHB-Rim2 70-74	1	1	SRR35930972	SAMN52641309
+PalsaHole.201407_PHBR_2_90to94	matched	ena_name_match	714 PHB-Rim2 90-94	1	1	SRR35930970	SAMN52640735
+PalsaHole.201407_PHBR_3_10to14	matched	ena_name_match	714 PHB-Rim3 10-14	1	1	SRR35931008	SAMN52640459
+PalsaHole.201407_PHBR_3_1to5	matched	ena_name_match	714 PHB-Rim3 1-5	1	1	SRR35930971	SAMN52641311
+PalsaHole.201407_PHBR_3_20to24	matched	ena_name_match	714 PHB-Rim3 20-24	1	1	SRR35930976	SAMN52640203
+PalsaHole.201407_PHBR_3_30to34	matched	ena_name_match	714 PHB-Rim3 30-34	1	1	SRR35931278	SAMN52639875
+PalsaHole.201407_PHBR_3_40to44	matched	ena_name_match	714 PHB-Rim3 40-44	1	1	SRR35930980	SAMN52640557
+PalsaHole.201407_PHBR_3_50to54	matched	ena_name_match	714 PHB-Rim3 50-54	1	1	SRR35930984	SAMN52640035
+PalsaHole.201407_PHBR_3_5to9	matched	ena_name_match	714 PHB-Rim3 5-9	1	1	SRR35931016	SAMN52640113
+PalsaHole.201407_PHBR_3_60to64	matched	ena_name_match	714 PHB-Rim3 60-64	1	1	SRR35931007	SAMN52640661
+PalsaHole.201407_PHBR_3_80to84	matched	ena_name_match	714 PHB-Rim3 80-84	1	1	SRR35930986	SAMN52641227
+PalsaHole.201407_PHBR_3_90to94	matched	ena_name_match	714 PHB-Rim3 90-94	1	1	SRR35932165	SAMN52640940
