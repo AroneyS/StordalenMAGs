@@ -1,0 +1,29 @@
+[workspace]
+channels = ["conda-forge", "bioconda", "nclibz"]
+name = "Emerge_MAGs_v4"
+platforms = ["linux-64"]
+
+[environments]
+default = ["main"]
+genome-uploader = ["genome-uploader"]
+gtdbtk = ["gtdbtk"]
+
+[feature.main.dependencies]
+python = ">=3.8"
+snakemake = ">=8"
+snakemake-executor-plugin-cluster-generic = ">=1"
+polars = "*"
+
+# gtdb_to_ncbi_majority_vote.py with GTDB R232 (matches the upstream R232 GTDB-Tk summaries)
+[feature.gtdbtk.dependencies]
+gtdbtk = ">=2.7.1"
+numpy = "<2.3"
+
+[feature.gtdbtk.activation]
+env = { GTDBTK_DATA_PATH = "/work/microbiome/db/gtdb/gtdb_release232/auxillary_files/gtdbtk_package/full_package/release232" }
+
+[feature.genome-uploader.dependencies]
+python = ">=3.11,<3.13"
+
+[feature.genome-uploader.pypi-dependencies]
+genome_uploader = { path = "/mnt/hpccs01/work/microbiome/users/aroneys/src/genome_uploader", editable = true }

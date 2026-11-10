@@ -1,0 +1,16 @@
+genome_folder	sample_description	credit	citation
+Emerge_MAGs_v4/Field/Woodcroft_v2	2011-2012 field samples, CheckM2 re-filtered	Recovered by Woodcroft/Tyson group	10.1038/s41586-018-0338-1 and mobilome paper
+Emerge_MAGs_v4/Field/Cronin_v1	2011-2017 field samples, manually curated	Recovered by Rich group	10.1038/s41564-024-01691-0
+Emerge_MAGs_v4/Field/Cronin_v2	2011-2017 field samples, CheckM2 re-filtered	Recovered by Rich group	10.1038/s41564-024-01691-0 and mobilome paper
+Emerge_MAGs_v4/Field/JGI_v1	field, experimental, transect, lakes samples	Recovered by JGI	10.1038/s41586-018-0338-1 and 10.1038/s41564-024-01691-0 and mobilome paper
+Emerge_MAGs_v4/Field/Collapsed_v1	Collapsed palsa samples	Recovered by Bagby group	
+Emerge_MAGs_v4/Field/Aroney_v1	2018-2019 field samples	Recovered by Woodcroft/Tyson group	
+Emerge_MAGs_v4/Field/Aroney_v2	2018-2019 field samples, Bin Chicken coassembly benchmarking	Recovered by Woodcroft/Tyson group	
+Emerge_MAGs_v4/Field/Aroney_v3	field, experimental, transect, lakes samples, Bin Chicken coassembly full-scale	Recovered by Woodcroft/Tyson group	
+Emerge_MAGs_v4/Field/Chen_v1	2011-2017 field, palsa hole samples, HiSeq+NextSeq+NovaSeq concatenated	Recovered by Woodcroft/Tyson group	
+Emerge_MAGs_v4/Field/Perryman_v1	Clarice Perryman transect samples	Recovered by Woodcroft/Tyson group	
+Emerge_MAGs_v4/Experimental/SIP	SIP experiments	Re-recovered by Bagby group	mobilome paper
+Emerge_MAGs_v4/Experimental/Temperature	Rachel's temperature incubations	Recovered by Woodcroft/Tyson group	
+Emerge_MAGs_v4/Experimental/Wrighton_v1	Bridget's reactors	Recovered by Wrighton group	
+Emerge_MAGs_v4/Long-read/PacBio_2019	2019 PacBio field samples, hybrid assembled with matching Illumina reads	Recovered by Woodcroft/Tyson group	mobilome paper
+Emerge_MAGs_v4/Long-read/LakeSediment_2014-2015	2014-2015 PacBio lake sediment samples	Recovered by Woodcroft/Tyson group	

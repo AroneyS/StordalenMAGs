@@ -1,0 +1,30 @@
+# Emerge_MAGs_v4: track processing code, lightweight docs and ENA submission inputs only.
+# Genomes, proteins, transcripts, annotations, per-genome outputs and the large genome_*.tsv tables stay untracked.
+*
+!.gitignore
+!README.md
+!credit.tsv
+!pixi.toml
+!pixi.lock
+!genome_sets.tsv
+!software_versions.tsv
+!processing/
+!processing/**
+!ena_submission/
+!ena_submission/*.tsv
+!ena_submission/*.md
+
+# ... but never generated submission outputs or caches
+processing/**/__pycache__/
+*.pyc
+.pixi/
+.snakemake/
+ena_submission/genome_chunks/
+ena_submission/genome_manifests/
+ena_submission/submission_scripts/
+ena_submission/done/
+ena_submission/logs/
+ena_submission/gtdbtk_classify/
+ena_submission/genome_uploader_metadata.tsv
+ena_submission/majority_vote_taxonomy.tsv
+.git_backup*/
