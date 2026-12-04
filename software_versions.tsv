@@ -1,1 +1,11 @@
-software
+software	binchicken_v0.10.0	binchicken_v0.11.0	binchicken_v0.12.6	aviary_v0.5.7	aviary_v0.7.0
+aviary	Aviary;0.8.3;default	Aviary;0.9.2;default	Aviary;0.10.0;default	Aviary;0.5.7;default	Aviary;0.7.0;default
+metabat	MetaBAT;2.15;default	MetaBAT;2.15;default	MetaBAT;2.15;default	MetaBAT;2.15;default	MetaBAT;2.15;default
+metabat2	MetaBAT2;2.15;default	MetaBAT2;2.15;default	MetaBAT2;2.15;default	MetaBAT2;2.15;default	MetaBAT2;2.15;default
+vamb	VAMB;3.0.2;default		VAMB;3.0.2;default		
+semibin	SemiBin;1.4.0;default	SemiBin;1.4.0;default	SemiBin2;2.1.0;default		SemiBin;1.4.0;default
+rosella	Rosella;0.5.2;default	Rosella;0.5.3;default	Rosella;0.5.5;default	Rosella;0.4.2;default	Rosella;0.4.2;default
+taxvamb			TaxVAMB;4.1.4;default		
+dastool	DAS Tool;1.1.2;default	DAS Tool;1.1.2;default	DAS Tool;1.1.2;default	DAS Tool;1.1.2;default	DAS Tool;1.1.2;default
+metaspades	metaSPAdes;3.15.4;default	metaSPAdes;3.15.4;default	metaSPAdes;4.0.0;default	metaSPAdes;3.15.4;default	metaSPAdes;3.15.4;default
+megahit	MEGAHIT;1.2.9;default	MEGAHIT;1.2.9;default	MEGAHIT;1.2.9;default	MEGAHIT;1.2.9;default	MEGAHIT;1.2.9;default

@@ -1,16 +1,16 @@
-magset	description	software_set	assembler	binner
-Aroney_v1	2018-2019 field samples			
-Aroney_v2	2018-2019 field samples, Bin Chicken coassembly benchmarking			
-Aroney_v3	field, experimental, transect, lakes samples, Bin Chicken coassembly full-scale			
-Chen_v1	2011-2017 field, palsa hole samples, HiSeq+NextSeq+NovaSeq concatenated			
-Collapsed_v1	Collapsed palsa samples			
-Perryman_v1	Clarice Perryman transect samples			
-Temperature	Rachel's temperature incubations			
-Wrighton_v1	Bridget's reactors			
-Pacbio_2019	2019 PacBio field samples, hybrid assembled with matching Illumina reads			
-LakeSediment_2014-2015	2014-2015 PacBio lake sediment samples			
-Woodcroft_v2	2011-2012 field samples, CheckM2 re-filtered			
-Cronin_v1	2011-2017 field samples, manually curated			
-Cronin_v2	2011-2017 field samples, CheckM2 re-filtered			
-JGI_v1	field, experimental, transect, lakes samples			
-SIP	SIP experiments			
+magset	description	software_set	submitted
+Aroney_v1	2018-2019 field samples	aviary_v0.7.0	no
+Aroney_v2	2018-2019 field samples, Bin Chicken coassembly benchmarking	binchicken_v0.10.0	no
+Aroney_v3	field, experimental, transect, lakes samples, Bin Chicken coassembly full-scale	binchicken_v0.12.6	no
+Chen_v1	2011-2017 field, palsa hole samples, HiSeq+NextSeq+NovaSeq concatenated	binchicken_v0.11.0	no
+Collapsed_v1	Collapsed palsa samples		yes
+Perryman_v1	Clarice Perryman transect samples	binchicken_v0.11.0	no
+Temperature	Rachel's temperature incubations	aviary_v0.5.7	no
+Wrighton_v1	Bridget's reactors		yes
+Pacbio_2019	2019 PacBio field samples, hybrid assembled with matching Illumina reads		yes
+LakeSediment_2014-2015	2014-2015 PacBio lake sediment samples	binchicken_v0.11.0	no
+Woodcroft_v2	2011-2012 field samples, CheckM2 re-filtered		yes
+Cronin_v1	2011-2017 field samples, manually curated		yes
+Cronin_v2	2011-2017 field samples, CheckM2 re-filtered		yes
+JGI_v1	field, experimental, transect, lakes samples		yes
+SIP	SIP experiments		yes
