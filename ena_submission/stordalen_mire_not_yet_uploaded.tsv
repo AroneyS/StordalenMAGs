@@ -19,85 +19,20 @@ AdditionalAutochamber.201507_S_SHR2_24to26	NA	Assumed never deposited (user deci
 AdditionalAutochamber.201507_S_SHR2_26to28	NA	Assumed never deposited (user decision 2026-11-10): AdditionalAutochamber SHR sample; no run found in the provided sheets (euk crosswalk, Kingfisher_additional-spReport-SRRs_20260409, spReport_ChathePermafrost_20261105, SuppTable_temporal-paper_reads).
 AdditionalAutochamber.201507_S_SHR2_4to6	NA	Assumed never deposited (user decision 2026-11-10): AdditionalAutochamber SHR sample; no run found in the provided sheets (euk crosswalk, Kingfisher_additional-spReport-SRRs_20260409, spReport_ChathePermafrost_20261105, SuppTable_temporal-paper_reads).
 AdditionalAutochamber.201507_S_SHR2_8to10	NA	Assumed never deposited (user decision 2026-11-10): AdditionalAutochamber SHR sample; no run found in the provided sheets (euk crosswalk, Kingfisher_additional-spReport-SRRs_20260409, spReport_ChathePermafrost_20261105, SuppTable_temporal-paper_reads).
-CMR_bioreactor2.baby_control_day105	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day106	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day112	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day115	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day119	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day148	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day154	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day157	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day70	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day73	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_control_day77	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day105	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day106	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day108	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day112	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day115	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day148	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day150	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day154	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day157	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day161	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day64	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day66	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day70	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day73	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_monosaccharides_day77	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day106	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day108	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day112	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day115	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day119	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day150	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day154	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day157	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day161	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day64	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day66	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day70	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day73	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.baby_polysaccharides_day77	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.feed_day105	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.feed_day147	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.feed_day28	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day0	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day1	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day105	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day106	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day108	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day112	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day119	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day126	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day136	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day14	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day140	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day147	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day148	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day154	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day161	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day168	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day175	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day21	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day28	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day29	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day3	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day31	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day35	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day42	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day49	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day56	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day63	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day64	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day66	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day7	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day70	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day84	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day91	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
-CMR_bioreactor2.parent_day98	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
 IncubationMaterial.201407_E_Inc_8to18	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
 IncubationMaterial.201407_E_Inc_8to18_Day0_r2	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
 IncubationMaterial.201407_E_Inc_8to18_Day50_r1r2	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
 IncubationMaterial.201407_S_Inc_8to18	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
 IncubationMaterial.201407_S_Inc_8to18_Day0_r1	NA	Not found on ENA/SRA by name or BioSample search (2026-11-10); skipped for now (user decision 2026-11-11), to be searched for later.
+201607_Wrighton_Bioreactor.STM_0716_E_M_E013	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+201607_Wrighton_Bioreactor.STM_0716_E_M_E085	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+LakeSediment.2014_MS_1_4	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+MainAutochamber.201807_P_3_1to5	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+MainAutochamber.201807_P_3_60to64	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+MalhotraTransect.201808_AvCeF_1_10to14	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+MalhotraTransect.201808_AvCeF_1_20to24	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+MalhotraTransect.201808_AvCeF_1_30to34	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+MalhotraTransect.201808_AvCeF_2_10to14	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+MalhotraTransect.201808_AvCeF_2_20to24	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+MalhotraTransect.201907_AvCeP_1_20to24	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)
+PalsaHole.201407_PHBR_2_50to54	NA	run not yet in SRA, skipped for now (user decision 2026-12-07)

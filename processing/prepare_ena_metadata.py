@@ -177,6 +177,9 @@ def resolve_accessions(genome_meta: pl.DataFrame, accession_check: pl.DataFrame,
         .sort("order")
         .group_by("genome", maintain_order=True)
         .agg(accessions=pl.col("runs").str.join(","))
+        # a genome can list one sample under two names (e.g. LakeSediment 2014_IHSL_1_24 and
+        # 2014_IH_SL_24cm): keep each run once
+        .with_columns(accessions=pl.col("accessions").str.split(",").list.unique(maintain_order=True).list.join(","))
     )
     return genome_meta.join(resolved, on="genome", how="left")
 

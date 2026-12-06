@@ -29,6 +29,11 @@ class TestResolveAccessions(unittest.TestCase):
             "genome": ["g1", "g2"], "accessions": ["SRR1,SRR2,SRR9,SRR3", "ERR5"],
         }))
 
+    def test_alias_samples_with_same_run_are_deduplicated(self):
+        check = pl.DataFrame({"local_sample_id": ["A", "B"], "run_accession": ["SRR1", "SRR1"]})
+        g = pl.DataFrame({"genome": ["g1"], "SampleIDs__": ["A,B"]})
+        self.assertEqual(resolve_accessions(g, check)["accessions"].to_list(), ["SRR1"])
+
     def test_sample_without_run_is_detected(self):
         g = pl.DataFrame({"genome": ["g1"], "SampleIDs__": ["A.1,A.3"]})
         assertDataFrameEqual(
