@@ -52,8 +52,7 @@ SRA_ACCESSION_CHECK = "ena_submission/stordalen_mire_sra_accession_check.tsv"
 STORDALEN_METADATA = "ena_submission/stordalen_mire_metadata.tsv"
 UNSUBMITTED_SAMPLES = "ena_submission/stordalen_mire_not_yet_uploaded.tsv"
 
-# PLACEHOLDER: replace with the real ENA study accession before generating manifests.
-ENA_GENOME_PROJECT = "PRJEBXXXXXX"
+ENA_GENOME_PROJECT = "PRJEB131579"
 ENA_CENTRE_NAME = "CMR"
 GENOME_CHUNK_SIZE = 1000
 # False: all genomes not in Emerge_MAGs_v2 (143,278 before skips); True: only 95% ANI representatives
