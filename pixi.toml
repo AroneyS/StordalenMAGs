@@ -7,6 +7,11 @@ platforms = ["linux-64"]
 default = ["main"]
 genome-uploader = ["genome-uploader"]
 gtdbtk = ["gtdbtk"]
+phylorank = ["phylorank"]
+name-clades = ["name-clades"]
+r-treedataverse = ["r-treedataverse"]
+genometreetk = ["genometreetk"]
+fasttree = ["fasttree"]
 
 [feature.main.dependencies]
 python = ">=3.8"
@@ -27,3 +32,40 @@ python = ">=3.11,<3.13"
 
 [feature.genome-uploader.pypi-dependencies]
 genome_uploader = { path = "/mnt/hpccs01/work/microbiome/users/aroneys/src/genome_uploader", editable = true }
+
+# Taxonomy naming (processing/taxonomy_naming.smk), as in DeepOceanGenomes
+[feature.phylorank.dependencies]
+python = ">=3.6,<3.11"
+phylorank = "*"
+packaging = "*"
+mpld3 = ">=0.5.2,<0.5.11"
+
+[feature.name-clades.dependencies]
+python = ">=3.6"
+polars = "==0.20.3"
+tqdm = "*"
+
+[feature.r-treedataverse.dependencies]
+python = ">=3.6"
+r-base = "*"
+r-tidyverse = "*"
+r-here = "*"
+r-optparse = "*"
+r-ape = "*"
+r-tidytree = "*"
+bioconductor-treeio = "*"
+bioconductor-ggtree = "*"
+bioconductor-ggtreeextra = "*"
+r-castor = "*"
+
+[feature.genometreetk.dependencies]
+python = ">=3.6"
+genometreetk = "*"
+
+# Checkpointed FastTree (wwood/fasttree, branch checkpointing); binary already in processing/bin
+[feature.fasttree.dependencies]
+c-compiler = "*"
+git = "*"
+
+[feature.fasttree.tasks]
+build = "rm -rf processing/bin/fasttree-checkpoint-src && git clone --branch checkpointing https://github.com/wwood/fasttree.git processing/bin/fasttree-checkpoint-src && cd processing/bin/fasttree-checkpoint-src && gcc -DOPENMP -fopenmp -DUSE_DOUBLE -O3 -finline-functions -funroll-loops -Wall -o ../FastTreeMP-checkpoint -lm FastTree.c"
