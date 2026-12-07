@@ -15,8 +15,11 @@ Differences from the DeepOcean pipelines:
   - No novelty/dereplication selection: all genomes are submitted except those already in
     Emerge_MAGs_v2 (--exclude-genomes: one path or name per line). --representatives-only keeps
     the 95% ANI species representatives only.
-  - Assembler/binner/software versions are only recorded for magsets new since Emerge_MAGs_v2
-    (--genome-sets, keyed by magset). Genomes from other magsets get "unknown" software strings.
+  - Software versions are only recorded for magsets new since Emerge_MAGs_v2 (--genome-sets,
+    software_set keyed by magset). The assembler and original binner are per genome, from
+    <type>/<magset>/provenance.tsv (columns assembler, binner; build_ena_provenance.py in the
+    project scripts). Genomes from other magsets, and tools with no software_versions row, get
+    "unknown" software strings.
   - genome_coverage is a mandatory ENA field. No per-sample coverage is calculated yet, so the
     1.0 floor placeholder (as genome-uploader itself would floor to) is written.
   - NCBI_lineage comes from gtdb_to_ncbi_majority_vote on the GTDB-Tk R232 classification of the
@@ -233,12 +236,26 @@ def read_excluded(path):
     return names
 
 
+def read_provenance_tools(root: str) -> pl.DataFrame:
+    """genome, assembler, binner from every <root>/<type>/<magset>/provenance.tsv that has them."""
+    frames = []
+    for path in sorted(glob.glob(os.path.join(root, "*", "*", "provenance.tsv"))):
+        df = pl.read_csv(path, separator="\t", infer_schema_length=0)
+        if {"genome", "assembler", "binner"} <= set(df.columns):
+            frames.append(df.select("genome", "assembler", "binner"))
+    if not frames:
+        return pl.DataFrame(schema={"genome": pl.Utf8, "assembler": pl.Utf8, "binner": pl.Utf8})
+    return pl.concat(frames).unique(subset="genome")
+
+
 def software_strings(genome_meta: pl.DataFrame, genome_sets: pl.DataFrame,
                      software_versions: pl.DataFrame) -> pl.DataFrame:
-    """Add assembly_software and binning_software from the magset's assembler/binner/software_set.
+    """Add assembly_software and binning_software from the genome's assembler/binner columns
+    (from provenance.tsv) and its magset's software_set.
 
-    genome_sets columns: magset, software_set, assembler, binner (software_set names a column of
-    software_versions). Magsets absent from genome_sets (older than Emerge_MAGs_v2) or tools absent
+    genome_sets columns: magset, software_set (names a column of software_versions). The
+    software_versions "software" values are the assembler/binner names. Magsets absent from
+    genome_sets (older than Emerge_MAGs_v2), genomes without assembler/binner, or tools absent
     from software_versions get UNKNOWN_SOFTWARE.
     """
     sw = {}
@@ -252,7 +269,11 @@ def software_strings(genome_meta: pl.DataFrame, genome_sets: pl.DataFrame,
             return UNKNOWN_SOFTWARE
         return sw.get((tool, software_set), UNKNOWN_SOFTWARE)
 
-    sets = genome_sets.select("magset", "software_set", "assembler", "binner")
+    for col in ("assembler", "binner"):
+        if col not in genome_meta.columns:
+            genome_meta = genome_meta.with_columns(pl.lit(None, dtype=pl.Utf8).alias(col))
+
+    sets = genome_sets.select("magset", "software_set")
     return (
         genome_meta
         .join(sets, on="magset", how="left")
@@ -422,6 +443,7 @@ def main():
     print(f"Genomes with environmental context (ecotype): {genome_meta.height}/{n_before}",
           file=sys.stderr)
 
+    genome_meta = genome_meta.join(read_provenance_tools(args.genome_root), on="genome", how="left")
     genome_meta = software_strings(
         genome_meta,
         pl.read_csv(args.genome_sets, separator="\t"),

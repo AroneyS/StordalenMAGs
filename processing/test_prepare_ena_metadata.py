@@ -59,14 +59,17 @@ class TestSplitUnsubmitted(unittest.TestCase):
 
 class TestSoftwareStrings(unittest.TestCase):
     def test_known_and_unknown_magsets(self):
-        g = pl.DataFrame({"genome": ["g1", "g2", "g3"], "magset": ["New_v3", "Old_v2", "New_v3"]})
-        sets = pl.DataFrame({"magset": ["New_v3"], "software_set": ["binchicken_v1"],
-                             "assembler": ["metaspades"], "binner": ["nonexistent"]})
-        sw = pl.DataFrame({"software": ["metaspades"], "binchicken_v1": ["metaSPAdes;4.0.0;default"]})
+        g = pl.DataFrame({"genome": ["g1", "g2", "g3"], "magset": ["New_v3", "Old_v2", "New_v3"],
+                          "assembler": ["metaspades", None, "metaspades"],
+                          "binner": ["nonexistent", None, "metabat2"]})
+        sets = pl.DataFrame({"magset": ["New_v3"], "software_set": ["binchicken_v1"]})
+        sw = pl.DataFrame({"software": ["metaspades", "metabat2"],
+                           "binchicken_v1": ["metaSPAdes;4.0.0;default", "MetaBAT2;2.15;default"]})
         out = software_strings(g, sets, sw).sort("genome")
         self.assertEqual(out["assembly_software"].to_list(),
                          ["metaSPAdes;4.0.0;default", UNKNOWN_SOFTWARE, "metaSPAdes;4.0.0;default"])
-        self.assertEqual(out["binning_software"].to_list(), [UNKNOWN_SOFTWARE] * 3)
+        self.assertEqual(out["binning_software"].to_list(),
+                         [UNKNOWN_SOFTWARE, UNKNOWN_SOFTWARE, "MetaBAT2;2.15;default"])
 
 
 class TestReadExcluded(unittest.TestCase):
