@@ -8,7 +8,7 @@ import polars as pl
 from polars.testing import assert_frame_equal
 
 from prepare_ena_metadata import (
-    UNKNOWN_SOFTWARE, read_excluded, resolve_accessions, software_strings, split_unsubmitted, unresolved_accessions,
+    UNKNOWN_SOFTWARE, ncbi_lineage, read_excluded, resolve_accessions, software_strings, split_unsubmitted, unresolved_accessions,
 )
 
 CHECK = pl.DataFrame({
@@ -81,6 +81,17 @@ class TestReadExcluded(unittest.TestCase):
             self.assertEqual(read_excluded(f.name), {"Palsa.None.R3.T0.1.156", "3300037076_8"})
         finally:
             os.unlink(f.name)
+
+
+class TestNcbiLineage(unittest.TestCase):
+    def test_vote_then_r232_then_r220(self):
+        g = pl.DataFrame({
+            "genome": ["a", "b", "c", "d"],
+            "representative_95ANI": ["a", "a", "r2", "none"],
+            "taxonomy": ["R220_a", "R220_b", "R220_c", "R220_d"],
+        })
+        out = ncbi_lineage(g, {"a": "NCBI_a"}, {"a": "R232_a", "r2": "R232_r2"})
+        self.assertEqual(out["NCBI_lineage"].to_list(), ["NCBI_a", "NCBI_a", "R232_r2", "R220_d"])
 
 
 if __name__ == "__main__":

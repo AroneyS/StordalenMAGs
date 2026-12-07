@@ -25,7 +25,8 @@ Differences from the DeepOcean pipelines:
   - NCBI_lineage comes from gtdb_to_ncbi_majority_vote on the GTDB-Tk R232 classification of the
     genome's 95% ANI species representative (R232 was only run on the 7,402 representatives, so
     non-representatives inherit their representative's lineage). Genomes without a vote fall back
-    to their R220 GTDB lineage (genome_metadata.tsv) and are counted on stderr.
+    to their R232 GTDB-Tk lineage (--gtdbtk-r232; novel species have empty s__ and are excluded
+    from the vote), then to their R220 lineage (genome_metadata.tsv); both are counted on stderr.
   - genome_path is made absolute under --genome-root (symlinks resolved) so genome_upload finds
     the FASTA; fix_manifest_fasta_paths.py later makes it repository-relative.
 """
@@ -286,6 +287,16 @@ def software_strings(genome_meta: pl.DataFrame, genome_sets: pl.DataFrame,
     )
 
 
+def ncbi_lineage(genome_meta: pl.DataFrame, mv_map: dict, r232_map: dict) -> pl.DataFrame:
+    """Add NCBI_lineage: the representative's majority vote, else its R232 GTDB-Tk lineage,
+    else the genome's own (R220) taxonomy."""
+    return genome_meta.with_columns(
+        NCBI_lineage=pl.col("representative_95ANI").replace_strict(mv_map, default=None, return_dtype=pl.Utf8)
+        .fill_null(pl.col("representative_95ANI").replace_strict(r232_map, default=None, return_dtype=pl.Utf8))
+        .fill_null(pl.col("taxonomy"))
+    )
+
+
 def sample_environment(args) -> pl.DataFrame:
     """Per-run NCBI/ENA environment (taxon_name, sci_name, ecotype ...)."""
     ncbi_tax_df = pl.concat([
@@ -371,6 +382,9 @@ def main():
     parser.add_argument("--genome-sets", required=True)
     parser.add_argument("--software-versions", required=True)
     parser.add_argument("--majority-vote", required=True)
+    parser.add_argument("--gtdbtk-r232", nargs="+", required=True,
+                        help="GTDB-Tk R232 summary TSVs (user_genome, classification); lineage "
+                             "fallback for representatives without a majority vote")
     parser.add_argument("--manual-groupings", required=True)
     parser.add_argument("--manual-metadata", required=True)
     parser.add_argument("--manual-taxonomy", required=True)
@@ -458,9 +472,20 @@ def main():
         mv_map = {}
     print(f"Majority vote entries: {len(mv_map)}", file=sys.stderr)
 
+    r232_map = {}
+    for f in args.gtdbtk_r232:
+        r232 = pl.read_csv(f, separator="\t", columns=["user_genome", "classification"])
+        r232_map.update(zip(r232["user_genome"], r232["classification"]))
+    print(f"R232 GTDB-Tk classifications: {len(r232_map)}", file=sys.stderr)
+
     root = os.path.realpath(args.genome_root)
-    n_no_vote = genome_meta.filter(~pl.col("representative_95ANI").is_in(list(mv_map))).height
-    print(f"Genomes without an R232 majority vote (R220 lineage used): {n_no_vote}", file=sys.stderr)
+    no_vote = ~pl.col("representative_95ANI").is_in(list(mv_map))
+    n_no_vote = genome_meta.filter(no_vote).height
+    n_r232 = genome_meta.filter(no_vote & pl.col("representative_95ANI").is_in(list(r232_map))).height
+    print(f"Genomes without an R232 majority vote: {n_no_vote} "
+          f"(R232 GTDB lineage used: {n_r232}; R220 lineage used: {n_no_vote - n_r232})",
+          file=sys.stderr)
+    genome_meta = ncbi_lineage(genome_meta, mv_map, r232_map)
     result = (
         genome_meta
         .with_columns(
@@ -472,8 +497,6 @@ def main():
             stats_generation_software=pl.lit(CHECKM2_VERSION),
             binning_parameters=pl.lit("coverage and kmer"),
             genome_coverage=pl.lit(GENOME_COVERAGE_PLACEHOLDER),
-            NCBI_lineage=pl.struct(["representative_95ANI", "taxonomy"]).map_elements(
-                lambda x: mv_map.get(x["representative_95ANI"]) or x["taxonomy"], return_dtype=pl.Utf8),
             genome_path=pl.lit(root + "/") + pl.col("genome_path").str.replace(r"^\./", ""),
         )
         .sort("genome")

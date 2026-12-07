@@ -86,7 +86,12 @@ rule all:
 ### Prepare ENA metadata
 #---------------------------------------------------------------------------------------------------
 rule gtdbtk_r232_classify_dir:
-    """Lay out the upstream R232 summaries as the classify directory the majority vote expects."""
+    """Lay out the upstream R232 summaries as the classify directory the majority vote expects.
+
+    Representatives with no R232 species call (empty s__, i.e. novel species) are dropped:
+    gtdb_to_ncbi_majority_vote.py raises KeyError 's__' on them. prepare_ena_metadata.py falls
+    back to their full R232 GTDB lineage instead.
+    """
     input:
         arc = GTDBTK_R232_ARC,
         bac = GTDBTK_R232_BAC,
@@ -96,7 +101,8 @@ rule gtdbtk_r232_classify_dir:
     threads: 1
     localrule: True
     shell:
-        "cp {input.arc} {output.arc} && cp {input.bac} {output.bac}"
+        r"""awk -F'\t' 'NR==1 || $2 !~ /;s__$/' {input.arc} > {output.arc} && """
+        r"""awk -F'\t' 'NR==1 || $2 !~ /;s__$/' {input.bac} > {output.bac}"""
 
 rule gtdb_to_ncbi_majority_vote:
     input:
@@ -129,6 +135,8 @@ rule prepare_genome_uploader_metadata:
         genome_sets = GENOME_SETS,
         software_versions = SOFTWARE_VERSIONS,
         majority_vote = "ena_submission/majority_vote_taxonomy.tsv",
+        gtdbtk_arc = GTDBTK_R232_ARC,
+        gtdbtk_bac = GTDBTK_R232_BAC,
         manual_groupings = MANUAL_GROUPINGS,
         manual_metadata = MANUAL_METADATA,
         manual_taxonomy = MANUAL_TAXONOMY,
@@ -161,6 +169,7 @@ rule prepare_genome_uploader_metadata:
         "--genome-sets {input.genome_sets} "
         "--software-versions {input.software_versions} "
         "--majority-vote {input.majority_vote} "
+        "--gtdbtk-r232 {input.gtdbtk_arc} {input.gtdbtk_bac} "
         "--manual-groupings {input.manual_groupings} "
         "--manual-metadata {input.manual_metadata} "
         "--manual-taxonomy {input.manual_taxonomy} "
